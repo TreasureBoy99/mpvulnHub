@@ -2,20 +2,21 @@
 
 ## 📊 数据概览
 
-- **总文章数**: 12
+- **总文章数**: 27
 - **数据源分布**:
-  - Doonsec: 12篇
+  - BruceFeIix: 27篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **攻击技术**: 4篇
-- **漏洞利用**: 3篇
-- **信息泄露**: 1篇
+- **漏洞利用**: 9篇
+- **攻击技术**: 6篇
+- **安全运营**: 2篇
+- **信息泄露**: 2篇
+- **威胁情报**: 1篇
 
 ### 漏洞类型分析
-- **系统漏洞**: 1篇
-- **网络攻击**: 1篇
+- **Web安全**: 2篇
 
 ## 🔍 匹配规则
 
@@ -62,20 +63,35 @@
 
 ## 📰 文章详细列表
 
-### Doonsec
+### BruceFeIix
 
-- [交易所安全架构06｜生产基础设施与数据安全](https://mp.weixin.qq.com/s/0f9BjuWQchWVajHYLTsJ5Q) (发布日期: 2026-11-29)
-- [黑客在被入侵的 WordPress 网站上隐藏了 13 个 ClickFix 注入程序和 7 个恶意加载器](https://mp.weixin.qq.com/s/MVqejFgjVjyxdlmVCokqzA) (发布日期: 2026-11-29)
-- [Booba勒索软件跨界蔓延，美国水务与地方政府网络拉响IT/OT警报](https://mp.weixin.qq.com/s/mqzjIpLaPj5AVFsoVpaqTg) (发布日期: 2026-11-29)
-- [黑客可能利用伪装成可信代理的VMcloudor后门控制国内Linux云服务器](https://mp.weixin.qq.com/s/jM6dR0eo-EpDK3ECbuYdtg) (发布日期: 2026-11-29)
-- [仍有 880 万个 NGINX 服务可能面临严重的 NGINX2Root 漏洞风险](https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw) (发布日期: 2026-11-29)
-- [英伟达疑似数据泄露受损分析](https://mp.weixin.qq.com/s/E328jco4hE2gCNJW-zgUiA) (发布日期: 2026-11-29)
-- [黑客利用恶意广告攻击iPhone，窃取密码、短信和加密货币钱包](https://mp.weixin.qq.com/s/YPS_WXmLHcfHaD96vdnaLA) (发布日期: 2026-11-29)
-- [FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析](https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA) (发布日期: 2026-11-29)
-- [从资产踩点到 root RCE 一次 xx平台的完整打点思路分享](https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw) (发布日期: 2026-11-29)
-- [内网渗透：Earthworm 隧道，从单级穿透到三级级联](https://mp.weixin.qq.com/s/QNiNCWDCD9PsIZ5kRj320Q) (发布日期: 2026-11-29)
-- [Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行](https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA) (发布日期: 2026-11-29)
-- [CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞](https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ) (发布日期: 2026-11-29)
+- [ ] [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s/F5RX8n4jsNPr_h9aUh6XIw) (发布日期: 2026-11-29)
+- [ ] [漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞](https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A) (发布日期: 2026-11-29)
+- [ ] [macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户](https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g) (发布日期: 2026-11-29)
+- [ ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s/CyC_OPEBIbyfZ0fNdfySNQ) (发布日期: 2026-11-29)
+- [ ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw) (发布日期: 2026-11-29)
+- [ ] [大陆集团：从 MK II 微处理器 ABS 到 Argus 车载入侵检测的 Tier 1 安全交付链](https://mp.weixin.qq.com/s/-LsPcPo5q-i4dgJVNRcNWQ) (发布日期: 2026-11-29)
+- [ ] [域控与区域控服务间鉴权：SOME/IP、DDS 与访问控制矩阵](https://mp.weixin.qq.com/s/PL_yaLCtc2oFPvPX9xivGg) (发布日期: 2026-11-29)
+- [ ] [【安全运营】企业安全运营能力建设](https://mp.weixin.qq.com/s/Ccj4rw7x6vMGLG6qMUsV0A) (发布日期: 2026-11-29)
+- [ ] [[工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe](https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA) (发布日期: 2026-11-29)
+- [ ] [AWS让AI当\"黑客\"正式上岗：一天能干完过去一个月的渗透测试](https://mp.weixin.qq.com/s/J_TYIFTfVTBXvbrl2zhvuQ) (发布日期: 2026-11-29)
+- [ ] [把 Claude Code 变成漏洞猎手｜Claude-BugHunter 开源安全技能包详解](https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg) (发布日期: 2026-11-29)
+- [ ] [ZeroHunter｜AI 赋能代码安全审计，高效挖掘潜藏漏洞](https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA) (发布日期: 2026-11-29)
+- [ ] [ChiXiao（赤霄）｜面向红队与渗透测试人员的本地化桌面攻防工作台](https://mp.weixin.qq.com/s/Q-Mg1wxXqXSAm_gpY2334g) (发布日期: 2026-11-29)
+- [ ] [PivotHub 链透中枢｜面向 CTF 多层内网场景的开源渗透辅助工具](https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA) (发布日期: 2026-11-29)
+- [ ] [悟空外卖再次被曝窃取虚拟货币：苹果警告 App 存在恶意功能，SparkCat 木马再现](https://mp.weixin.qq.com/s/5d0j91B1XNB0JsIO_40IrQ) (发布日期: 2026-11-29)
+- [ ] [银狐情报｜样本投放周六静默但十个C2端点全在线:杀软反杀新招写入系统策略白名单,月报TTP全量入库](https://mp.weixin.qq.com/s/ZTmK2HxzU00ZlXfXVDfMhw) (发布日期: 2026-11-29)
+- [ ] [【靶机实战】HTB Blackfield，一台 Windows 域控的完整沦陷](https://mp.weixin.qq.com/s/WwYmus9qHC-yMcRbAa3tUQ) (发布日期: 2026-11-29)
+- [ ] [利用业务特性绕过各种过滤+CSP实现XSS获取$3,000赏金](https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g) (发布日期: 2026-11-29)
+- [ ] [AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞](https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ) (发布日期: 2026-11-29)
+- [ ] [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s/gHshgABLz0NpH5r8soRaRQ) (发布日期: 2026-11-29)
+- [ ] [8分钟拿下域控的AI已开源](https://mp.weixin.qq.com/s/cTVJrfmxqE1DKmRgf5mJqA) (发布日期: 2026-11-29)
+- [ ] [赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28)](https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw) (发布日期: 2026-11-29)
+- [ ] [Hugging Face三百多万个模型仓库扫描：5个GGUF模型携带木马](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190122&idx=1&sn=152c0bbf2cac561d537296f3073b1af7) (发布日期: 2026-11-29)
+- [ ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838) (发布日期: 2026-11-29)
+- [ ] [PRISM 2027 征稿通知 | 第二届攻击溯源与智能安全推理研讨会](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502623&idx=1&sn=cbd686bda81b05b88f129502a722e672) (发布日期: 2026-11-29)
+- [ ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303) (发布日期: 2026-11-29)
+- [ ] [中国信息安全测评中心与讯飞数码、星盾智能公司合作成立人工智能安全技术联合创新中心](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664268809&idx=1&sn=074c1c3479b07a517854b1691139564f) (发布日期: 2026-11-29)
 
 
 ## 🎯 威胁详情分析
@@ -84,24 +100,46 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 仍有 880 万个 NGINX 服务可能面临严重的 NGINX2Root 漏洞风险 | Doonsec | [https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw](https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw) |
-| 2 | FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析 | Doonsec | [https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA](https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA) |
-| 3 | CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞 | Doonsec | [https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ](https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ) |
+| 1 |  ] [漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A](https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A) |
+| 2 |  ] [macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户 | BruceFeIix | [https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g](https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g) |
+| 3 |  ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析 | BruceFeIix | [https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw](https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw) |
+| 4 |  ] [[工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe | BruceFeIix | [https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA](https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA) |
+| 5 |  ] [把 Claude Code 变成漏洞猎手｜Claude-BugHunter 开源安全技能包详解 | BruceFeIix | [https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg](https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg) |
+| 6 |  ] [ZeroHunter｜AI 赋能代码安全审计，高效挖掘潜藏漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA](https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA) |
+| 7 |  ] [AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞 | BruceFeIix | [https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ](https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ) |
+| 8 |  ] [赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28) | BruceFeIix | [https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw](https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw) |
+| 9 |  ] [安卓root方案APatch SELinux_hide mmap ABI漏洞分析 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458624657&idx=1&sn=1414b6655d95ee3d6f624881d5d53838) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 黑客在被入侵的 WordPress 网站上隐藏了 13 个 ClickFix 注入程序和 7 个恶意加载器 | Doonsec | [https://mp.weixin.qq.com/s/MVqejFgjVjyxdlmVCokqzA](https://mp.weixin.qq.com/s/MVqejFgjVjyxdlmVCokqzA) |
-| 2 | 从资产踩点到 root RCE 一次 xx平台的完整打点思路分享 | Doonsec | [https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw](https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw) |
-| 3 | 内网渗透：Earthworm 隧道，从单级穿透到三级级联 | Doonsec | [https://mp.weixin.qq.com/s/QNiNCWDCD9PsIZ5kRj320Q](https://mp.weixin.qq.com/s/QNiNCWDCD9PsIZ5kRj320Q) |
-| 4 | Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行 | Doonsec | [https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA](https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA) |
+| 1 |  ] [漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A](https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A) |
+| 2 |  ] [域控与区域控服务间鉴权：SOME/IP、DDS 与访问控制矩阵 | BruceFeIix | [https://mp.weixin.qq.com/s/PL_yaLCtc2oFPvPX9xivGg](https://mp.weixin.qq.com/s/PL_yaLCtc2oFPvPX9xivGg) |
+| 3 |  ] [PivotHub 链透中枢｜面向 CTF 多层内网场景的开源渗透辅助工具 | BruceFeIix | [https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA](https://mp.weixin.qq.com/s/k-NGr7sS_WKARD9mQ_tFUA) |
+| 4 |  ] [【靶机实战】HTB Blackfield，一台 Windows 域控的完整沦陷 | BruceFeIix | [https://mp.weixin.qq.com/s/WwYmus9qHC-yMcRbAa3tUQ](https://mp.weixin.qq.com/s/WwYmus9qHC-yMcRbAa3tUQ) |
+| 5 |  ] [利用业务特性绕过各种过滤+CSP实现XSS获取$3,000赏金 | BruceFeIix | [https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g](https://mp.weixin.qq.com/s/2E66fsQUnB_1seomvlGL6g) |
+| 6 |  ] [8分钟拿下域控的AI已开源 | BruceFeIix | [https://mp.weixin.qq.com/s/cTVJrfmxqE1DKmRgf5mJqA](https://mp.weixin.qq.com/s/cTVJrfmxqE1DKmRgf5mJqA) |
+
+### 威胁情报
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [银狐情报｜样本投放周六静默但十个C2端点全在线:杀软反杀新招写入系统策略白名单,月报TTP全量入库 | BruceFeIix | [https://mp.weixin.qq.com/s/ZTmK2HxzU00ZlXfXVDfMhw](https://mp.weixin.qq.com/s/ZTmK2HxzU00ZlXfXVDfMhw) |
+
+### 安全运营
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [【安全运营】企业安全运营能力建设 | BruceFeIix | [https://mp.weixin.qq.com/s/Ccj4rw7x6vMGLG6qMUsV0A](https://mp.weixin.qq.com/s/Ccj4rw7x6vMGLG6qMUsV0A) |
+| 2 |  ] [AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞 | BruceFeIix | [https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ](https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ) |
 
 ### 信息泄露
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 英伟达疑似数据泄露受损分析 | Doonsec | [https://mp.weixin.qq.com/s/E328jco4hE2gCNJW-zgUiA](https://mp.weixin.qq.com/s/E328jco4hE2gCNJW-zgUiA) |
+| 1 |  ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息 | BruceFeIix | [https://mp.weixin.qq.com/s/CyC_OPEBIbyfZ0fNdfySNQ](https://mp.weixin.qq.com/s/CyC_OPEBIbyfZ0fNdfySNQ) |
+| 2 |  ] [【安全圈】约 37.5GB：全球最大域名注册商 GoDaddy 被爆数据泄露，含薪酬等员工信息 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080104&idx=3&sn=46634675de8f39447d57e414df66d303) |
 
 
 ## 📁 归档路径
@@ -117,8 +155,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **攻击技术** 是今日主要威胁类型，共 4 篇相关文章
-- **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 9 篇相关文章
+- **Web安全** 是今日主要漏洞类型，共 2 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -127,5 +165,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-11-29 01:05:13*
+*生成时间: 2026-11-29 13:19:26*
 *报告工具: 微信文章安全归档系统*
