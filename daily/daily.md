@@ -1,26 +1,23 @@
-# 2026-11-30 安全威胁态势报告
+# 2026-12-01 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 58
+- **总文章数**: 45
 - **数据源分布**:
-  - Doonsec: 55篇
-  - BruceFeIix: 3篇
+  - Doonsec: 45篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 16篇
-- **攻击技术**: 13篇
-- **安全运营**: 3篇
-- **信息泄露**: 3篇
-- **威胁情报**: 2篇
-- **供应链**: 2篇
+- **漏洞利用**: 20篇
+- **攻击技术**: 4篇
+- **安全运营**: 2篇
+- **威胁情报**: 1篇
+- **信息泄露**: 1篇
 
 ### 漏洞类型分析
-- **Web安全**: 2篇
 - **系统漏洞**: 2篇
-- **网络攻击**: 2篇
+- **网络攻击**: 1篇
 
 ## 🔍 匹配规则
 
@@ -69,67 +66,51 @@
 
 ### Doonsec
 
-- [【安全运营】SOAR能力建设](https://mp.weixin.qq.com/s/GwxA4-r9WS3P1Onh39-pWQ) (发布日期: 2026-11-30)
-- [T1055 现行地图：进程注入的编号、套路与检测点](https://mp.weixin.qq.com/s/UyuOJB3E1wSwHwIctSTHNw) (发布日期: 2026-11-30)
-- [2026 一带一路暨金砖国家技能发展与技术创新大赛之网络安全防护治理实战技能赛项（华东赛区）选拔赛](https://mp.weixin.qq.com/s/VXEFcD7JNJvpX97nlJjXtg) (发布日期: 2026-11-30)
-- [AI找到漏洞之后，谁来证明它是真的？](https://mp.weixin.qq.com/s/Cb-HzWDLtN8pOrF3x0NlmA) (发布日期: 2026-11-30)
-- [Linux Kernel NFS NFS2ROOT 预认证远程代码执行漏洞预警（CVE-2026-99362）](https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg) (发布日期: 2026-11-30)
-- [【安全圈】密码管理器pCloud遭攻击：内网IP现身异常登录通知](https://mp.weixin.qq.com/s/X3i9B7ftv1oUYOYU2RlV-Q) (发布日期: 2026-11-30)
-- [【安全圈】Erlang曝高危TLS客户端漏洞：无证书握手可劫持加密通信](https://mp.weixin.qq.com/s/UlR1EEsm9eBLa6yegbgYDw) (发布日期: 2026-11-30)
-- [Anvil 自动化红队：Anthropic 用 Claude 攻击 Claude，24–48 小时跑赢数周的人类红队](https://mp.weixin.qq.com/s/QIFEws5GGzcEURApu8_btQ) (发布日期: 2026-11-30)
-- [11月安全事件回顾：AI 攻击越过临界点，补丁窗口正在归零](https://mp.weixin.qq.com/s/qtfl7nmHR_K-XAizY5GD_g) (发布日期: 2026-11-30)
-- [富士康遭遇数据泄露：超20万条求职者记录、员工身份信息及供应链数据被公开兜售](https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag) (发布日期: 2026-11-30)
-- [ARTEX，去黑你自己吧：我们如何拿到 ARTEX 的 RCE](https://mp.weixin.qq.com/s/bmh1LCf9i9LCYroHU8jVUg) (发布日期: 2026-11-30)
-- [赏金猎人破局：字符集XSS防护砍到只剩字母，照样弹框](https://mp.weixin.qq.com/s/q2r_qIVs-5V3aPv4MBr43g) (发布日期: 2026-11-30)
-- [奇安信入选权威机构安全服务数字专家代表厂商，AI安全系列方案获专项推荐](https://mp.weixin.qq.com/s/KCokZVrYyKvhwKmzX6-Bmg) (发布日期: 2026-11-30)
-- [AI破解RSA-2048？传闻之外，密码学的真正变量已经改变](https://mp.weixin.qq.com/s/6rqbTIROP50MM_pkk4H7AA) (发布日期: 2026-11-30)
-- [诸子云·思享汇｜AI安全治理：线上课＋互助群，免费报名！](https://mp.weixin.qq.com/s/9mtdUsfzXcRZAQZ94Xl2Pg) (发布日期: 2026-11-30)
-- [顶尖密码学家成立新审查组，回应AI破解加密传闻](https://mp.weixin.qq.com/s/NZl1RwgRqK9YiUPrEKfDLw) (发布日期: 2026-11-30)
-- [New Balance日本发生数据泄露，KARTE遭攻击致374万条记录暴露](https://mp.weixin.qq.com/s/NDPk0PjXBBpWu_UsCBeQSw) (发布日期: 2026-11-30)
-- [印度CERT-In发布高危漏洞预警，DIGIT政务平台SQL注入可泄露敏感记录](https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw) (发布日期: 2026-11-30)
-- [SDC2026 议题回顾 | 代码迁移中的安全隐患： Android 框架中 Java-Kotlin 并行实现漏洞的分析与挖掘](https://mp.weixin.qq.com/s/rTSuRP2uK65_NKOdJSDakw) (发布日期: 2026-11-30)
-- [Linux内核惊现潜伏12年高危漏洞：无需认证，远程拿下Root](https://mp.weixin.qq.com/s/RKX026tkfDcffTcrJwcA2Q) (发布日期: 2026-11-30)
-- [今日更新1节 | 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战](https://mp.weixin.qq.com/s/0jY-ImwQ-l8wURYXHZ4o6g) (发布日期: 2026-11-30)
-- [GeoServer多个漏洞组合致远程代码执行(CVE-2026-129244、CVE-2026-129243 等)通告【已复现】](https://mp.weixin.qq.com/s/SE8kBlU4roaPSmI-G9FrlQ) (发布日期: 2026-11-30)
-- [VMware vCenter VMware Directory Service 认证绕过漏洞(CVE-2026-123903)通告【已复现】](https://mp.weixin.qq.com/s/rlYuq1x_d4WMhNr20-2IVw) (发布日期: 2026-11-30)
-- [NFS2ROOT：已存在12年的 Linux 内核漏洞可被用于获取 root 权限](https://mp.weixin.qq.com/s/-GIKOy4CToflvBZKIqmyhQ) (发布日期: 2026-11-30)
-- [首批成员单位 | 众安天下入选工业网络和数据安全标准工作组首批成员单位](https://mp.weixin.qq.com/s/9z9RCA8hwFEvrdwOoAFbSA) (发布日期: 2026-11-30)
-- [liblzma/xz被植入后门，过程堪比谍战片！](https://mp.weixin.qq.com/s/7A5qVs7-4p0B4I9tdi0Yuw) (发布日期: 2026-11-30)
-- [【漏洞通告】Apache HTTPD mod_http2 条件竞争远程代码执行漏洞（CVE-2026-119618）](https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw) (发布日期: 2026-11-30)
-- [伪造雷电模拟器钓鱼网站及同源木马分析](https://mp.weixin.qq.com/s/l3wfdP_yHivycO__QDqUBg) (发布日期: 2026-11-30)
-- [戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析](https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw) (发布日期: 2026-11-30)
-- [解放日报｜观安信息·中国数据安全“第一平台”](https://mp.weixin.qq.com/s/IoRyCZMt_uZsyctedylfeQ) (发布日期: 2026-11-30)
-- [【免费领】求职宝典：渗透测试工程师面试题大全（含答案）](https://mp.weixin.qq.com/s/HT2wJv2IurccC5a3ZwkrwA) (发布日期: 2026-11-30)
-- [2027年信息安全保障人员认证(CISAW)线上考试安排](https://mp.weixin.qq.com/s/jU0stV6YWWxIROT2dz6qFg) (发布日期: 2026-11-30)
-- [Web应用安全（7）](https://mp.weixin.qq.com/s/lu1i2Ohe7KboKbfOEJiGPQ) (发布日期: 2026-11-30)
-- [OSAI｜AI Agent 攻防，红队新赛道](https://mp.weixin.qq.com/s/yBZ8fBufDFhZDwo_2Fe4Yw) (发布日期: 2026-11-30)
-- [抓包 + AI 逆向神器来了！全平台通吃，自动解析协议与加密](https://mp.weixin.qq.com/s/WePc6-vLJWS-TEOoUkDP-w) (发布日期: 2026-11-30)
-- [聚铭网络入选江苏省第二批入库培育数据企业，获“数据安全”“数据技术”双项认定](https://mp.weixin.qq.com/s/Gcs2o4dGhxGxAenr2hrOlw) (发布日期: 2026-11-30)
-- [威胁情报 | 又是一起，威胁行为者出售1.85亿行某知名消费信贷数据库](https://mp.weixin.qq.com/s/q3AeBpaEy6MuK32qkNMR4w) (发布日期: 2026-11-30)
-- [记一次从SockJS DDP匿名注册到GraphQL命令执行打穿分享](https://mp.weixin.qq.com/s/Sl1G-KDkFZgzWMiupcLeGw) (发布日期: 2026-11-30)
-- [神秘AI红队，全自动为电信网络安全做“体检”](https://mp.weixin.qq.com/s/8qUYMh-1pD-FP4zKYsAjAg) (发布日期: 2026-11-30)
-- [新百伦日本公司遭遇第三方数据泄露，374万条客户记录受影响](https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA) (发布日期: 2026-11-30)
-- [ByteSRC发布《安全报告处置规则及奖励计划 V7.0》](https://mp.weixin.qq.com/s/ehmsAGQlHZ3qah0LBwHHfg) (发布日期: 2026-11-30)
-- [RubyGems 远程代码执行漏洞已在最新提交中修复](https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ) (发布日期: 2026-11-30)
-- [斗象AISCC获大模型安全防护围栏“增强级”证书](https://mp.weixin.qq.com/s/RFFW5-f5-JT8vbZAfrEvPQ) (发布日期: 2026-11-30)
-- [青龙面板 dependencies 命令执行漏洞](https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A) (发布日期: 2026-11-30)
-- [动态︱天融信：以“1+3+X”防护体系护航AI应用安全落地](https://mp.weixin.qq.com/s/OL47yb2CHmi-c1FCTowkrg) (发布日期: 2026-11-30)
-- [92页ppt，彻底学会Web安全](https://mp.weixin.qq.com/s/ywAxae-LDRrV27GDZl-dyQ) (发布日期: 2026-11-30)
-- [韩国邮政遭海外黑客攻击 约11万客户个人信息泄露](https://mp.weixin.qq.com/s/VdIbMhjQondrjntiIlGNZA) (发布日期: 2026-11-30)
-- [强制审计：AuditTeam的OpsAgent框架如何将勒索软件伪装成咨询服务](https://mp.weixin.qq.com/s/_U5cET6X72ttRg1oD1gkIA) (发布日期: 2026-11-30)
-- [天融信出席CHITEC大会，分享AI攻击下的安全运营新思路](https://mp.weixin.qq.com/s/DSiLaAFk17cl6sJXeCUb6Q) (发布日期: 2026-11-30)
-- [Azalea Agent 恶意软件借伪造军费邮件攻击乌克兰政府机构](https://mp.weixin.qq.com/s/R3_M4fWQlk-bDRkORirVHQ) (发布日期: 2026-11-30)
-- [AI数据安全安全意识培训PPT](https://mp.weixin.qq.com/s/mKCgYMMftyu__6F_mjjsnQ) (发布日期: 2026-11-30)
-- [DAY 54 · 每天学一个 Kali 工具WhatWeb：别急着扫漏洞，先看清网站用了什么](https://mp.weixin.qq.com/s/dK-MKGbC9-hEDK720IxqIQ) (发布日期: 2026-11-30)
-- [注意! ! ! 短信死机漏洞来了，一个短信即让安卓手机死机](https://mp.weixin.qq.com/s/FKvomqk7t_htvhVZism0Jg) (发布日期: 2026-11-30)
-- [AI 是否已经破解互联网加密？21 位顶尖密码学家成立紧急审查组织，全球加密体系面临新的不确定性](https://mp.weixin.qq.com/s/K9Iyn1uG2EOaGFE0pTgyKA) (发布日期: 2026-11-30)
-- [如何将提示注入隐藏在显而易见的地方](https://mp.weixin.qq.com/s/OxWZvrvwLw1JLGxC-dYjMw) (发布日期: 2026-11-30)
-
-### BruceFeIix
-
-- [ ] [【安全圈】黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=3&sn=5485b99eeac2ab6ba513f302c553b4f2) (发布日期: 2026-11-30)
-- [ ] [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566) (发布日期: 2026-11-30)
-- [ ] [AI 在渗透测试中的使用调查](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247486974&idx=1&sn=86abea92368ac35655ace7c4e7d6891e) (发布日期: 2026-11-30)
+- [RabbitMQ OAuth2 未授权令牌获取漏洞](https://mp.weixin.qq.com/s/6aUo-vCBZR1-h0PpUlxr_g) (发布日期: 2026-12-01)
+- [学界大地震！Anthropic官宣重磅成果，人类加密学将被破解](https://mp.weixin.qq.com/s/4RO0A5rq-SmUJ_NSCF8yjA) (发布日期: 2026-12-01)
+- [usb2shell ：通过 USB 插件在 Linux 系统上获取 Root 权限 (CVE-2026-98232)](https://mp.weixin.qq.com/s/zlg2mOjgvCHd5o09YuO46Q) (发布日期: 2026-12-01)
+- [AIGC 应用想上架苹果，安全评估这一关怎么过？](https://mp.weixin.qq.com/s/NF4Qn76Z5yL4Tbh6MizZcA) (发布日期: 2026-12-01)
+- [最近一个月的安全政策和安全事件，你要关注什么？（12月）](https://mp.weixin.qq.com/s/jH85wjInj0i4CZMKUhtU7w) (发布日期: 2026-12-01)
+- [诸子云·思享汇｜AI安全治理：线上课＋互助群，免费报名！](https://mp.weixin.qq.com/s/A5ZImB7xC-yNXIqdXond7Q) (发布日期: 2026-12-01)
+- [江苏国骏构建可落地的图纸数据安全防护体系](https://mp.weixin.qq.com/s/AlHXhYGYATigUe97h45v9Q) (发布日期: 2026-12-01)
+- [暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售](https://mp.weixin.qq.com/s/inI8TwB4JPNmIP46id_0xQ) (发布日期: 2026-12-01)
+- [RabbitMQ曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息](https://mp.weixin.qq.com/s/sMUctHKDIMd1PDczOJ-SqQ) (发布日期: 2026-12-01)
+- [新型Weight2Shell攻击可隐藏AI后门，仅在特定硬件上激活](https://mp.weixin.qq.com/s/DWAXGzH9beP8nvFQ9svwdQ) (发布日期: 2026-12-01)
+- [XSLT 注入：Java 扩展函数实现远程代码执行](https://mp.weixin.qq.com/s/YRjE85_AhqcVJKikWAKb8A) (发布日期: 2026-12-01)
+- [会长动态 | 安天AVL SDK反病毒引擎升级通告（20261128）](https://mp.weixin.qq.com/s/cD1_KkizzepvJXeFdxDSnw) (发布日期: 2026-12-01)
+- [台湾中华电信数据泄露](https://mp.weixin.qq.com/s/YkqBqf9aziMGt_NGpuDF8Q) (发布日期: 2026-12-01)
+- [GeoServer 从预认证 RCE 到哥斯拉内存马](https://mp.weixin.qq.com/s/oxBAl8mNyZOeCvEDNNLNJA) (发布日期: 2026-12-01)
+- [四叶草安全联合海光打造网络安全智能渗透测试一体机](https://mp.weixin.qq.com/s/qGswj6pX_qW2CHlBhPdIMQ) (发布日期: 2026-12-01)
+- [Hoverfly 任意文件读取漏洞](https://mp.weixin.qq.com/s/MZNtxTIiymCYKVSNEb0QFQ) (发布日期: 2026-12-01)
+- [江西神舟成功承办2026年江西省“振兴杯”网络安全与信息通信行业职业技能竞赛（渗透测试员赛项）](https://mp.weixin.qq.com/s/Ke7YVB_4pKCYn-hIiASDDg) (发布日期: 2026-12-01)
+- [【免费领】CISSP认证考试真题全解析（中文版）](https://mp.weixin.qq.com/s/PHXdsxEGGVeHSBIscUbOng) (发布日期: 2026-12-01)
+- [潜伏9年通杀全版本！Copy Fail 内核提权漏洞分析（CVE-2026-31431）](https://mp.weixin.qq.com/s/m1JE2KYM-QSgt8xS7IfLaQ) (发布日期: 2026-12-01)
+- [Juniper Session Smart Conductor 严重漏洞已遭利用](https://mp.weixin.qq.com/s/_UGTQ8lXdAppkl58sUgY-g) (发布日期: 2026-12-01)
+- [USB2Shell：无需登录，恶意USB设备即可获得 root 权限的 Linux 内核漏洞](https://mp.weixin.qq.com/s/v293KzZRYSlejtfMSXNZ3A) (发布日期: 2026-12-01)
+- [第十届“强网杯”行业领域专项赛-具身智能安全赛道获奖名单公布](https://mp.weixin.qq.com/s/MLMSj8A2qUFt_fN3bTxPaQ) (发布日期: 2026-12-01)
+- [记某项目系统简单漏洞挖掘案例分享](https://mp.weixin.qq.com/s/ieRe2i5VjnnxD1QSxNljQg) (发布日期: 2026-12-01)
+- [如何从零搭建漏洞复现靶场，验证最新POC](https://mp.weixin.qq.com/s/DEG1zpP0e5-RjEbH-x610w) (发布日期: 2026-12-01)
+- [安天移动安全披露新型 Android 双包远控木马，可无图标驻留并实现屏幕接管](https://mp.weixin.qq.com/s/_r_CEyssPI2io6vY6yqpdg) (发布日期: 2026-12-01)
+- [【安全月报】| 11月加密货币领域因漏洞利用与钓鱼攻击损失约2.66亿美元](https://mp.weixin.qq.com/s/QV2Boeo5v_fOlSIxfXNsRA) (发布日期: 2026-12-01)
+- [【漏洞通告】Linux内核NFS越界写入漏洞（CVE-2026-99362）](https://mp.weixin.qq.com/s/VE0t94XxtQFd6icYvdOd5Q) (发布日期: 2026-12-01)
+- [【漏洞通告】RabbitMQ OAuth2 未授权令牌获取漏洞](https://mp.weixin.qq.com/s/XKehefrBpa4mwxJ574cHwQ) (发布日期: 2026-12-01)
+- [100条用于零基础挖漏洞的AI提示词](https://mp.weixin.qq.com/s/4Ff8TR-f0hWpoziaHA9v7w) (发布日期: 2026-12-01)
+- [记一次未授权访问到接管后台通杀漏洞](https://mp.weixin.qq.com/s/CpE1tZyiFk8so_VHIddKyA) (发布日期: 2026-12-01)
+- [【已复现】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞(QVD-2026-118175)安全风险通告](https://mp.weixin.qq.com/s/VQUFXpua1_3cPNVnsV6fTw) (发布日期: 2026-12-01)
+- [当网站试图反杀挖洞 AI：一次提示注入怎样跨过权限边界](https://mp.weixin.qq.com/s/MypBvW-0h3KmNYhRub9UKQ) (发布日期: 2026-12-01)
+- [CCF A类顶会AAAI 2026论文解读xa0|中国科学院研究团队提出GARNET：破解安全运营中的告警洪流，让大模型沿着告警图“顺藤摸瓜”](https://mp.weixin.qq.com/s/Y02OIDX5aTwLEiygvj2vnw) (发布日期: 2026-12-01)
+- [中国石油大学（华东） 控制科学与工程学院陈鸿龙教授团队在人工智能安全领域成果被CCF-A类国际顶级期刊IEEE TMM录用](https://mp.weixin.qq.com/s/hZaSKNKLN_O4-mPQA99l3w) (发布日期: 2026-12-01)
+- [广发银行贵阳分行因违反“数据安全管理规定“等 被罚187.5万](https://mp.weixin.qq.com/s/r86rfyHt3kVdDM-Nk9AXPA) (发布日期: 2026-12-01)
+- [六福集团：发现潜在数据安全事件，尚未能确定客户记录是否有任何外泄](https://mp.weixin.qq.com/s/mr8wT9DF_F1f-3fMF3kQsg) (发布日期: 2026-12-01)
+- [黑客在地下市场打包兜售所谓 WordPress 插件零日漏洞](https://mp.weixin.qq.com/s/VNDd1bn6pRoUHxl9JGwyFQ) (发布日期: 2026-12-01)
+- [【高危通告】Linux 内核 NFS 服务 NFS2ROOT 堆溢出漏洞 CVE-2026-99362 安全通告](https://mp.weixin.qq.com/s/tHYruch-iIaFRxSjrKh-vw) (发布日期: 2026-12-01)
+- [从外网到域控：一次完整的红队内网渗透实录](https://mp.weixin.qq.com/s/C3gA9tnVLPLZi1JmkgAYUA) (发布日期: 2026-12-01)
+- [威胁情报 | 连续作案：同一卖家三度挂牌中国贷后数据](https://mp.weixin.qq.com/s/vg2ShIcmxk-f7KHevR6uuA) (发布日期: 2026-12-01)
+- [ArtexPot：反向黑掉 ARTEX 的蜜罐](https://mp.weixin.qq.com/s/mDLWdiM-D04PcLAFjGzJig) (发布日期: 2026-12-01)
+- [Gartner：2026年SIEM（安全信息与事态管理）市场分析](https://mp.weixin.qq.com/s/EZBfiNVm5D4glYAHie_ODw) (发布日期: 2026-12-01)
+- [管理管必读｜GT13攻击警示：攻陷安全管理中枢，防火墙反而变成黑客进攻跳板](https://mp.weixin.qq.com/s/JZIfWqWhUGnb2k20X8sm3A) (发布日期: 2026-12-01)
+- [【已复现】RabbitMQ OAuth2 未授权令牌获取漏洞](https://mp.weixin.qq.com/s/UGtPcnYVetdkbcypu6RYiA) (发布日期: 2026-12-01)
+- [「安全运营 Debug系列」00-IPDRR 是一张体检表，不是一张路线图](https://mp.weixin.qq.com/s/ZY7GuBmKo4_rjBQTv_TFCw) (发布日期: 2026-12-01)
 
 
 ## 🎯 威胁详情分析
@@ -138,75 +119,59 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | AI找到漏洞之后，谁来证明它是真的？ | Doonsec | [https://mp.weixin.qq.com/s/Cb-HzWDLtN8pOrF3x0NlmA](https://mp.weixin.qq.com/s/Cb-HzWDLtN8pOrF3x0NlmA) |
-| 2 | Linux Kernel NFS NFS2ROOT 预认证远程代码执行漏洞预警（CVE-2026-99362） | Doonsec | [https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg](https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg) |
-| 3 | 【安全圈】Erlang曝高危TLS客户端漏洞：无证书握手可劫持加密通信 | Doonsec | [https://mp.weixin.qq.com/s/UlR1EEsm9eBLa6yegbgYDw](https://mp.weixin.qq.com/s/UlR1EEsm9eBLa6yegbgYDw) |
-| 4 | 印度CERT-In发布高危漏洞预警，DIGIT政务平台SQL注入可泄露敏感记录 | Doonsec | [https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw](https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw) |
-| 5 | SDC2026 议题回顾 | 代码迁移中的安全隐患： Android 框架中 Java-Kotlin 并行实现漏洞的分析与挖掘 | Doonsec | [https://mp.weixin.qq.com/s/rTSuRP2uK65_NKOdJSDakw](https://mp.weixin.qq.com/s/rTSuRP2uK65_NKOdJSDakw) |
-| 6 | Linux内核惊现潜伏12年高危漏洞：无需认证，远程拿下Root | Doonsec | [https://mp.weixin.qq.com/s/RKX026tkfDcffTcrJwcA2Q](https://mp.weixin.qq.com/s/RKX026tkfDcffTcrJwcA2Q) |
-| 7 | 今日更新1节 | 当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战 | Doonsec | [https://mp.weixin.qq.com/s/0jY-ImwQ-l8wURYXHZ4o6g](https://mp.weixin.qq.com/s/0jY-ImwQ-l8wURYXHZ4o6g) |
-| 8 | GeoServer多个漏洞组合致远程代码执行(CVE-2026-129244、CVE-2026-129243 等)通告【已复现】 | Doonsec | [https://mp.weixin.qq.com/s/SE8kBlU4roaPSmI-G9FrlQ](https://mp.weixin.qq.com/s/SE8kBlU4roaPSmI-G9FrlQ) |
-| 9 | VMware vCenter VMware Directory Service 认证绕过漏洞(CVE-2026-123903)通告【已复现】 | Doonsec | [https://mp.weixin.qq.com/s/rlYuq1x_d4WMhNr20-2IVw](https://mp.weixin.qq.com/s/rlYuq1x_d4WMhNr20-2IVw) |
-| 10 | NFS2ROOT：已存在12年的 Linux 内核漏洞可被用于获取 root 权限 | Doonsec | [https://mp.weixin.qq.com/s/-GIKOy4CToflvBZKIqmyhQ](https://mp.weixin.qq.com/s/-GIKOy4CToflvBZKIqmyhQ) |
-| 11 | 【漏洞通告】Apache HTTPD mod_http2 条件竞争远程代码执行漏洞（CVE-2026-119618） | Doonsec | [https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw](https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw) |
-| 12 | RubyGems 远程代码执行漏洞已在最新提交中修复 | Doonsec | [https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ](https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ) |
-| 13 | 青龙面板 dependencies 命令执行漏洞 | Doonsec | [https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A](https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A) |
-| 14 | DAY 54 · 每天学一个 Kali 工具WhatWeb：别急着扫漏洞，先看清网站用了什么 | Doonsec | [https://mp.weixin.qq.com/s/dK-MKGbC9-hEDK720IxqIQ](https://mp.weixin.qq.com/s/dK-MKGbC9-hEDK720IxqIQ) |
-| 15 | 注意! ! ! 短信死机漏洞来了，一个短信即让安卓手机死机 | Doonsec | [https://mp.weixin.qq.com/s/FKvomqk7t_htvhVZism0Jg](https://mp.weixin.qq.com/s/FKvomqk7t_htvhVZism0Jg) |
-| 16 |  ] [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566) |
+| 1 | RabbitMQ OAuth2 未授权令牌获取漏洞 | Doonsec | [https://mp.weixin.qq.com/s/6aUo-vCBZR1-h0PpUlxr_g](https://mp.weixin.qq.com/s/6aUo-vCBZR1-h0PpUlxr_g) |
+| 2 | usb2shell ：通过 USB 插件在 Linux 系统上获取 Root 权限 (CVE-2026-98232) | Doonsec | [https://mp.weixin.qq.com/s/zlg2mOjgvCHd5o09YuO46Q](https://mp.weixin.qq.com/s/zlg2mOjgvCHd5o09YuO46Q) |
+| 3 | 暗网兜售One-Click谷歌账号劫持工具，多款Windows 0Day在售 | Doonsec | [https://mp.weixin.qq.com/s/inI8TwB4JPNmIP46id_0xQ](https://mp.weixin.qq.com/s/inI8TwB4JPNmIP46id_0xQ) |
+| 4 | RabbitMQ曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息 | Doonsec | [https://mp.weixin.qq.com/s/sMUctHKDIMd1PDczOJ-SqQ](https://mp.weixin.qq.com/s/sMUctHKDIMd1PDczOJ-SqQ) |
+| 5 | Hoverfly 任意文件读取漏洞 | Doonsec | [https://mp.weixin.qq.com/s/MZNtxTIiymCYKVSNEb0QFQ](https://mp.weixin.qq.com/s/MZNtxTIiymCYKVSNEb0QFQ) |
+| 6 | 潜伏9年通杀全版本！Copy Fail 内核提权漏洞分析（CVE-2026-31431） | Doonsec | [https://mp.weixin.qq.com/s/m1JE2KYM-QSgt8xS7IfLaQ](https://mp.weixin.qq.com/s/m1JE2KYM-QSgt8xS7IfLaQ) |
+| 7 | Juniper Session Smart Conductor 严重漏洞已遭利用 | Doonsec | [https://mp.weixin.qq.com/s/_UGTQ8lXdAppkl58sUgY-g](https://mp.weixin.qq.com/s/_UGTQ8lXdAppkl58sUgY-g) |
+| 8 | USB2Shell：无需登录，恶意USB设备即可获得 root 权限的 Linux 内核漏洞 | Doonsec | [https://mp.weixin.qq.com/s/v293KzZRYSlejtfMSXNZ3A](https://mp.weixin.qq.com/s/v293KzZRYSlejtfMSXNZ3A) |
+| 9 | 记某项目系统简单漏洞挖掘案例分享 | Doonsec | [https://mp.weixin.qq.com/s/ieRe2i5VjnnxD1QSxNljQg](https://mp.weixin.qq.com/s/ieRe2i5VjnnxD1QSxNljQg) |
+| 10 | 如何从零搭建漏洞复现靶场，验证最新POC | Doonsec | [https://mp.weixin.qq.com/s/DEG1zpP0e5-RjEbH-x610w](https://mp.weixin.qq.com/s/DEG1zpP0e5-RjEbH-x610w) |
+| 11 | 【安全月报】| 11月加密货币领域因漏洞利用与钓鱼攻击损失约2.66亿美元 | Doonsec | [https://mp.weixin.qq.com/s/QV2Boeo5v_fOlSIxfXNsRA](https://mp.weixin.qq.com/s/QV2Boeo5v_fOlSIxfXNsRA) |
+| 12 | 【漏洞通告】Linux内核NFS越界写入漏洞（CVE-2026-99362） | Doonsec | [https://mp.weixin.qq.com/s/VE0t94XxtQFd6icYvdOd5Q](https://mp.weixin.qq.com/s/VE0t94XxtQFd6icYvdOd5Q) |
+| 13 | 【漏洞通告】RabbitMQ OAuth2 未授权令牌获取漏洞 | Doonsec | [https://mp.weixin.qq.com/s/XKehefrBpa4mwxJ574cHwQ](https://mp.weixin.qq.com/s/XKehefrBpa4mwxJ574cHwQ) |
+| 14 | 100条用于零基础挖漏洞的AI提示词 | Doonsec | [https://mp.weixin.qq.com/s/4Ff8TR-f0hWpoziaHA9v7w](https://mp.weixin.qq.com/s/4Ff8TR-f0hWpoziaHA9v7w) |
+| 15 | 记一次未授权访问到接管后台通杀漏洞 | Doonsec | [https://mp.weixin.qq.com/s/CpE1tZyiFk8so_VHIddKyA](https://mp.weixin.qq.com/s/CpE1tZyiFk8so_VHIddKyA) |
+| 16 | 【已复现】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞(QVD-2026-118175)安全风险通告 | Doonsec | [https://mp.weixin.qq.com/s/VQUFXpua1_3cPNVnsV6fTw](https://mp.weixin.qq.com/s/VQUFXpua1_3cPNVnsV6fTw) |
+| 17 | 黑客在地下市场打包兜售所谓 WordPress 插件零日漏洞 | Doonsec | [https://mp.weixin.qq.com/s/VNDd1bn6pRoUHxl9JGwyFQ](https://mp.weixin.qq.com/s/VNDd1bn6pRoUHxl9JGwyFQ) |
+| 18 | 【高危通告】Linux 内核 NFS 服务 NFS2ROOT 堆溢出漏洞 CVE-2026-99362 安全通告 | Doonsec | [https://mp.weixin.qq.com/s/tHYruch-iIaFRxSjrKh-vw](https://mp.weixin.qq.com/s/tHYruch-iIaFRxSjrKh-vw) |
+| 19 | ArtexPot：反向黑掉 ARTEX 的蜜罐 | Doonsec | [https://mp.weixin.qq.com/s/mDLWdiM-D04PcLAFjGzJig](https://mp.weixin.qq.com/s/mDLWdiM-D04PcLAFjGzJig) |
+| 20 | 【已复现】RabbitMQ OAuth2 未授权令牌获取漏洞 | Doonsec | [https://mp.weixin.qq.com/s/UGtPcnYVetdkbcypu6RYiA](https://mp.weixin.qq.com/s/UGtPcnYVetdkbcypu6RYiA) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | T1055 现行地图：进程注入的编号、套路与检测点 | Doonsec | [https://mp.weixin.qq.com/s/UyuOJB3E1wSwHwIctSTHNw](https://mp.weixin.qq.com/s/UyuOJB3E1wSwHwIctSTHNw) |
-| 2 | Linux Kernel NFS NFS2ROOT 预认证远程代码执行漏洞预警（CVE-2026-99362） | Doonsec | [https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg](https://mp.weixin.qq.com/s/84ITntBYtj-bow7cg7WMLg) |
-| 3 | 【安全圈】密码管理器pCloud遭攻击：内网IP现身异常登录通知 | Doonsec | [https://mp.weixin.qq.com/s/X3i9B7ftv1oUYOYU2RlV-Q](https://mp.weixin.qq.com/s/X3i9B7ftv1oUYOYU2RlV-Q) |
-| 4 | ARTEX，去黑你自己吧：我们如何拿到 ARTEX 的 RCE | Doonsec | [https://mp.weixin.qq.com/s/bmh1LCf9i9LCYroHU8jVUg](https://mp.weixin.qq.com/s/bmh1LCf9i9LCYroHU8jVUg) |
-| 5 | 赏金猎人破局：字符集XSS防护砍到只剩字母，照样弹框 | Doonsec | [https://mp.weixin.qq.com/s/q2r_qIVs-5V3aPv4MBr43g](https://mp.weixin.qq.com/s/q2r_qIVs-5V3aPv4MBr43g) |
-| 6 | 印度CERT-In发布高危漏洞预警，DIGIT政务平台SQL注入可泄露敏感记录 | Doonsec | [https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw](https://mp.weixin.qq.com/s/MS-y6VReOa9KUt7RiA_Yuw) |
-| 7 | GeoServer多个漏洞组合致远程代码执行(CVE-2026-129244、CVE-2026-129243 等)通告【已复现】 | Doonsec | [https://mp.weixin.qq.com/s/SE8kBlU4roaPSmI-G9FrlQ](https://mp.weixin.qq.com/s/SE8kBlU4roaPSmI-G9FrlQ) |
-| 8 | 【漏洞通告】Apache HTTPD mod_http2 条件竞争远程代码执行漏洞（CVE-2026-119618） | Doonsec | [https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw](https://mp.weixin.qq.com/s/gCuJDAjIsyldiaV0mc0kkw) |
-| 9 | 记一次从SockJS DDP匿名注册到GraphQL命令执行打穿分享 | Doonsec | [https://mp.weixin.qq.com/s/Sl1G-KDkFZgzWMiupcLeGw](https://mp.weixin.qq.com/s/Sl1G-KDkFZgzWMiupcLeGw) |
-| 10 | RubyGems 远程代码执行漏洞已在最新提交中修复 | Doonsec | [https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ](https://mp.weixin.qq.com/s/knXW3SoyBAqzg1cB9M13OQ) |
-| 11 | 青龙面板 dependencies 命令执行漏洞 | Doonsec | [https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A](https://mp.weixin.qq.com/s/A9RFDBPfJ4-4QT_q4RXS0A) |
-| 12 | 如何将提示注入隐藏在显而易见的地方 | Doonsec | [https://mp.weixin.qq.com/s/OxWZvrvwLw1JLGxC-dYjMw](https://mp.weixin.qq.com/s/OxWZvrvwLw1JLGxC-dYjMw) |
-| 13 |  ] [【安全圈】电子政务平台 DIGIT 曝出严重 SQL 注入漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080115&idx=2&sn=8a01cdd9eb26ba4a0e08e3b376b08566) |
+| 1 | XSLT 注入：Java 扩展函数实现远程代码执行 | Doonsec | [https://mp.weixin.qq.com/s/YRjE85_AhqcVJKikWAKb8A](https://mp.weixin.qq.com/s/YRjE85_AhqcVJKikWAKb8A) |
+| 2 | GeoServer 从预认证 RCE 到哥斯拉内存马 | Doonsec | [https://mp.weixin.qq.com/s/oxBAl8mNyZOeCvEDNNLNJA](https://mp.weixin.qq.com/s/oxBAl8mNyZOeCvEDNNLNJA) |
+| 3 | 当网站试图反杀挖洞 AI：一次提示注入怎样跨过权限边界 | Doonsec | [https://mp.weixin.qq.com/s/MypBvW-0h3KmNYhRub9UKQ](https://mp.weixin.qq.com/s/MypBvW-0h3KmNYhRub9UKQ) |
+| 4 | 从外网到域控：一次完整的红队内网渗透实录 | Doonsec | [https://mp.weixin.qq.com/s/C3gA9tnVLPLZi1JmkgAYUA](https://mp.weixin.qq.com/s/C3gA9tnVLPLZi1JmkgAYUA) |
 
 ### 威胁情报
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 戳破合法的面具：银狐类活动中合法签名远控与深层驻留技术分析 | Doonsec | [https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw](https://mp.weixin.qq.com/s/IBK1-KVyAb8_8HLQUiHkPw) |
-| 2 | 威胁情报 | 又是一起，威胁行为者出售1.85亿行某知名消费信贷数据库 | Doonsec | [https://mp.weixin.qq.com/s/q3AeBpaEy6MuK32qkNMR4w](https://mp.weixin.qq.com/s/q3AeBpaEy6MuK32qkNMR4w) |
+| 1 | 威胁情报 | 连续作案：同一卖家三度挂牌中国贷后数据 | Doonsec | [https://mp.weixin.qq.com/s/vg2ShIcmxk-f7KHevR6uuA](https://mp.weixin.qq.com/s/vg2ShIcmxk-f7KHevR6uuA) |
 
 ### 安全运营
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 【安全运营】SOAR能力建设 | Doonsec | [https://mp.weixin.qq.com/s/GwxA4-r9WS3P1Onh39-pWQ](https://mp.weixin.qq.com/s/GwxA4-r9WS3P1Onh39-pWQ) |
-| 2 | ByteSRC发布《安全报告处置规则及奖励计划 V7.0》 | Doonsec | [https://mp.weixin.qq.com/s/ehmsAGQlHZ3qah0LBwHHfg](https://mp.weixin.qq.com/s/ehmsAGQlHZ3qah0LBwHHfg) |
-| 3 | 天融信出席CHITEC大会，分享AI攻击下的安全运营新思路 | Doonsec | [https://mp.weixin.qq.com/s/DSiLaAFk17cl6sJXeCUb6Q](https://mp.weixin.qq.com/s/DSiLaAFk17cl6sJXeCUb6Q) |
+| 1 | CCF A类顶会AAAI 2026论文解读xa0|中国科学院研究团队提出GARNET：破解安全运营中的告警洪流，让大模型沿着告警图“顺藤摸瓜” | Doonsec | [https://mp.weixin.qq.com/s/Y02OIDX5aTwLEiygvj2vnw](https://mp.weixin.qq.com/s/Y02OIDX5aTwLEiygvj2vnw) |
+| 2 | 「安全运营 Debug系列」00-IPDRR 是一张体检表，不是一张路线图 | Doonsec | [https://mp.weixin.qq.com/s/ZY7GuBmKo4_rjBQTv_TFCw](https://mp.weixin.qq.com/s/ZY7GuBmKo4_rjBQTv_TFCw) |
 
 ### 信息泄露
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 | 富士康遭遇数据泄露：超20万条求职者记录、员工身份信息及供应链数据被公开兜售 | Doonsec | [https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag](https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag) |
-| 2 | New Balance日本发生数据泄露，KARTE遭攻击致374万条记录暴露 | Doonsec | [https://mp.weixin.qq.com/s/NDPk0PjXBBpWu_UsCBeQSw](https://mp.weixin.qq.com/s/NDPk0PjXBBpWu_UsCBeQSw) |
-| 3 | 新百伦日本公司遭遇第三方数据泄露，374万条客户记录受影响 | Doonsec | [https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA](https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA) |
-
-### 供应链
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 | 富士康遭遇数据泄露：超20万条求职者记录、员工身份信息及供应链数据被公开兜售 | Doonsec | [https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag](https://mp.weixin.qq.com/s/NDKejdWuiofAlWosidYMag) |
-| 2 | 新百伦日本公司遭遇第三方数据泄露，374万条客户记录受影响 | Doonsec | [https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA](https://mp.weixin.qq.com/s/JICT8MuZvaxZ_3b-76diWA) |
+| 1 | 台湾中华电信数据泄露 | Doonsec | [https://mp.weixin.qq.com/s/YkqBqf9aziMGt_NGpuDF8Q](https://mp.weixin.qq.com/s/YkqBqf9aziMGt_NGpuDF8Q) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-11/2026-W49/2026-11-30/`
+文章已归档到: `doc/2026/2026-12/2026-W49/2026-12-01/`
 
 ## 🔗 数据源说明
 
@@ -217,8 +182,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 16 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 2 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 20 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 2 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -227,5 +192,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-11-30 20:57:41*
+*生成时间: 2026-12-01 15:03:24*
 *报告工具: 微信文章安全归档系统*
