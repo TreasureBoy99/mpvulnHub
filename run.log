@@ -139260,3 +139260,49 @@
 2026-12-06 01:32:21,765 - INFO - === 跳过二进制文件处理，只更新data.json ===
 2026-12-06 01:32:21,835 - INFO - 已更新data.json，添加了 0 个URL
 2026-12-06 01:32:21,835 - INFO - === 执行完成 ===
+2026-12-06 13:00:08,088 - INFO - === 开始执行微信文章归档工具 ===
+2026-12-06 13:00:08,088 - INFO - 🚀 Security Monitor Starting... Platform: Discord
+2026-12-06 13:00:08,088 - INFO - 正在发送Discord启动通知...
+2026-12-06 13:00:09,705 - INFO - Discord启动通知发送结果: 204
+2026-12-06 13:00:09,708 - INFO - 数据文件: data.json
+2026-12-06 13:00:09,708 - INFO - 可执行文件: ./bin/wechatmp2markdown-v1.1.11_linux_amd64
+2026-12-06 13:00:09,708 - INFO - 文档目录: doc
+2026-12-06 13:00:09,828 - INFO - 已加载 55243 条历史记录
+2026-12-06 13:00:09,829 - INFO - === 开始今日拉取 ===
+2026-12-06 13:00:09,829 - INFO - 开始获取Doonsec RSS
+2026-12-06 13:00:09,829 - INFO - 目标日期: 2026-12-06
+2026-12-06 13:00:11,162 - INFO - Doonsec RSS请求成功
+2026-12-06 13:00:11,162 - ERROR - Doonsec RSS解析失败: mismatched tag: line 18, column 2
+2026-12-06 13:00:11,163 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-06.md
+2026-12-06 13:00:11,227 - INFO - ChainReactors md文件下载状态码: 404
+2026-12-06 13:00:11,227 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-06.md 状态码: 404
+2026-12-06 13:00:11,227 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-06.md
+2026-12-06 13:00:11,279 - INFO - BruceFeIix md文件下载状态码: 200
+2026-12-06 13:00:11,280 - INFO - BruceFeIix获取到 12 个URL
+2026-12-06 13:00:11,280 - INFO - === 开始处理 2026-12-06 的数据 ===
+2026-12-06 13:00:11,280 - INFO - Doonsec原始数据: 0 个
+2026-12-06 13:00:11,280 - INFO - ChainReactors原始数据: 0 个
+2026-12-06 13:00:11,280 - INFO - BruceFeIix原始数据: 12 个
+2026-12-06 13:00:11,280 - INFO - 开始处理Doonsec数据...
+2026-12-06 13:00:11,280 - INFO - 开始处理ChainReactors数据...
+2026-12-06 13:00:11,280 - INFO - 开始处理BruceFeIix数据...
+2026-12-06 13:00:11,280 - INFO - 去重后共 12 个URL待处理，跳过 0 个重复URL
+2026-12-06 13:00:11,281 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 12 个
+2026-12-06 13:00:11,281 - INFO - === 开始关键词过滤 ===
+2026-12-06 13:00:11,281 - INFO - 关键词过滤: 匹配 4 个，跳过 8 个
+2026-12-06 13:00:11,281 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 4 个
+2026-12-06 13:00:11,286 - INFO - 已创建每日报告: md/2026-12-06.md
+2026-12-06 13:00:11,286 - INFO - === 跳过二进制文件处理，只更新data.json ===
+2026-12-06 13:00:11,287 - INFO - 正在发送Discord通知:  ] [二手5G路由器到手竟自带陌生人的Tailscale后门
+2026-12-06 13:00:11,804 - INFO - Discord通知发送结果: 204
+2026-12-06 13:00:11,805 - INFO - 正在发送Discord通知:  ] [【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知
+2026-12-06 13:00:12,053 - INFO - Discord通知发送结果: 204
+2026-12-06 13:00:12,054 - INFO - 正在发送Discord通知:  ] [工具输出注入检测与净化
+2026-12-06 13:00:12,325 - INFO - Discord通知发送结果: 204
+2026-12-06 13:00:12,326 - INFO - 正在发送Discord通知:  ] [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布
+2026-12-06 13:00:12,591 - INFO - Discord通知发送结果: 204
+2026-12-06 13:00:12,674 - INFO - 已更新data.json，添加了 4 个URL
+2026-12-06 13:00:12,675 - INFO - 已创建每日报告: md/2026-12-06.md
+2026-12-06 13:00:12,675 - INFO - 正在发送Discord日报通知: 2026-12-06
+2026-12-06 13:00:12,946 - INFO - Discord日报发送结果: 204
+2026-12-06 13:00:12,947 - INFO - === 执行完成 ===
