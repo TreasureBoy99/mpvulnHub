@@ -1,20 +1,18 @@
-# 2026-12-05 安全威胁态势报告
+# 2026-12-06 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 17
+- **总文章数**: 4
 - **数据源分布**:
-  - BruceFeIix: 17篇
+  - BruceFeIix: 4篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 8篇
-- **攻击技术**: 2篇
-- **威胁情报**: 2篇
-- **供应链**: 1篇
+- **攻击技术**: 3篇
 
 ### 漏洞类型分析
+- **系统漏洞**: 1篇
 
 ## 🔍 匹配规则
 
@@ -63,64 +61,26 @@
 
 ### BruceFeIix
 
-- [ ] [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415) (发布日期: 2026-12-05)
-- [ ] [vBulletin2Shell：无需登录即可运行命令的严重漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b) (发布日期: 2026-12-05)
-- [ ] [PLC2Shell: CODESYS 严重漏洞可使黑客无需密码即可接管工业控制器](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5) (发布日期: 2026-12-05)
-- [ ] [AI与云安全事件案例分析周报 | 2026.11.30- 2026.12.04](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500475&idx=1&sn=e82ba0623f46c6acff931515fcd7c8d5) (发布日期: 2026-12-05)
-- [ ] [从AI对密码学的威胁想开去](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490120&idx=1&sn=986cc8265d7d4ea8efcb8988a1731fea) (发布日期: 2026-12-05)
-- [ ] [安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961) (发布日期: 2026-12-05)
-- [ ] [供应链安全威胁档案周报——W49](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df) (发布日期: 2026-12-05)
-- [ ] [每周高级威胁情报解读(2026.11.27~12.03)](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156) (发布日期: 2026-12-05)
-- [ ] [【安全圈】Linux内核21年漏洞：IPv6包绕过防火墙](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2) (发布日期: 2026-12-05)
-- [ ] [CNVD第47期周报：0day漏洞占比达77%；AWS监测AI系统成增长最快攻击目标，利用尝试一年增约800%｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca) (发布日期: 2026-12-05)
-- [ ] [工程中心受邀出席学科建设与科研管理交流大会 共探医疗行业网络与数据安全治理新路径](https://mp.weixin.qq.com/s?__biz=MzU5OTQ0NzY3Ng==&mid=2247505755&idx=1&sn=a1e77289d002c5052141104cd0045d61) (发布日期: 2026-12-05)
-- [ ] [从最近两个月完成的48个项目看 AI 红队和人工红队的区别](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502268&idx=1&sn=09f040ac270ef9f9ec451cbd869ce613) (发布日期: 2026-12-05)
-- [ ] [8家巨头联名示警：AI正在撬动互联网加密](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544712&idx=1&sn=636f86a354a25544d181e9d0b9288d78) (发布日期: 2026-12-05)
-- [ ] [【火绒安全周报】勒索组织公开拍卖英伟达绝密数据/六福集团遇数据安全事件](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539202&idx=2&sn=aec7ffc3b909386bec70b700fc1041f3) (发布日期: 2026-12-05)
-- [ ] [关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502714&idx=1&sn=c6ae1b5374450ef983de9931be6e3663) (发布日期: 2026-12-05)
-- [ ] [【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330）](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b) (发布日期: 2026-12-05)
-- [ ] [抖音生活服务反爬专测上线！漏洞奖金1000元起步！](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4) (发布日期: 2026-12-05)
+- [ ] [二手5G路由器到手竟自带陌生人的Tailscale后门](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190247&idx=1&sn=762762c6bfb166e7093c204857461d66) (发布日期: 2026-12-06)
+- [ ] [【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=2&sn=d79a15eb258766695db6938e5a6bdb47) (发布日期: 2026-12-06)
+- [ ] [工具输出注入检测与净化](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497358&idx=1&sn=58dbeeb1056d342f3211f9904d7611bc) (发布日期: 2026-12-06)
+- [ ] [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118142&idx=1&sn=b68bd1a82439d2f6c970ca229fb79a0d) (发布日期: 2026-12-06)
 
 
 ## 🎯 威胁详情分析
-
-### 漏洞利用
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415) |
-| 2 |  ] [vBulletin2Shell：无需登录即可运行命令的严重漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=2&sn=f802a8346e78796f852bebe46a9c088b) |
-| 3 |  ] [PLC2Shell: CODESYS 严重漏洞可使黑客无需密码即可接管工业控制器 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527897&idx=1&sn=3606b51285994558899a29d66586cec5) |
-| 4 |  ] [安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961) |
-| 5 |  ] [【安全圈】Linux内核21年漏洞：IPv6包绕过防火墙 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080201&idx=3&sn=5eaaa16aaf202e262bb5707bca740cf2) |
-| 6 |  ] [CNVD第47期周报：0day漏洞占比达77%；AWS监测AI系统成增长最快攻击目标，利用尝试一年增约800%｜牛览 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143467&idx=2&sn=a0419cc26ab21e45907f54d0d0831fca) |
-| 7 |  ] [【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b) |
-| 8 |  ] [抖音生活服务反爬专测上线！漏洞奖金1000元起步！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415) |
-| 2 |  ] [【漏洞通告】vBulletin contententry_editor 接口 PHP 对象注入远程代码执行漏洞（CVE-2026-137330） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526607&idx=1&sn=2b3fcb56240627a2b437af829bbd806b) |
-
-### 威胁情报
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [每周高级威胁情报解读(2026.11.27~12.03) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156) |
-| 2 |  ] [关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502714&idx=1&sn=c6ae1b5374450ef983de9931be6e3663](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502714&idx=1&sn=c6ae1b5374450ef983de9931be6e3663) |
-
-### 供应链
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [供应链安全威胁档案周报——W49 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df) |
+| 1 |  ] [【安全圈】Roblox反作弊注入资源管理器 外挂警告被标成系统通知 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=2&sn=d79a15eb258766695db6938e5a6bdb47](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080216&idx=2&sn=d79a15eb258766695db6938e5a6bdb47) |
+| 2 |  ] [工具输出注入检测与净化 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497358&idx=1&sn=58dbeeb1056d342f3211f9904d7611bc](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497358&idx=1&sn=58dbeeb1056d342f3211f9904d7611bc) |
+| 3 |  ] [用创新重估价值｜极客公园 2026 年度「InnoForce 50」发布 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118142&idx=1&sn=b68bd1a82439d2f6c970ca229fb79a0d](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653118142&idx=1&sn=b68bd1a82439d2f6c970ca229fb79a0d) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W49/2026-12-05/`
+文章已归档到: `doc/2026/2026-12/2026-W49/2026-12-06/`
 
 ## 🔗 数据源说明
 
@@ -131,8 +91,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 8 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
+- **攻击技术** 是今日主要威胁类型，共 3 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -141,5 +101,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-05 16:53:56*
+*生成时间: 2026-12-06 13:00:12*
 *报告工具: 微信文章安全归档系统*
