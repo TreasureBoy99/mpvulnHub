@@ -1,18 +1,21 @@
-# 2026-12-07 安全威胁态势报告
+# 2026-12-08 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 4
+- **总文章数**: 13
 - **数据源分布**:
-  - BruceFeIix: 4篇
+  - BruceFeIix: 13篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 1篇
-- **攻击技术**: 1篇
+- **漏洞利用**: 7篇
+- **威胁情报**: 2篇
+- **安全运营**: 2篇
+- **供应链**: 1篇
 
 ### 漏洞类型分析
+- **网络攻击**: 2篇
 
 ## 🔍 匹配规则
 
@@ -61,10 +64,19 @@
 
 ### BruceFeIix
 
-- [ ] [多模态注入跨通道攻击面分析](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed) (发布日期: 2026-12-07)
-- [ ] [比特币加密体系为何依然安全](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190259&idx=1&sn=bee02dc8c0a6b4d5881ee855b15111a0) (发布日期: 2026-12-07)
-- [ ] [AI 网络防火墙：为什么传统安全必须进化](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487049&idx=1&sn=259d0620077b750a026f25a8791cbaf3) (发布日期: 2026-12-07)
-- [ ] [【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1) (发布日期: 2026-12-07)
+- [ ] [CVE-2010-2883漏洞分析报告](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625172&idx=1&sn=de3a2b55be131e711ec1c93d34560b1b) (发布日期: 2026-12-08)
+- [ ] [【漏洞通告】Microsoft Exchange Server欺骗漏洞（CVE-2026-145693）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494431&idx=1&sn=cd806b9506bb14fa0b89a36b68cd960a) (发布日期: 2026-12-08)
+- [ ] [Apache 不打算修复这个严重的 Submarine 漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=2&sn=79c4774b0caf32001af50e9918f99467) (发布日期: 2026-12-08)
+- [ ] [React Router 漏洞：无需登录即可导致 web 应用崩溃](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=1&sn=7f482ea4cb2852859083289d670614d8) (发布日期: 2026-12-08)
+- [ ] [CNCERT | 关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=3&sn=52823ff7365a59f69e281cd6782707d7) (发布日期: 2026-12-08)
+- [ ] [从定期扫描到持续检测：AI时代的漏洞管理正在发生变化](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544719&idx=1&sn=3ed5a9ec886eb658a745564d18fc3bed) (发布日期: 2026-12-08)
+- [ ] [【在野利用】Microsoft Exchange Server OWA 跨站脚本漏洞(CVE-2026-145693)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508346&idx=1&sn=16d9e2e64ed1fbd0e89b6bf91596cd2b) (发布日期: 2026-12-08)
+- [ ] [披露期缩到 30 天，你的漏洞 SLA 还转得动吗](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143495&idx=1&sn=c216e72905e250c25a85102604f80119) (发布日期: 2026-12-08)
+- [ ] [威胁情报｜DocSend 文档钓鱼，窃取钱包助记词与密码](https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506678&idx=1&sn=244b5506d5134ccb61d6288efa03427e) (发布日期: 2026-12-08)
+- [ ] [【MMSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启](https://mp.weixin.qq.com/s?__biz=MzI2OTYzOTQzNw==&mid=2247489690&idx=1&sn=7f3a897139e526cee35ec2c553f0859f) (发布日期: 2026-12-08)
+- [ ] [【OSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495136&idx=1&sn=ecdfb94924b08a94814f561fc867edd0) (发布日期: 2026-12-08)
+- [ ] [360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587361&idx=1&sn=4273b4270b873c35253972d80595985c) (发布日期: 2026-12-08)
+- [ ] [【安全圈】芝奇官网下载链接被篡改：灯控包藏后门，官方沉默](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080255&idx=2&sn=ed0c8899d6e70ed883bcfddfa8b0d3ac) (发布日期: 2026-12-08)
 
 
 ## 🎯 威胁详情分析
@@ -73,18 +85,38 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【安全圈】6亿条AI假数据守株待兔，漏洞网站专钓黑产 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080235&idx=2&sn=1f36ab5f877c5bdadd08a3312ddfeac1) |
+| 1 |  ] [CVE-2010-2883漏洞分析报告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625172&idx=1&sn=de3a2b55be131e711ec1c93d34560b1b](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625172&idx=1&sn=de3a2b55be131e711ec1c93d34560b1b) |
+| 2 |  ] [【漏洞通告】Microsoft Exchange Server欺骗漏洞（CVE-2026-145693） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494431&idx=1&sn=cd806b9506bb14fa0b89a36b68cd960a](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494431&idx=1&sn=cd806b9506bb14fa0b89a36b68cd960a) |
+| 3 |  ] [Apache 不打算修复这个严重的 Submarine 漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=2&sn=79c4774b0caf32001af50e9918f99467](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=2&sn=79c4774b0caf32001af50e9918f99467) |
+| 4 |  ] [React Router 漏洞：无需登录即可导致 web 应用崩溃 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=1&sn=7f482ea4cb2852859083289d670614d8](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527905&idx=1&sn=7f482ea4cb2852859083289d670614d8) |
+| 5 |  ] [从定期扫描到持续检测：AI时代的漏洞管理正在发生变化 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544719&idx=1&sn=3ed5a9ec886eb658a745564d18fc3bed](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544719&idx=1&sn=3ed5a9ec886eb658a745564d18fc3bed) |
+| 6 |  ] [【在野利用】Microsoft Exchange Server OWA 跨站脚本漏洞(CVE-2026-145693)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508346&idx=1&sn=16d9e2e64ed1fbd0e89b6bf91596cd2b](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508346&idx=1&sn=16d9e2e64ed1fbd0e89b6bf91596cd2b) |
+| 7 |  ] [披露期缩到 30 天，你的漏洞 SLA 还转得动吗 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143495&idx=1&sn=c216e72905e250c25a85102604f80119](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143495&idx=1&sn=c216e72905e250c25a85102604f80119) |
 
-### 攻击技术
+### 威胁情报
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [多模态注入跨通道攻击面分析 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed](https://mp.weixin.qq.com/s?__biz=MzA4ODEyODA3MQ==&mid=2247497359&idx=1&sn=bbe7f63ecc5d5181efe588524fe054ed) |
+| 1 |  ] [CNCERT | 关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=3&sn=52823ff7365a59f69e281cd6782707d7](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269032&idx=3&sn=52823ff7365a59f69e281cd6782707d7) |
+| 2 |  ] [威胁情报｜DocSend 文档钓鱼，窃取钱包助记词与密码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506678&idx=1&sn=244b5506d5134ccb61d6288efa03427e](https://mp.weixin.qq.com/s?__biz=MzU4ODQ3NTM2OA==&mid=2247506678&idx=1&sn=244b5506d5134ccb61d6288efa03427e) |
+
+### 安全运营
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [【MMSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2OTYzOTQzNw==&mid=2247489690&idx=1&sn=7f3a897139e526cee35ec2c553f0859f](https://mp.weixin.qq.com/s?__biz=MzI2OTYzOTQzNw==&mid=2247489690&idx=1&sn=7f3a897139e526cee35ec2c553f0859f) |
+| 2 |  ] [【OSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495136&idx=1&sn=ecdfb94924b08a94814f561fc867edd0](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495136&idx=1&sn=ecdfb94924b08a94814f561fc867edd0) |
+
+### 供应链
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587361&idx=1&sn=4273b4270b873c35253972d80595985c](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587361&idx=1&sn=4273b4270b873c35253972d80595985c) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W50/2026-12-07/`
+文章已归档到: `doc/2026/2026-12/2026-W50/2026-12-08/`
 
 ## 🔗 数据源说明
 
@@ -95,8 +127,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 1 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 7 篇相关文章
+- **网络攻击** 是今日主要漏洞类型，共 2 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -105,5 +137,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-07 21:32:33*
+*生成时间: 2026-12-08 23:18:10*
 *报告工具: 微信文章安全归档系统*
