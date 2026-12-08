@@ -139454,3 +139454,67 @@
 2026-12-08 10:21:04,951 - INFO - === 跳过二进制文件处理，只更新data.json ===
 2026-12-08 10:21:05,020 - INFO - 已更新data.json，添加了 0 个URL
 2026-12-08 10:21:05,020 - INFO - === 执行完成 ===
+2026-12-08 23:18:03,979 - INFO - === 开始执行微信文章归档工具 ===
+2026-12-08 23:18:03,979 - INFO - 🚀 Security Monitor Starting... Platform: Discord
+2026-12-08 23:18:03,979 - INFO - 正在发送Discord启动通知...
+2026-12-08 23:18:04,645 - INFO - Discord启动通知发送结果: 204
+2026-12-08 23:18:04,647 - INFO - 数据文件: data.json
+2026-12-08 23:18:04,647 - INFO - 可执行文件: ./bin/wechatmp2markdown-v1.1.11_linux_amd64
+2026-12-08 23:18:04,647 - INFO - 文档目录: doc
+2026-12-08 23:18:04,769 - INFO - 已加载 55251 条历史记录
+2026-12-08 23:18:04,770 - INFO - === 开始今日拉取 ===
+2026-12-08 23:18:04,770 - INFO - 开始获取Doonsec RSS
+2026-12-08 23:18:04,770 - INFO - 目标日期: 2026-12-08
+2026-12-08 23:18:05,862 - INFO - Doonsec RSS请求成功
+2026-12-08 23:18:05,862 - ERROR - Doonsec RSS解析失败: mismatched tag: line 18, column 2
+2026-12-08 23:18:05,863 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-08.md
+2026-12-08 23:18:05,980 - INFO - ChainReactors md文件下载状态码: 404
+2026-12-08 23:18:05,980 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2026/2026-12-08.md 状态码: 404
+2026-12-08 23:18:05,981 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2026/2026-12-08.md
+2026-12-08 23:18:06,083 - INFO - BruceFeIix md文件下载状态码: 200
+2026-12-08 23:18:06,084 - INFO - BruceFeIix获取到 37 个URL
+2026-12-08 23:18:06,084 - INFO - === 开始处理 2026-12-08 的数据 ===
+2026-12-08 23:18:06,084 - INFO - Doonsec原始数据: 0 个
+2026-12-08 23:18:06,084 - INFO - ChainReactors原始数据: 0 个
+2026-12-08 23:18:06,084 - INFO - BruceFeIix原始数据: 37 个
+2026-12-08 23:18:06,084 - INFO - 开始处理Doonsec数据...
+2026-12-08 23:18:06,084 - INFO - 开始处理ChainReactors数据...
+2026-12-08 23:18:06,084 - INFO - 开始处理BruceFeIix数据...
+2026-12-08 23:18:06,084 - INFO - 去重后共 37 个URL待处理，跳过 0 个重复URL
+2026-12-08 23:18:06,084 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 37 个
+2026-12-08 23:18:06,084 - INFO - === 开始关键词过滤 ===
+2026-12-08 23:18:06,085 - INFO - 关键词过滤: 匹配 13 个，跳过 24 个
+2026-12-08 23:18:06,085 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 13 个
+2026-12-08 23:18:06,090 - INFO - 已创建每日报告: md/2026-12-08.md
+2026-12-08 23:18:06,090 - INFO - === 跳过二进制文件处理，只更新data.json ===
+2026-12-08 23:18:06,090 - INFO - 正在发送Discord通知:  ] [CVE-2010-2883漏洞分析报告
+2026-12-08 23:18:06,501 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:06,502 - INFO - 正在发送Discord通知:  ] [【漏洞通告】Microsoft Exchange Server欺骗漏洞（CVE-2026-145693）
+2026-12-08 23:18:06,877 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:06,879 - INFO - 正在发送Discord通知:  ] [Apache 不打算修复这个严重的 Submarine 漏洞
+2026-12-08 23:18:07,158 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:07,159 - INFO - 正在发送Discord通知:  ] [React Router 漏洞：无需登录即可导致 web 应用崩溃
+2026-12-08 23:18:07,410 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:07,411 - INFO - 正在发送Discord通知:  ] [CNCERT | 关于“银狐”木马“灰鹦（G04）”团伙攻击态势深入分析报告
+2026-12-08 23:18:07,772 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:07,773 - INFO - 正在发送Discord通知:  ] [从定期扫描到持续检测：AI时代的漏洞管理正在发生变化
+2026-12-08 23:18:08,334 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:08,335 - INFO - 正在发送Discord通知:  ] [【在野利用】Microsoft Exchange Server OWA 跨站脚本漏洞(CVE-2026-145693)安全风险通告
+2026-12-08 23:18:08,582 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:08,583 - INFO - 正在发送Discord通知:  ] [披露期缩到 30 天，你的漏洞 SLA 还转得动吗
+2026-12-08 23:18:08,884 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:08,885 - INFO - 正在发送Discord通知:  ] [威胁情报｜DocSend 文档钓鱼，窃取钱包助记词与密码
+2026-12-08 23:18:09,697 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:09,698 - INFO - 正在发送Discord通知:  ] [【MMSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启
+2026-12-08 23:18:09,971 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:09,972 - INFO - 正在发送Discord通知:  ] [【OSRC助力】百万奖池，冠军最高50万！阿里Agent攻防挑战赛报名开启
+2026-12-08 23:18:10,224 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:10,225 - INFO - 正在发送Discord通知:  ] [360发布11月勒索软件态势报告：攻击链走向AI化，供应链、OT 资产成新软肋
+2026-12-08 23:18:10,554 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:10,556 - INFO - 正在发送Discord通知:  ] [【安全圈】芝奇官网下载链接被篡改：灯控包藏后门，官方沉默
+2026-12-08 23:18:10,872 - INFO - Discord通知发送结果: 204
+2026-12-08 23:18:10,955 - INFO - 已更新data.json，添加了 13 个URL
+2026-12-08 23:18:10,956 - INFO - 已创建每日报告: md/2026-12-08.md
+2026-12-08 23:18:10,956 - INFO - 正在发送Discord日报通知: 2026-12-08
+2026-12-08 23:18:11,506 - INFO - Discord日报发送结果: 204
+2026-12-08 23:18:11,507 - INFO - === 执行完成 ===
