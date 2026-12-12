@@ -1,4 +1,4 @@
-# 2026-12-10 安全威胁态势报告
+# 2026-12-12 安全威胁态势报告
 
 ## 📊 数据概览
 
@@ -9,13 +9,13 @@
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 16篇
-- **攻击技术**: 9篇
-- **安全运营**: 2篇
-- **威胁情报**: 1篇
+- **漏洞利用**: 13篇
+- **攻击技术**: 7篇
+- **安全运营**: 5篇
+- **供应链**: 1篇
 
 ### 漏洞类型分析
-- **系统漏洞**: 1篇
+- **系统漏洞**: 2篇
 
 ## 🔍 匹配规则
 
@@ -64,32 +64,32 @@
 
 ### BruceFeIix
 
-- [ ] [【已复现】Microsoft IIS ASP.NET 远程代码执行漏洞（CVE-2026-142748）](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345) (发布日期: 2026-12-10)
-- [ ] [漏洞通告 | .NET Framework 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca) (发布日期: 2026-12-10)
-- [ ] [【安全更新】微软12月安全更新多个产品高危漏洞通告：部分在野利用与PoC公开](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11) (发布日期: 2026-12-10)
-- [ ] [【漏洞通告】Microsoft .NET Framework远程代码执行漏洞（CVE-2026-142748）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09) (发布日期: 2026-12-10)
-- [ ] [Linux 两周披露2300余条CVE，近9年前的TCP漏洞仍可被利用](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=3&sn=b83b24518bbcba8c34a92601e3b41101) (发布日期: 2026-12-10)
-- [ ] [银狐木马深度剖析：动调追踪 C2 通信链，拆解杀软对抗的“四种命”](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=2&sn=93c422cd0cd703e94faf4d97403a1c4e) (发布日期: 2026-12-10)
-- [ ] [Ivanti 提醒注意 ITSM 满分 RCE 漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db) (发布日期: 2026-12-10)
-- [ ] [ASP.NET Framework 远程执行代码漏洞（CVE-2026-142748）](https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486438&idx=1&sn=972fcdfedac327db6376c92bde5dc8ea) (发布日期: 2026-12-10)
-- [ ] [【漏洞提示】NemesIIS（CVE-2026-142748）：IIS + ASP.NET Framework 未授权远程代码执行](https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f) (发布日期: 2026-12-10)
-- [ ] [【漏洞通告】.NET Framework 远程代码执行](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1) (发布日期: 2026-12-10)
-- [ ] [【漏洞通告】.NET Framework 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8) (发布日期: 2026-12-10)
-- [ ] [微软12月补丁日多个产品安全漏洞风险通告：1个在野利用、54个紧急漏洞](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508359&idx=1&sn=2b143c89b074af865fc8811f2cbd7d22) (发布日期: 2026-12-10)
-- [ ] [AI密码分析触发迁移警报：Anthropic、OpenAI确认发现密码学弱点](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521703&idx=1&sn=a26527005410cfd62bd2302800ab78ec) (发布日期: 2026-12-10)
-- [ ] [【安全圈】微软单月修1541个漏洞：补丁星期二纪录再刷新](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=2&sn=bf2c37216810b4ff6c8824d52c4a3d67) (发布日期: 2026-12-10)
-- [ ] [【安全圈】22万台安卓出厂预装后门：恢复出厂设置也删不掉](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=1&sn=35fcaef0570057aae45b0fa7b81792c3) (发布日期: 2026-12-10)
-- [ ] [瓜分现金奖池！BSRC 2026年终奖狂欢指南！](https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545421&idx=1&sn=3cbb44a9a53198351bd914383b86f6ae) (发布日期: 2026-12-10)
-- [ ] [AI 编程智能体遭提示注入：域名诱导推送全部分支与标签](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd) (发布日期: 2026-12-10)
-- [ ] [“扫地僧”现世，国产大模型实现漏洞从“发现”到“利用”的关键跃升](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269126&idx=1&sn=2838ca364d84c9068e614ec3c3e6e225) (发布日期: 2026-12-10)
-- [ ] [2026-12微软漏洞通告](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539290&idx=2&sn=00a1a397564b7dae3e09cd70a740b755) (发布日期: 2026-12-10)
-- [ ] [如果密码学被攻破，我们的账号还安全吗？](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539290&idx=1&sn=c59b5def4cde861b212de01e7f6c4469) (发布日期: 2026-12-10)
-- [ ] [活动预告｜AI时代的企业安全攻防实战分享](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502285&idx=1&sn=0a168c062fde469e515921140363d6db) (发布日期: 2026-12-10)
-- [ ] [雷神众测漏洞周报2026.11.30-2026.12.6](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504051&idx=1&sn=1f9df0fdb5137a505cd70c21cf232605) (发布日期: 2026-12-10)
-- [ ] [【风险提示-已复现】天融信关于Microsoft IIS ASP.NET远程代码执行漏洞(CVE-2026-142748)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6) (发布日期: 2026-12-10)
-- [ ] [SOAPA架构面向智能体时代升级：重新定义AI增强型SOC](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544735&idx=1&sn=72b5a0c260f1f1ce400cc85524674715) (发布日期: 2026-12-10)
-- [ ] [国内首家！360大模型卫士荣获《人工智能安全运营平台检测证书（增强级）》](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587375&idx=1&sn=26aed66cf21d4cd6e663af6ab2370cee) (发布日期: 2026-12-10)
-- [ ] [全面负责AI安全的CISO涨薪概率翻倍；微软警告AI智能体突破人类控制，呼吁立法限制高风险AI能力｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143526&idx=2&sn=1c37b2e4b48cf3eef35521008fd34256) (发布日期: 2026-12-10)
+- [ ] [【漏洞通告】Apache HTTP Server远程代码执行漏洞（CVE-2026-137827）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080) (发布日期: 2026-12-12)
+- [ ] [【已复现】Microsoft IIS远程代码执行漏洞（CVE-2026-105519）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288) (发布日期: 2026-12-12)
+- [ ] [椭圆曲线加密算法(ECC)的历史与八卦](https://mp.weixin.qq.com/s?__biz=MzUzMjQyMDE3Ng==&mid=2247490142&idx=1&sn=4dd8af5745cbaadef8fac19881c09ae1) (发布日期: 2026-12-12)
+- [ ] [微软再发紧急补丁！IIS 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6) (发布日期: 2026-12-12)
+- [ ] [血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521762&idx=1&sn=35e71a71f48eca4a343a298e3237771e) (发布日期: 2026-12-12)
+- [ ] [AI与云安全事件案例分析周报｜2026.12.07 - 2026.12.11](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500489&idx=1&sn=d92b2afca1d4c5537cb5541af7470b6f) (发布日期: 2026-12-12)
+- [ ] [【在野利用，已复现】Microsoft IIS 远程代码执行漏洞(CVE-2026-105519)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3) (发布日期: 2026-12-12)
+- [ ] [Palo Alto: PAN-OS 新漏洞已遭活跃利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=3&sn=2cb8d53ed8aad474abb0341c01d99614) (发布日期: 2026-12-12)
+- [ ] [Fortinet：FortiManager 严重漏洞已遭利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=2&sn=7a7a18b03c6b81cc9438d585064464f1) (发布日期: 2026-12-12)
+- [ ] [微软紧急修复已遭利用的 IIS 新 0day](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=1&sn=d322e8c11a865597a56613261b3f3007) (发布日期: 2026-12-12)
+- [ ] [用 7 个智能体改造安全运营：一家大型工业集团的 AI 落地实践](https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390924&idx=1&sn=6287defe8463fab9be642e0b16344bb7) (发布日期: 2026-12-12)
+- [ ] [AI Agent商业化落地，安全运营正成为重要突破口](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143556&idx=1&sn=06057cde9b5ac3a4c048c0862e83b758) (发布日期: 2026-12-12)
+- [ ] [【火绒安全周报】雀巢公司疑遭网络攻击/HashiCorp遭供应链攻击](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=3&sn=feb6e288d3623e8656095676be0fe504) (发布日期: 2026-12-12)
+- [ ] [安全通告│请速安装补丁——微软.NET与IIS高危漏洞风险通告](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=1&sn=52025875631b3c99c65b635c8cc840c0) (发布日期: 2026-12-12)
+- [ ] [【风险提示-已复现】天融信关于Apache HTTP Server mod_http2堆破坏漏洞（CVE-2026-137827）的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497179&idx=1&sn=fd65705b9a42ac56f399d66a3108a35b) (发布日期: 2026-12-12)
+- [ ] [ARTEX打出这么多RCE，咋整？](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188897&idx=1&sn=57aa95f235b973a89fce76ed678cf7d2) (发布日期: 2026-12-12)
+- [ ] [关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690) (发布日期: 2026-12-12)
+- [ ] [MiSRC 安全测试行为规范 V1.0](https://mp.weixin.qq.com/s?__biz=MzI2NzI2OTExNA==&mid=2247521169&idx=1&sn=c7d55211f67af55f7a22a3bd3a76f1cc) (发布日期: 2026-12-12)
+- [ ] [Google Cloud CISO 谈智能体安全与 SOC 的未来](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487093&idx=1&sn=813f9a8a4b13bf3d3436eca9a5e59f32) (发布日期: 2026-12-12)
+- [ ] [你有成为情报分析师的潜质吗？一张圣诞贺卡，揭开英国情报机构的人才培养秘密！七道谜题，你能解开几道？](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570447&idx=1&sn=8d30977e9c0786070ae793b653eacc5d) (发布日期: 2026-12-12)
+- [ ] [ARTEX打出这么多RCE，咋整？](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544760&idx=2&sn=6f382f8d1ada2b37f7bc22f8d744e8f1) (发布日期: 2026-12-12)
+- [ ] [亮相第三届网络安全创新论坛，360以智能体协同重塑安全运营新战力](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587392&idx=2&sn=f5ecfe61ff2020da18a6093184004b24) (发布日期: 2026-12-12)
+- [ ] [深圳见！BSRC「边界之内，能力之上」白帽技术沙龙报名启动](https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545443&idx=1&sn=0a7d7131df5d7c9e75c93c787363f80c) (发布日期: 2026-12-12)
+- [ ] [【漏洞通告】Microsoft IIS路径等价解析不当漏洞(CVE-2026-105519)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=2&sn=cd6210c8a8cfc80273c8fa7c7c2a87fc) (发布日期: 2026-12-12)
+- [ ] [【漏洞通告】Windows HTTP.sys越界读取漏洞(CVE-2026-145705)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=1&sn=a84231ec75641ba8136374908f967e26) (发布日期: 2026-12-12)
+- [ ] [专题·原创 | 健全我国人工智能安全事件报告制度研究](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269187&idx=1&sn=b6585c75f9b5b48ad87b6d373c182a7c) (发布日期: 2026-12-12)
 
 
 ## 🎯 威胁详情分析
@@ -98,54 +98,52 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【已复现】Microsoft IIS ASP.NET 远程代码执行漏洞（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345) |
-| 2 |  ] [漏洞通告 | .NET Framework 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca) |
-| 3 |  ] [【安全更新】微软12月安全更新多个产品高危漏洞通告：部分在野利用与PoC公开 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=2&sn=e060fb8c190e12695ecd07cfb74ccd11) |
-| 4 |  ] [【漏洞通告】Microsoft .NET Framework远程代码执行漏洞（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09) |
-| 5 |  ] [Linux 两周披露2300余条CVE，近9年前的TCP漏洞仍可被利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=3&sn=b83b24518bbcba8c34a92601e3b41101](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=3&sn=b83b24518bbcba8c34a92601e3b41101) |
-| 6 |  ] [Ivanti 提醒注意 ITSM 满分 RCE 漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db) |
-| 7 |  ] [ASP.NET Framework 远程执行代码漏洞（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486438&idx=1&sn=972fcdfedac327db6376c92bde5dc8ea](https://mp.weixin.qq.com/s?__biz=MzI5MzY2MzM0Mw==&mid=2247486438&idx=1&sn=972fcdfedac327db6376c92bde5dc8ea) |
-| 8 |  ] [【漏洞提示】NemesIIS（CVE-2026-142748）：IIS + ASP.NET Framework 未授权远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f](https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f) |
-| 9 |  ] [【漏洞通告】.NET Framework 远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1) |
-| 10 |  ] [【漏洞通告】.NET Framework 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8) |
-| 11 |  ] [微软12月补丁日多个产品安全漏洞风险通告：1个在野利用、54个紧急漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508359&idx=1&sn=2b143c89b074af865fc8811f2cbd7d22](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508359&idx=1&sn=2b143c89b074af865fc8811f2cbd7d22) |
-| 12 |  ] [【安全圈】微软单月修1541个漏洞：补丁星期二纪录再刷新 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=2&sn=bf2c37216810b4ff6c8824d52c4a3d67](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080276&idx=2&sn=bf2c37216810b4ff6c8824d52c4a3d67) |
-| 13 |  ] [“扫地僧”现世，国产大模型实现漏洞从“发现”到“利用”的关键跃升 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269126&idx=1&sn=2838ca364d84c9068e614ec3c3e6e225](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269126&idx=1&sn=2838ca364d84c9068e614ec3c3e6e225) |
-| 14 |  ] [2026-12微软漏洞通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539290&idx=2&sn=00a1a397564b7dae3e09cd70a740b755](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539290&idx=2&sn=00a1a397564b7dae3e09cd70a740b755) |
-| 15 |  ] [雷神众测漏洞周报2026.11.30-2026.12.6 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504051&idx=1&sn=1f9df0fdb5137a505cd70c21cf232605](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504051&idx=1&sn=1f9df0fdb5137a505cd70c21cf232605) |
-| 16 |  ] [【风险提示-已复现】天融信关于Microsoft IIS ASP.NET远程代码执行漏洞(CVE-2026-142748)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6) |
+| 1 |  ] [【漏洞通告】Apache HTTP Server远程代码执行漏洞（CVE-2026-137827） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080) |
+| 2 |  ] [【已复现】Microsoft IIS远程代码执行漏洞（CVE-2026-105519） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288) |
+| 3 |  ] [微软再发紧急补丁！IIS 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6) |
+| 4 |  ] [血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521762&idx=1&sn=35e71a71f48eca4a343a298e3237771e](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521762&idx=1&sn=35e71a71f48eca4a343a298e3237771e) |
+| 5 |  ] [【在野利用，已复现】Microsoft IIS 远程代码执行漏洞(CVE-2026-105519)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3) |
+| 6 |  ] [Palo Alto: PAN-OS 新漏洞已遭活跃利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=3&sn=2cb8d53ed8aad474abb0341c01d99614](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=3&sn=2cb8d53ed8aad474abb0341c01d99614) |
+| 7 |  ] [Fortinet：FortiManager 严重漏洞已遭利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=2&sn=7a7a18b03c6b81cc9438d585064464f1](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=2&sn=7a7a18b03c6b81cc9438d585064464f1) |
+| 8 |  ] [微软紧急修复已遭利用的 IIS 新 0day | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=1&sn=d322e8c11a865597a56613261b3f3007](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527948&idx=1&sn=d322e8c11a865597a56613261b3f3007) |
+| 9 |  ] [安全通告│请速安装补丁——微软.NET与IIS高危漏洞风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=1&sn=52025875631b3c99c65b635c8cc840c0](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=1&sn=52025875631b3c99c65b635c8cc840c0) |
+| 10 |  ] [【风险提示-已复现】天融信关于Apache HTTP Server mod_http2堆破坏漏洞（CVE-2026-137827）的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497179&idx=1&sn=fd65705b9a42ac56f399d66a3108a35b](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497179&idx=1&sn=fd65705b9a42ac56f399d66a3108a35b) |
+| 11 |  ] [关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690) |
+| 12 |  ] [【漏洞通告】Microsoft IIS路径等价解析不当漏洞(CVE-2026-105519) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=2&sn=cd6210c8a8cfc80273c8fa7c7c2a87fc](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=2&sn=cd6210c8a8cfc80273c8fa7c7c2a87fc) |
+| 13 |  ] [【漏洞通告】Windows HTTP.sys越界读取漏洞(CVE-2026-145705) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=1&sn=a84231ec75641ba8136374908f967e26](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526707&idx=1&sn=a84231ec75641ba8136374908f967e26) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【已复现】Microsoft IIS ASP.NET 远程代码执行漏洞（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493610&idx=1&sn=582ba359e4b80b30b12e1b0496079345) |
-| 2 |  ] [漏洞通告 | .NET Framework 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509123&idx=1&sn=8b292a074b19caf8269d6db96b807aca) |
-| 3 |  ] [【漏洞通告】Microsoft .NET Framework远程代码执行漏洞（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494461&idx=1&sn=e9114f56f0cc5646aae099c9abc21d09) |
-| 4 |  ] [Ivanti 提醒注意 ITSM 满分 RCE 漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527922&idx=1&sn=3c27af1327680d6278db148a53af39db) |
-| 5 |  ] [【漏洞提示】NemesIIS（CVE-2026-142748）：IIS + ASP.NET Framework 未授权远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f](https://mp.weixin.qq.com/s?__biz=MzI1NDg4MTIxMw==&mid=2247486788&idx=1&sn=4680c1c6d0ec9a171c9aa8541235f98f) |
-| 6 |  ] [【漏洞通告】.NET Framework 远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498248&idx=1&sn=2302148ca5a1f7fc909d35f34262f1d1) |
-| 7 |  ] [【漏洞通告】.NET Framework 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498239&idx=1&sn=5ede6f056f172bb82b76c605a785fcd8) |
-| 8 |  ] [AI 编程智能体遭提示注入：域名诱导推送全部分支与标签 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190305&idx=1&sn=73cbeb7f18c816686ca32865360cbacd) |
-| 9 |  ] [【风险提示-已复现】天融信关于Microsoft IIS ASP.NET远程代码执行漏洞(CVE-2026-142748)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497169&idx=1&sn=a99c75ffef62883e542ef9d1b078f7e6) |
-
-### 威胁情报
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [银狐木马深度剖析：动调追踪 C2 通信链，拆解杀软对抗的“四种命” | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=2&sn=93c422cd0cd703e94faf4d97403a1c4e](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625193&idx=2&sn=93c422cd0cd703e94faf4d97403a1c4e) |
+| 1 |  ] [【漏洞通告】Apache HTTP Server远程代码执行漏洞（CVE-2026-137827） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080) |
+| 2 |  ] [【已复现】Microsoft IIS远程代码执行漏洞（CVE-2026-105519） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288) |
+| 3 |  ] [微软再发紧急补丁！IIS 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6) |
+| 4 |  ] [【在野利用，已复现】Microsoft IIS 远程代码执行漏洞(CVE-2026-105519)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3) |
+| 5 |  ] [ARTEX打出这么多RCE，咋整？ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188897&idx=1&sn=57aa95f235b973a89fce76ed678cf7d2](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188897&idx=1&sn=57aa95f235b973a89fce76ed678cf7d2) |
+| 6 |  ] [关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502729&idx=1&sn=66ff8add578fc87eaec117204814c690) |
+| 7 |  ] [ARTEX打出这么多RCE，咋整？ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544760&idx=2&sn=6f382f8d1ada2b37f7bc22f8d744e8f1](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544760&idx=2&sn=6f382f8d1ada2b37f7bc22f8d744e8f1) |
 
 ### 安全运营
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [瓜分现金奖池！BSRC 2026年终奖狂欢指南！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545421&idx=1&sn=3cbb44a9a53198351bd914383b86f6ae](https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545421&idx=1&sn=3cbb44a9a53198351bd914383b86f6ae) |
-| 2 |  ] [国内首家！360大模型卫士荣获《人工智能安全运营平台检测证书（增强级）》 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587375&idx=1&sn=26aed66cf21d4cd6e663af6ab2370cee](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587375&idx=1&sn=26aed66cf21d4cd6e663af6ab2370cee) |
+| 1 |  ] [用 7 个智能体改造安全运营：一家大型工业集团的 AI 落地实践 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390924&idx=1&sn=6287defe8463fab9be642e0b16344bb7](https://mp.weixin.qq.com/s?__biz=MzIwNDA2NDk5OQ==&mid=2651390924&idx=1&sn=6287defe8463fab9be642e0b16344bb7) |
+| 2 |  ] [AI Agent商业化落地，安全运营正成为重要突破口 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143556&idx=1&sn=06057cde9b5ac3a4c048c0862e83b758](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143556&idx=1&sn=06057cde9b5ac3a4c048c0862e83b758) |
+| 3 |  ] [MiSRC 安全测试行为规范 V1.0 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NzI2OTExNA==&mid=2247521169&idx=1&sn=c7d55211f67af55f7a22a3bd3a76f1cc](https://mp.weixin.qq.com/s?__biz=MzI2NzI2OTExNA==&mid=2247521169&idx=1&sn=c7d55211f67af55f7a22a3bd3a76f1cc) |
+| 4 |  ] [亮相第三届网络安全创新论坛，360以智能体协同重塑安全运营新战力 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587392&idx=2&sn=f5ecfe61ff2020da18a6093184004b24](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587392&idx=2&sn=f5ecfe61ff2020da18a6093184004b24) |
+| 5 |  ] [深圳见！BSRC「边界之内，能力之上」白帽技术沙龙报名启动 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545443&idx=1&sn=0a7d7131df5d7c9e75c93c787363f80c](https://mp.weixin.qq.com/s?__biz=MzA4ODc0MTIwMw==&mid=2652545443&idx=1&sn=0a7d7131df5d7c9e75c93c787363f80c) |
+
+### 供应链
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [【火绒安全周报】雀巢公司疑遭网络攻击/HashiCorp遭供应链攻击 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=3&sn=feb6e288d3623e8656095676be0fe504](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539373&idx=3&sn=feb6e288d3623e8656095676be0fe504) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W50/2026-12-10/`
+文章已归档到: `doc/2026/2026-12/2026-W50/2026-12-12/`
 
 ## 🔗 数据源说明
 
@@ -156,8 +154,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 16 篇相关文章
-- **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 13 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 2 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -166,5 +164,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-10 19:21:43*
+*生成时间: 2026-12-12 23:50:28*
 *报告工具: 微信文章安全归档系统*
