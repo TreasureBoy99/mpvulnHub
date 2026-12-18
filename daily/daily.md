@@ -1,19 +1,20 @@
-# 2026-12-17 安全威胁态势报告
+# 2026-12-18 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 20
+- **总文章数**: 22
 - **数据源分布**:
-  - BruceFeIix: 20篇
+  - BruceFeIix: 22篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 11篇
-- **攻击技术**: 7篇
-- **供应链**: 2篇
+- **漏洞利用**: 17篇
+- **攻击技术**: 3篇
+- **信息泄露**: 1篇
 
 ### 漏洞类型分析
+- **系统漏洞**: 6篇
 
 ## 🔍 匹配规则
 
@@ -62,26 +63,28 @@
 
 ### BruceFeIix
 
-- [ ] [【二次更新】NemesIIS 多环境复现与检测处置（CVE-2026-142748）](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=2&sn=dedb37fac7958214ebc8b8ceb0cd97e5) (发布日期: 2026-12-17)
-- [ ] [【已复现】Oracle Database 预认证远程代码执行漏洞（CVE-2026-127507）](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44) (发布日期: 2026-12-17)
-- [ ] [已复现！Oracle Database Server XML Database 组件 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b) (发布日期: 2026-12-17)
-- [ ] [潜伏24年的Oracle数据库漏洞曝光：无需登录即可执行系统命令，CVSS评分9.8](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625394&idx=2&sn=0ce8e5c9174a01eda5ac39300c893f0a) (发布日期: 2026-12-17)
-- [ ] [Oracle24Shell：Oracle Database默认配置中隐藏24年的认证前远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f) (发布日期: 2026-12-17)
-- [ ] [Citrix NetScaler 严重漏洞已遭 AI 智能体利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=2&sn=6ccef22b169041f52d085163175ed94e) (发布日期: 2026-12-17)
-- [ ] [Hex 供应链攻击通过GitHub Actions 公开日志窃取生产机密](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=1&sn=40c18fdc07ae59748d1c86f3d759d781) (发布日期: 2026-12-17)
-- [ ] [【漏洞通告】Oracle Database Server远程代码执行漏洞（CVE-2026-127507）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c) (发布日期: 2026-12-17)
-- [ ] [Flocks入选中国网络空间安全协会人工智能安全治理与创新应用（2026）典型案例](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650188921&idx=2&sn=88691c16b922366f506047adeba6b83c) (发布日期: 2026-12-17)
-- [ ] [信通院“金信通”2026：青藤云安全联合某城商行入选“智领”实践·先锋探索类奖项](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852427&idx=1&sn=6cf0e074daa61da4564d987780a8419b) (发布日期: 2026-12-17)
-- [ ] [央视报道：全球网络安全事件频发 AI推高网络攻击风险](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269238&idx=2&sn=cfb162e053d2728b9958b99a4aaa0c58) (发布日期: 2026-12-17)
-- [ ] [专题·原创 | 生成合成内容安全治理的制度演进与完善路径](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269238&idx=1&sn=ddc32965b43f8583ea4028b6863d7b8c) (发布日期: 2026-12-17)
-- [ ] [预算少、人手紧、任务多：小型网络安全团队提升防护能力的8项实战方法](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143597&idx=1&sn=a11a9eb4fbb8ee37351a460db0022ccf) (发布日期: 2026-12-17)
-- [ ] [vCenter 认证绕过漏洞 CVE-2026-123903 已被在野利用](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486504&idx=1&sn=d8741ef09b3e21ead1f77945ad08ea16) (发布日期: 2026-12-17)
-- [ ] [【漏洞通告】Oracle Database Server XML DB 认证解析越界写入致未授权远程代码执行漏洞(CVE-2026-127507)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b) (发布日期: 2026-12-17)
-- [ ] [【已复现】Oracle24Shell——Oracle Database Server 远程代码执行漏洞(CVE-2026-127507)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb) (发布日期: 2026-12-17)
-- [ ] [核验超2500万条敏感数据暴露风险！360破阵子支撑省级大数据中心攻防演练获致谢](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587423&idx=1&sn=65c0f41f1de224d5bf639acea301629b) (发布日期: 2026-12-17)
-- [ ] [到目前为止，AI 究竟在密码学领域攻破了什么？](https://mp.weixin.qq.com/s?__biz=Mzg3NjU4MDI4NQ==&mid=2247487163&idx=1&sn=bd3e46890dfcff78ed06d68a6a4019ec) (发布日期: 2026-12-17)
-- [ ] [【风险提示-已复现】天融信关于Oracle Database XML DB预认证远程代码执行漏洞Oracle24Shell（CVE-2026-127507）的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13) (发布日期: 2026-12-17)
-- [ ] [工行一省级分行收数据安全“双罚”罚单，个金业务部人员被罚](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517041&idx=2&sn=e3dea54c51eaaf0dc21166736d50047a) (发布日期: 2026-12-17)
+- [ ] [全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517054&idx=1&sn=070d3f8f700b940a6650aa00844b6b5b) (发布日期: 2026-12-18)
+- [ ] [Oracle24Shell：已存在24年的数据库漏洞，可导致RCE](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9) (发布日期: 2026-12-18)
+- [ ] [针对安卓WeChat的零点击exploit链路：一条好友请求完成远程代码执行](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad) (发布日期: 2026-12-18)
+- [ ] [【已复现】Linux内核kTLS权限提升漏洞（CVE-2026-145930）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494551&idx=1&sn=81fc14019720e02ef8eb1ee047bfd91e) (发布日期: 2026-12-18)
+- [ ] [思科防火墙最高危漏洞 CVE-2026-131524 预](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486521&idx=1&sn=f93f9324e8725102b4f60c604211a555) (发布日期: 2026-12-18)
+- [ ] [思科防火墙最高危漏洞 CVE-2026-131524 预警](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486511&idx=1&sn=dcdb8115c628e6a46c5c3d31f2760568) (发布日期: 2026-12-18)
+- [ ] [Cisco确认ASA和FTD防火墙0-Day漏洞遭在野利用，攻击者可获取Root权限](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625462&idx=2&sn=024ac57f05ec3632d3441b138881767f) (发布日期: 2026-12-18)
+- [ ] [【安全圈】Linux内核Dirty Wrap曝提权漏洞：本地用户可Root并逃逸Docker](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=2&sn=cae4967a4ec163b7b914c0e72aa5a6db) (发布日期: 2026-12-18)
+- [ ] [【安全圈】潜伏24年的Oracle数据库漏洞：无账号即可远程执行服务器命令](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=1&sn=73628f0ac6c7e260a7a9030412c3375c) (发布日期: 2026-12-18)
+- [ ] [谷歌发布网安专用模型 Gemini Titanium，48 小时报告逾百个零日漏洞；英伟达暂停向中国出货四款合规 AI 芯片，取消 256 卡整柜方案｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=2&sn=6f7d7cd0851066bb5705c0facdab2e69) (发布日期: 2026-12-18)
+- [ ] [被标记的MCP服务中，22%涉及提示注入或工具投毒；接入前先看这八条](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=1&sn=30c07ea0f0c20dc2b9d1e5b8802ed755) (发布日期: 2026-12-18)
+- [ ] [盖茨警告“每周都有安全事件”，企业该补的三件事——AI攻击的现状、成因与三道防线](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502313&idx=1&sn=80d315d031097c94dc9504b080740ac6) (发布日期: 2026-12-18)
+- [ ] [【已复现】Linux Kernel TLS "DirtyWrap" 本地权限提升漏洞风险通告（CVE-2026-145930）](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498372&idx=1&sn=0b08d78fbde9b8d4b6f1f3567c0f222e) (发布日期: 2026-12-18)
+- [ ] [【已复现】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508450&idx=1&sn=3e6e34ef9934761c88abd03d2a518f68) (发布日期: 2026-12-18)
+- [ ] [第二届OpenHarmony CTF智能漏洞挖掘赛决赛即将开启！](https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516813&idx=1&sn=17a2bc859f146b743c6c72c0a215d7ff) (发布日期: 2026-12-18)
+- [ ] [抢鲜用Skydive？REVSTEALER窃密木马盯上“尝鲜用户”](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539447&idx=1&sn=b4943b427d48523fb61d16cd9e443106) (发布日期: 2026-12-18)
+- [ ] [【漏洞通告】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526741&idx=1&sn=af54de54091ff5ceeb908fc739b13b74) (发布日期: 2026-12-18)
+- [ ] [新厂商火速入驻！漏洞挖宝新地图已解锁，白帽子们速来开团](https://mp.weixin.qq.com/s?__biz=MzU4MjEwNzMzMg==&mid=2247494924&idx=1&sn=595413474393f0313eb2e74d5d53ebad) (发布日期: 2026-12-18)
+- [ ] [《全球数据泄露态势月度报告》（2026年11月）| 附下载地址](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544836&idx=1&sn=55a2ff80a6e200775242683011052591) (发布日期: 2026-12-18)
+- [ ] [阿里云安全招聘二进制安全研究专家](https://mp.weixin.qq.com/s?__biz=MzIxMjEwNTc4NA==&mid=2652999214&idx=1&sn=902d16d332e7d61b3f8b06c8193dcfa6) (发布日期: 2026-12-18)
+- [ ] [【风险提示-已复现】天融信关于Linux Kernel Dirty Wrap本地权限提升漏洞(CVE-2026-145930)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497204&idx=1&sn=2a02d180e73893dfebf71adcf381c07a) (发布日期: 2026-12-18)
+- [ ] [NemesIIS漏洞：一条 GET 打穿 IIS，文末附解决方案](https://mp.weixin.qq.com/s?__biz=MzUyOTkwNTQ5Mg==&mid=2247489523&idx=1&sn=49ac44b02ebd883f791590ab26427d80) (发布日期: 2026-12-18)
 
 
 ## 🎯 威胁详情分析
@@ -90,41 +93,42 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【二次更新】NemesIIS 多环境复现与检测处置（CVE-2026-142748） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=2&sn=dedb37fac7958214ebc8b8ceb0cd97e5](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=2&sn=dedb37fac7958214ebc8b8ceb0cd97e5) |
-| 2 |  ] [【已复现】Oracle Database 预认证远程代码执行漏洞（CVE-2026-127507） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44) |
-| 3 |  ] [已复现！Oracle Database Server XML Database 组件 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b) |
-| 4 |  ] [潜伏24年的Oracle数据库漏洞曝光：无需登录即可执行系统命令，CVSS评分9.8 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625394&idx=2&sn=0ce8e5c9174a01eda5ac39300c893f0a](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625394&idx=2&sn=0ce8e5c9174a01eda5ac39300c893f0a) |
-| 5 |  ] [Oracle24Shell：Oracle Database默认配置中隐藏24年的认证前远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f) |
-| 6 |  ] [Citrix NetScaler 严重漏洞已遭 AI 智能体利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=2&sn=6ccef22b169041f52d085163175ed94e](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=2&sn=6ccef22b169041f52d085163175ed94e) |
-| 7 |  ] [【漏洞通告】Oracle Database Server远程代码执行漏洞（CVE-2026-127507） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c) |
-| 8 |  ] [vCenter 认证绕过漏洞 CVE-2026-123903 已被在野利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486504&idx=1&sn=d8741ef09b3e21ead1f77945ad08ea16](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486504&idx=1&sn=d8741ef09b3e21ead1f77945ad08ea16) |
-| 9 |  ] [【漏洞通告】Oracle Database Server XML DB 认证解析越界写入致未授权远程代码执行漏洞(CVE-2026-127507) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b) |
-| 10 |  ] [【已复现】Oracle24Shell——Oracle Database Server 远程代码执行漏洞(CVE-2026-127507)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb) |
-| 11 |  ] [【风险提示-已复现】天融信关于Oracle Database XML DB预认证远程代码执行漏洞Oracle24Shell（CVE-2026-127507）的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13) |
+| 1 |  ] [全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517054&idx=1&sn=070d3f8f700b940a6650aa00844b6b5b](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517054&idx=1&sn=070d3f8f700b940a6650aa00844b6b5b) |
+| 2 |  ] [Oracle24Shell：已存在24年的数据库漏洞，可导致RCE | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9) |
+| 3 |  ] [针对安卓WeChat的零点击exploit链路：一条好友请求完成远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad) |
+| 4 |  ] [【已复现】Linux内核kTLS权限提升漏洞（CVE-2026-145930） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494551&idx=1&sn=81fc14019720e02ef8eb1ee047bfd91e](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494551&idx=1&sn=81fc14019720e02ef8eb1ee047bfd91e) |
+| 5 |  ] [思科防火墙最高危漏洞 CVE-2026-131524 预 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486521&idx=1&sn=f93f9324e8725102b4f60c604211a555](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486521&idx=1&sn=f93f9324e8725102b4f60c604211a555) |
+| 6 |  ] [思科防火墙最高危漏洞 CVE-2026-131524 预警 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486511&idx=1&sn=dcdb8115c628e6a46c5c3d31f2760568](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486511&idx=1&sn=dcdb8115c628e6a46c5c3d31f2760568) |
+| 7 |  ] [Cisco确认ASA和FTD防火墙0-Day漏洞遭在野利用，攻击者可获取Root权限 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625462&idx=2&sn=024ac57f05ec3632d3441b138881767f](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625462&idx=2&sn=024ac57f05ec3632d3441b138881767f) |
+| 8 |  ] [【安全圈】Linux内核Dirty Wrap曝提权漏洞：本地用户可Root并逃逸Docker | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=2&sn=cae4967a4ec163b7b914c0e72aa5a6db](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=2&sn=cae4967a4ec163b7b914c0e72aa5a6db) |
+| 9 |  ] [【安全圈】潜伏24年的Oracle数据库漏洞：无账号即可远程执行服务器命令 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=1&sn=73628f0ac6c7e260a7a9030412c3375c](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080380&idx=1&sn=73628f0ac6c7e260a7a9030412c3375c) |
+| 10 |  ] [谷歌发布网安专用模型 Gemini Titanium，48 小时报告逾百个零日漏洞；英伟达暂停向中国出货四款合规 AI 芯片，取消 256 卡整柜方案｜牛览 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=2&sn=6f7d7cd0851066bb5705c0facdab2e69](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=2&sn=6f7d7cd0851066bb5705c0facdab2e69) |
+| 11 |  ] [【已复现】Linux Kernel TLS "DirtyWrap" 本地权限提升漏洞风险通告（CVE-2026-145930） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498372&idx=1&sn=0b08d78fbde9b8d4b6f1f3567c0f222e](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498372&idx=1&sn=0b08d78fbde9b8d4b6f1f3567c0f222e) |
+| 12 |  ] [【已复现】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508450&idx=1&sn=3e6e34ef9934761c88abd03d2a518f68](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508450&idx=1&sn=3e6e34ef9934761c88abd03d2a518f68) |
+| 13 |  ] [第二届OpenHarmony CTF智能漏洞挖掘赛决赛即将开启！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516813&idx=1&sn=17a2bc859f146b743c6c72c0a215d7ff](https://mp.weixin.qq.com/s?__biz=MjM5NDU3MjExNw==&mid=2247516813&idx=1&sn=17a2bc859f146b743c6c72c0a215d7ff) |
+| 14 |  ] [【漏洞通告】Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞(CVE-2026-145930) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526741&idx=1&sn=af54de54091ff5ceeb908fc739b13b74](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526741&idx=1&sn=af54de54091ff5ceeb908fc739b13b74) |
+| 15 |  ] [新厂商火速入驻！漏洞挖宝新地图已解锁，白帽子们速来开团 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4MjEwNzMzMg==&mid=2247494924&idx=1&sn=595413474393f0313eb2e74d5d53ebad](https://mp.weixin.qq.com/s?__biz=MzU4MjEwNzMzMg==&mid=2247494924&idx=1&sn=595413474393f0313eb2e74d5d53ebad) |
+| 16 |  ] [【风险提示-已复现】天融信关于Linux Kernel Dirty Wrap本地权限提升漏洞(CVE-2026-145930)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497204&idx=1&sn=2a02d180e73893dfebf71adcf381c07a](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497204&idx=1&sn=2a02d180e73893dfebf71adcf381c07a) |
+| 17 |  ] [NemesIIS漏洞：一条 GET 打穿 IIS，文末附解决方案 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUyOTkwNTQ5Mg==&mid=2247489523&idx=1&sn=49ac44b02ebd883f791590ab26427d80](https://mp.weixin.qq.com/s?__biz=MzUyOTkwNTQ5Mg==&mid=2247489523&idx=1&sn=49ac44b02ebd883f791590ab26427d80) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【已复现】Oracle Database 预认证远程代码执行漏洞（CVE-2026-127507） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493643&idx=1&sn=63077a0c954de57f9b9264c61cedae44) |
-| 2 |  ] [已复现！Oracle Database Server XML Database 组件 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b) |
-| 3 |  ] [Oracle24Shell：Oracle Database默认配置中隐藏24年的认证前远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490137&idx=1&sn=61a911ac9aa8e64764929e06ed79dc5f) |
-| 4 |  ] [【漏洞通告】Oracle Database Server远程代码执行漏洞（CVE-2026-127507） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494538&idx=1&sn=e64dba14d76bb42f0a932ba0cb4a283c) |
-| 5 |  ] [【漏洞通告】Oracle Database Server XML DB 认证解析越界写入致未授权远程代码执行漏洞(CVE-2026-127507) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526730&idx=1&sn=189736cff30aea9447bb988dc6101d8b) |
-| 6 |  ] [【已复现】Oracle24Shell——Oracle Database Server 远程代码执行漏洞(CVE-2026-127507)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508439&idx=1&sn=a3505e52e2915ffd2c966cbc8356a3cb) |
-| 7 |  ] [【风险提示-已复现】天融信关于Oracle Database XML DB预认证远程代码执行漏洞Oracle24Shell（CVE-2026-127507）的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497201&idx=1&sn=6c7b8a5242e58467aef9a5243afc3e13) |
+| 1 |  ] [Oracle24Shell：已存在24年的数据库漏洞，可导致RCE | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527974&idx=1&sn=f1e57d9135899e1d7f16038d0c3f51d9) |
+| 2 |  ] [针对安卓WeChat的零点击exploit链路：一条好友请求完成远程代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451190479&idx=1&sn=dcf711341c45c8b8638f6ca5f141d3ad) |
+| 3 |  ] [被标记的MCP服务中，22%涉及提示注入或工具投毒；接入前先看这八条 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=1&sn=30c07ea0f0c20dc2b9d1e5b8802ed755](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143608&idx=1&sn=30c07ea0f0c20dc2b9d1e5b8802ed755) |
 
-### 供应链
+### 信息泄露
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [已复现！Oracle Database Server XML Database 组件 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509178&idx=1&sn=21b47d178fd75958627c17208b5b9b9b) |
-| 2 |  ] [Hex 供应链攻击通过GitHub Actions 公开日志窃取生产机密 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=1&sn=40c18fdc07ae59748d1c86f3d759d781](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527969&idx=1&sn=40c18fdc07ae59748d1c86f3d759d781) |
+| 1 |  ] [《全球数据泄露态势月度报告》（2026年11月）| 附下载地址 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544836&idx=1&sn=55a2ff80a6e200775242683011052591](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544836&idx=1&sn=55a2ff80a6e200775242683011052591) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W51/2026-12-17/`
+文章已归档到: `doc/2026/2026-12/2026-W51/2026-12-18/`
 
 ## 🔗 数据源说明
 
@@ -135,8 +139,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 11 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 17 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 6 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -145,5 +149,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-17 14:56:52*
+*生成时间: 2026-12-18 14:47:40*
 *报告工具: 微信文章安全归档系统*
