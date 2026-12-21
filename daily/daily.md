@@ -1,21 +1,18 @@
-# 2026-12-19 安全威胁态势报告
+# 2026-12-21 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 23
+- **总文章数**: 6
 - **数据源分布**:
-  - BruceFeIix: 23篇
+  - BruceFeIix: 6篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 10篇
-- **攻击技术**: 6篇
-- **安全运营**: 3篇
-- **供应链**: 1篇
+- **漏洞利用**: 4篇
+- **信息泄露**: 1篇
 
 ### 漏洞类型分析
-- **系统漏洞**: 1篇
 
 ## 🔍 匹配规则
 
@@ -64,29 +61,12 @@
 
 ### BruceFeIix
 
-- [ ] [【已复现】PHP多个高危漏洞（CVE-2026-128988/CVE-2026-150630/CVE-2026-150691/CVE-2026-151070/CVE-2026-151113）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494556&idx=1&sn=86b81bba0e8fc42b3c2058a03987f240) (发布日期: 2026-12-19)
-- [ ] [FortiWeb 严重漏洞被用于创建恶意管理员账号](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=2&sn=19670df65bf0b3a1eb522e2e1fb15a4d) (发布日期: 2026-12-19)
-- [ ] [PHP 修复5个严重漏洞，含已存在数十年之久的命令执行漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0) (发布日期: 2026-12-19)
-- [ ] [两小时迭代7个版本，AI把供应链攻击做成流水线](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791267&idx=1&sn=df72918de80dc388c6826800624bb384) (发布日期: 2026-12-19)
-- [ ] [【已复现、非默认配置】PHP多个严重漏洞安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508465&idx=1&sn=39339c38637b5521028c569f96df5805) (发布日期: 2026-12-19)
-- [ ] [从“白名单”到“业务定义安全”工业安全的概念升级｜AI时代，重新思考工业网络安全 · 篇二](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145627&idx=1&sn=301c1e87473f08965dfb6ae29264a83e) (发布日期: 2026-12-19)
-- [ ] [专题·原创 | AI网关：企业人工智能安全治理的关键枢纽](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269313&idx=1&sn=1c97dea7c51c2f54ed943f25dd2d97e9) (发布日期: 2026-12-19)
-- [ ] [四川大学、清华大学、南洋理工大学等 | 基于大语言模型的自动化渗透测试系统化梳理与实证研究](https://mp.weixin.qq.com/s?__biz=MzU5MTM5MTQ2MA==&mid=2247496269&idx=1&sn=4fdedec1513c346cc5bd01af8cb8c952) (发布日期: 2026-12-19)
-- [ ] [CVSS满分10分！思科防火墙远程代码执行漏洞已遭在野利用](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd) (发布日期: 2026-12-19)
-- [ ] [游戏热度催生窃密诱饵：假冒《GTA VI》PC安装包暗藏木马](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539499&idx=1&sn=33b5b0a20eeae0775a61ac2e6ac9eef3) (发布日期: 2026-12-19)
-- [ ] [2026年度JSRC英雄榜单揭晓！](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851451&idx=1&sn=146c07fd3940ea67cde19bd0a17eee9b) (发布日期: 2026-12-19)
-- [ ] [AI与云安全事件案例分析周报 | 2026年12月14日至12月18日](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500519&idx=1&sn=80553bcce2dd7e9a61d6a5d816fa9887) (发布日期: 2026-12-19)
-- [ ] [红队开了 AI，蓝队开了桶泡面……](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143633&idx=1&sn=2f54464a8a470bc4de8cf6543eea2fdc) (发布日期: 2026-12-19)
-- [ ] [国际化出行专项｜漏洞征集开启](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909660&idx=1&sn=56dfdf3a340491e4cf951b32c33ed466) (发布日期: 2026-12-19)
-- [ ] [拒绝“伪高分”漏洞，斗象XVI情报新增“可利用性评分”](https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495634&idx=1&sn=3c031cb5508f23ba6b893bef2cd4cef7) (发布日期: 2026-12-19)
-- [ ] [招聘｜抢先入局AI安全，美团信息安全团队热招中](https://mp.weixin.qq.com/s?__biz=MzI5MDc4MTM3Mg==&mid=2247494955&idx=1&sn=78b289edbd5732744009d58cb3ba8483) (发布日期: 2026-12-19)
-- [ ] [【漏洞通告】Node.js JSON.parse() 释放后重用致远程代码执行漏洞(CVE-2026-143945)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39) (发布日期: 2026-12-19)
-- [ ] [【漏洞通告】PHP 多个安全漏洞(CVE-2026-150630、CVE-2026-151113、CVE-2026-151070、CVE-2026-150691、CVE-2026-150691)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=1&sn=113d2c85b1406462f08b61174c74fd7f) (发布日期: 2026-12-19)
-- [ ] [【喜迎新年】OSRC新年礼盒0积分免费兑！](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=2&sn=6d04051114f6d9d98290c5d737508b77) (发布日期: 2026-12-19)
-- [ ] [OSRC 2026年度白帽颁奖典礼正式官宣：1月，南宁见！](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=1&sn=2cd84d6316fd05dff7ee4fb1a5628fae) (发布日期: 2026-12-19)
-- [ ] [【风险提示-已复现】天融信关于PHP多个远程代码执行漏洞的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6) (发布日期: 2026-12-19)
-- [ ] [[AI安全论文] (57)UsenixSec26 AttriGuard：通过工具调用的因果归因抵御LLM智能体中的间接提示注入](https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503503&idx=1&sn=4d605d0ce0e04bbb5d8a7ddfdc7285c6) (发布日期: 2026-12-19)
-- [ ] [【安全圈】加个好友就被黑？微信零点击RCE链由AI打造](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080394&idx=2&sn=e84b8300290816372dd26df9de1b8449) (发布日期: 2026-12-19)
+- [ ] [数据泄露情报2026.12.20：美国高等教育790万从业人员分析](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232) (发布日期: 2026-12-21)
+- [ ] [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640) (发布日期: 2026-12-21)
+- [ ] [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff) (发布日期: 2026-12-21)
+- [ ] [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377) (发布日期: 2026-12-21)
+- [ ] [当系统零漏洞也守不住机密：AI 推理下的新暴露面](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8) (发布日期: 2026-12-21)
+- [ ] [北京首个人工智能安全产业园开园，360担任链主企业](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587435&idx=1&sn=9386dd04fa59c9f0809fd19359f7f334) (发布日期: 2026-12-21)
 
 
 ## 🎯 威胁详情分析
@@ -95,46 +75,21 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [【已复现】PHP多个高危漏洞（CVE-2026-128988/CVE-2026-150630/CVE-2026-150691/CVE-2026-151070/CVE-2026-151113） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494556&idx=1&sn=86b81bba0e8fc42b3c2058a03987f240](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494556&idx=1&sn=86b81bba0e8fc42b3c2058a03987f240) |
-| 2 |  ] [FortiWeb 严重漏洞被用于创建恶意管理员账号 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=2&sn=19670df65bf0b3a1eb522e2e1fb15a4d](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=2&sn=19670df65bf0b3a1eb522e2e1fb15a4d) |
-| 3 |  ] [PHP 修复5个严重漏洞，含已存在数十年之久的命令执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0) |
-| 4 |  ] [【已复现、非默认配置】PHP多个严重漏洞安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508465&idx=1&sn=39339c38637b5521028c569f96df5805](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508465&idx=1&sn=39339c38637b5521028c569f96df5805) |
-| 5 |  ] [CVSS满分10分！思科防火墙远程代码执行漏洞已遭在野利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd) |
-| 6 |  ] [国际化出行专项｜漏洞征集开启 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909660&idx=1&sn=56dfdf3a340491e4cf951b32c33ed466](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909660&idx=1&sn=56dfdf3a340491e4cf951b32c33ed466) |
-| 7 |  ] [拒绝“伪高分”漏洞，斗象XVI情报新增“可利用性评分” | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495634&idx=1&sn=3c031cb5508f23ba6b893bef2cd4cef7](https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495634&idx=1&sn=3c031cb5508f23ba6b893bef2cd4cef7) |
-| 8 |  ] [【漏洞通告】Node.js JSON.parse() 释放后重用致远程代码执行漏洞(CVE-2026-143945) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39) |
-| 9 |  ] [【漏洞通告】PHP 多个安全漏洞(CVE-2026-150630、CVE-2026-151113、CVE-2026-151070、CVE-2026-150691、CVE-2026-150691) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=1&sn=113d2c85b1406462f08b61174c74fd7f](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=1&sn=113d2c85b1406462f08b61174c74fd7f) |
-| 10 |  ] [【风险提示-已复现】天融信关于PHP多个远程代码执行漏洞的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6) |
+| 1 |  ] [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640) |
+| 2 |  ] [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff) |
+| 3 |  ] [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377) |
+| 4 |  ] [当系统零漏洞也守不住机密：AI 推理下的新暴露面 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8) |
 
-### 攻击技术
+### 信息泄露
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [PHP 修复5个严重漏洞，含已存在数十年之久的命令执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527991&idx=1&sn=8803e53825c4b32ffcd158bc9db1ffa0) |
-| 2 |  ] [CVSS满分10分！思科防火墙远程代码执行漏洞已遭在野利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544846&idx=1&sn=977178acde1f029674b9228215646dcd) |
-| 3 |  ] [【漏洞通告】Node.js JSON.parse() 释放后重用致远程代码执行漏洞(CVE-2026-143945) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526753&idx=2&sn=462593ed8160b5f0f524c060371dcc39) |
-| 4 |  ] [【风险提示-已复现】天融信关于PHP多个远程代码执行漏洞的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497212&idx=1&sn=77cd3ee692f5bf02a8fa4b08563003e6) |
-| 5 |  ] [[AI安全论文] (57)UsenixSec26 AttriGuard：通过工具调用的因果归因抵御LLM智能体中的间接提示注入 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503503&idx=1&sn=4d605d0ce0e04bbb5d8a7ddfdc7285c6](https://mp.weixin.qq.com/s?__biz=Mzg5MTM5ODU2Mg==&mid=2247503503&idx=1&sn=4d605d0ce0e04bbb5d8a7ddfdc7285c6) |
-| 6 |  ] [【安全圈】加个好友就被黑？微信零点击RCE链由AI打造 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080394&idx=2&sn=e84b8300290816372dd26df9de1b8449](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080394&idx=2&sn=e84b8300290816372dd26df9de1b8449) |
-
-### 安全运营
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [2026年度JSRC英雄榜单揭晓！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851451&idx=1&sn=146c07fd3940ea67cde19bd0a17eee9b](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851451&idx=1&sn=146c07fd3940ea67cde19bd0a17eee9b) |
-| 2 |  ] [【喜迎新年】OSRC新年礼盒0积分免费兑！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=2&sn=6d04051114f6d9d98290c5d737508b77](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=2&sn=6d04051114f6d9d98290c5d737508b77) |
-| 3 |  ] [OSRC 2026年度白帽颁奖典礼正式官宣：1月，南宁见！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=1&sn=2cd84d6316fd05dff7ee4fb1a5628fae](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495151&idx=1&sn=2cd84d6316fd05dff7ee4fb1a5628fae) |
-
-### 供应链
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [两小时迭代7个版本，AI把供应链攻击做成流水线 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791267&idx=1&sn=df72918de80dc388c6826800624bb384](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791267&idx=1&sn=df72918de80dc388c6826800624bb384) |
+| 1 |  ] [数据泄露情报2026.12.20：美国高等教育790万从业人员分析 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W51/2026-12-19/`
+文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-21/`
 
 ## 🔗 数据源说明
 
@@ -145,8 +100,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 10 篇相关文章
-- **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 4 篇相关文章
+- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -155,5 +110,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-19 13:55:49*
+*生成时间: 2026-12-21 17:41:41*
 *报告工具: 微信文章安全归档系统*
