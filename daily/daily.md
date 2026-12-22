@@ -1,18 +1,20 @@
-# 2026-12-21 安全威胁态势报告
+# 2026-12-22 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 6
+- **总文章数**: 14
 - **数据源分布**:
-  - BruceFeIix: 6篇
+  - BruceFeIix: 14篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 4篇
-- **信息泄露**: 1篇
+- **漏洞利用**: 7篇
+- **攻击技术**: 4篇
+- **安全运营**: 1篇
 
 ### 漏洞类型分析
+- **系统漏洞**: 1篇
 
 ## 🔍 匹配规则
 
@@ -61,12 +63,20 @@
 
 ### BruceFeIix
 
-- [ ] [数据泄露情报2026.12.20：美国高等教育790万从业人员分析](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232) (发布日期: 2026-12-21)
-- [ ] [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640) (发布日期: 2026-12-21)
-- [ ] [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff) (发布日期: 2026-12-21)
-- [ ] [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377) (发布日期: 2026-12-21)
-- [ ] [当系统零漏洞也守不住机密：AI 推理下的新暴露面](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8) (发布日期: 2026-12-21)
-- [ ] [北京首个人工智能安全产业园开园，360担任链主企业](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587435&idx=1&sn=9386dd04fa59c9f0809fd19359f7f334) (发布日期: 2026-12-21)
+- [ ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) (发布日期: 2026-12-22)
+- [ ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) (发布日期: 2026-12-22)
+- [ ] [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791332&idx=1&sn=544ac5799292034fc922251f48a3af3e) (发布日期: 2026-12-22)
+- [ ] [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b) (发布日期: 2026-12-22)
+- [ ] [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489) (发布日期: 2026-12-22)
+- [ ] [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2) (发布日期: 2026-12-22)
+- [ ] [AI自动化漏洞挖掘赚取赏金实战（一）](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956) (发布日期: 2026-12-22)
+- [ ] [以新为序 探界黔行——2026京麒白帽大会暨JSRC年终盛典圆满落幕！](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6) (发布日期: 2026-12-22)
+- [ ] [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355) (发布日期: 2026-12-22)
+- [ ] [中断未必都来自攻击：AI自主攻击时代，补丁、攻击面和SOC怎么管](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=1&sn=23a850e4be29a54b8a484ef593c71519) (发布日期: 2026-12-22)
+- [ ] [从 XDR 到 ISOC：Forrester与Gartner眼中的 SOC 平台大分化](https://mp.weixin.qq.com/s?__biz=MzUyNzMxOTAwMw==&mid=2247485328&idx=1&sn=dae680d9aa24ef81f5ba17c5c9fec575) (发布日期: 2026-12-22)
+- [ ] [360参编中国信通院《人工智能应用安全服务商能力要求》 助力AI安全治理](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587456&idx=1&sn=39473f760a19ab55e865cd2737c0bc48) (发布日期: 2026-12-22)
+- [ ] [上周关注度较高的产品安全漏洞(20261214-20261220)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36) (发布日期: 2026-12-22)
+- [ ] [CNVD漏洞周报2026年第50期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9) (发布日期: 2026-12-22)
 
 
 ## 🎯 威胁详情分析
@@ -75,21 +85,33 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [拒绝摄像头授权后画面照样送达：关于iOS权限绕过漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193076&idx=2&sn=a567fa9fa078dd682528229315925640) |
-| 2 |  ] [【安全圈】微信零点击漏洞被利用！只发好友申请就能触发 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=3&sn=c5f891b79efa583f2d98fbcf3ff055ff) |
-| 3 |  ] [【安全圈】Linux内核爆提权漏洞！普通用户可直接拿到root | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080434&idx=1&sn=5e5360db1b5e3bb0da15458e1223d377) |
-| 4 |  ] [当系统零漏洞也守不住机密：AI 推理下的新暴露面 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506238&idx=1&sn=bdb7726c1eb9f5c828a2c57872f9dac8) |
+| 1 |  ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) |
+| 2 |  ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) |
+| 3 |  ] [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b) |
+| 4 |  ] [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2) |
+| 5 |  ] [AI自动化漏洞挖掘赚取赏金实战（一） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956) |
+| 6 |  ] [上周关注度较高的产品安全漏洞(20261214-20261220) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36) |
+| 7 |  ] [CNVD漏洞周报2026年第50期 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9) |
 
-### 信息泄露
+### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [数据泄露情报2026.12.20：美国高等教育790万从业人员分析 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232](https://mp.weixin.qq.com/s?__biz=MzU4NjY0NTExNA==&mid=2247490176&idx=1&sn=254623bcd8051874d2337e717a7b9232) |
+| 1 |  ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) |
+| 2 |  ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) |
+| 3 |  ] [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489) |
+| 4 |  ] [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355) |
+
+### 安全运营
+
+| 序号 | 文章标题 | 来源 | 链接 |
+|------|----------|------|------|
+| 1 |  ] [以新为序 探界黔行——2026京麒白帽大会暨JSRC年终盛典圆满落幕！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-21/`
+文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-22/`
 
 ## 🔗 数据源说明
 
@@ -100,8 +122,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 4 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 7 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -110,5 +132,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-21 17:41:41*
+*生成时间: 2026-12-22 11:09:03*
 *报告工具: 微信文章安全归档系统*
