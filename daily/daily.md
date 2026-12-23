@@ -1,17 +1,16 @@
-# 2026-12-22 安全威胁态势报告
+# 2026-12-23 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 14
+- **总文章数**: 16
 - **数据源分布**:
-  - BruceFeIix: 14篇
+  - BruceFeIix: 16篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 7篇
-- **攻击技术**: 4篇
-- **安全运营**: 1篇
+- **漏洞利用**: 14篇
+- **攻击技术**: 2篇
 
 ### 漏洞类型分析
 - **系统漏洞**: 1篇
@@ -63,20 +62,22 @@
 
 ### BruceFeIix
 
-- [ ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) (发布日期: 2026-12-22)
-- [ ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) (发布日期: 2026-12-22)
-- [ ] [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791332&idx=1&sn=544ac5799292034fc922251f48a3af3e) (发布日期: 2026-12-22)
-- [ ] [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b) (发布日期: 2026-12-22)
-- [ ] [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489) (发布日期: 2026-12-22)
-- [ ] [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2) (发布日期: 2026-12-22)
-- [ ] [AI自动化漏洞挖掘赚取赏金实战（一）](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956) (发布日期: 2026-12-22)
-- [ ] [以新为序 探界黔行——2026京麒白帽大会暨JSRC年终盛典圆满落幕！](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6) (发布日期: 2026-12-22)
-- [ ] [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355) (发布日期: 2026-12-22)
-- [ ] [中断未必都来自攻击：AI自主攻击时代，补丁、攻击面和SOC怎么管](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=1&sn=23a850e4be29a54b8a484ef593c71519) (发布日期: 2026-12-22)
-- [ ] [从 XDR 到 ISOC：Forrester与Gartner眼中的 SOC 平台大分化](https://mp.weixin.qq.com/s?__biz=MzUyNzMxOTAwMw==&mid=2247485328&idx=1&sn=dae680d9aa24ef81f5ba17c5c9fec575) (发布日期: 2026-12-22)
-- [ ] [360参编中国信通院《人工智能应用安全服务商能力要求》 助力AI安全治理](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587456&idx=1&sn=39473f760a19ab55e865cd2737c0bc48) (发布日期: 2026-12-22)
-- [ ] [上周关注度较高的产品安全漏洞(20261214-20261220)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36) (发布日期: 2026-12-22)
-- [ ] [CNVD漏洞周报2026年第50期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9) (发布日期: 2026-12-22)
+- [ ] [已复现！Samba svcctl RPC 服务未授权堆内存信息泄露漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041) (发布日期: 2026-12-23)
+- [ ] [【已复现】Cisco ASA/FTD 未认证 VPN Web 远程代码执行漏洞（CVE-2026-131524）](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435) (发布日期: 2026-12-23)
+- [ ] [苹果修补 iPhone 零日漏洞：疑已在定向攻击中被利用](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=2&sn=a5481e89bb03f4a29e943e21c7241eb6) (发布日期: 2026-12-23)
+- [ ] [雷神众测漏洞周报2026.12.14-2026.12.20](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504065&idx=1&sn=1f71d7942b0ab79fa9dea9a73bef6cb7) (发布日期: 2026-12-23)
+- [ ] [Keycloak 认证绕过漏洞 CVE-2026-127227 分](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486583&idx=1&sn=e04c6d093416115693cf1ca0de8bacf4) (发布日期: 2026-12-23)
+- [ ] [Keycloak 认证绕过漏洞 CVE-2026-127227 分析与修复](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486577&idx=1&sn=c13cbd2874e7317416262f36a9d103e9) (发布日期: 2026-12-23)
+- [ ] [【漏洞通告】Samba svcctl RPC信息泄露漏洞（CVE-2026-125632）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea) (发布日期: 2026-12-23)
+- [ ] [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29) (发布日期: 2026-12-23)
+- [ ] [苹果修复疑遭针对性攻击的 iPhone 0day 漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=2&sn=d1e1e0abb7cb46a51a834550663a06a1) (发布日期: 2026-12-23)
+- [ ] [Barracuda ESG 新0day已遭利用](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=1&sn=48d53a3557b2bca169d69f5ca0b16b40) (发布日期: 2026-12-23)
+- [ ] [斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭](https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495639&idx=1&sn=6aa803d2898b9348aee77c9d6e733fd0) (发布日期: 2026-12-23)
+- [ ] [论坛·原创 | 量子前置窃取对金融安全的风险挑战与治理路径](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269408&idx=1&sn=007c17792c94ad0fe886616e91808d57) (发布日期: 2026-12-23)
+- [ ] [CNVD漏洞周报2026年第50期](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502760&idx=1&sn=e9b35659be1ecc89cf94982ff19809e1) (发布日期: 2026-12-23)
+- [ ] [【安全圈】9.8分Samba信息泄露：匿名就能读走内存里的凭据](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=2&sn=bec4975ce71a24f09410d3089f758b85) (发布日期: 2026-12-23)
+- [ ] [【安全圈】OpenWrt 修13年高危漏洞](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=1&sn=08b739fee25ce7fe0599e4a38df2f0ce) (发布日期: 2026-12-23)
+- [ ] [【风险提示-已复现】天融信关于Samba未授权堆内存信息泄露漏洞(CVE-2026-125632)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a78ff81138bae2636346ede89cdf) (发布日期: 2026-12-23)
 
 
 ## 🎯 威胁详情分析
@@ -85,33 +86,32 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) |
-| 2 |  ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) |
-| 3 |  ] [当漏洞挖掘遇上 AI Agent：主流企业防火墙 0day 挖掘实战 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=3&sn=8189cd4cfac9716973a2d3dbd5488d9b) |
-| 4 |  ] [红队实战利器：RapidDNS CLI + Nuclei/Httpx 打造自动化漏洞挖掘流水线 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=5&sn=98f552d2422534fd162ca7885251a6e2) |
-| 5 |  ] [AI自动化漏洞挖掘赚取赏金实战（一） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956](https://mp.weixin.qq.com/s?__biz=Mzg4NDU0ODMxOQ==&mid=2247485930&idx=3&sn=204a9984c85477ab1e4cc89d9c55d956) |
-| 6 |  ] [上周关注度较高的产品安全漏洞(20261214-20261220) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=2&sn=160b7654539cdcf27d450bb5c258ee36) |
-| 7 |  ] [CNVD漏洞周报2026年第50期 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497609&idx=1&sn=897c59aa4c83f28e165a5a917f347cd9) |
+| 1 |  ] [已复现！Samba svcctl RPC 服务未授权堆内存信息泄露漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041) |
+| 2 |  ] [【已复现】Cisco ASA/FTD 未认证 VPN Web 远程代码执行漏洞（CVE-2026-131524） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435) |
+| 3 |  ] [苹果修补 iPhone 零日漏洞：疑已在定向攻击中被利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=2&sn=a5481e89bb03f4a29e943e21c7241eb6](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625523&idx=2&sn=a5481e89bb03f4a29e943e21c7241eb6) |
+| 4 |  ] [雷神众测漏洞周报2026.12.14-2026.12.20 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504065&idx=1&sn=1f71d7942b0ab79fa9dea9a73bef6cb7](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504065&idx=1&sn=1f71d7942b0ab79fa9dea9a73bef6cb7) |
+| 5 |  ] [Keycloak 认证绕过漏洞 CVE-2026-127227 分 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486583&idx=1&sn=e04c6d093416115693cf1ca0de8bacf4](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486583&idx=1&sn=e04c6d093416115693cf1ca0de8bacf4) |
+| 6 |  ] [Keycloak 认证绕过漏洞 CVE-2026-127227 分析与修复 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486577&idx=1&sn=c13cbd2874e7317416262f36a9d103e9](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486577&idx=1&sn=c13cbd2874e7317416262f36a9d103e9) |
+| 7 |  ] [【漏洞通告】Samba svcctl RPC信息泄露漏洞（CVE-2026-125632） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea) |
+| 8 |  ] [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29) |
+| 9 |  ] [苹果修复疑遭针对性攻击的 iPhone 0day 漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=2&sn=d1e1e0abb7cb46a51a834550663a06a1](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=2&sn=d1e1e0abb7cb46a51a834550663a06a1) |
+| 10 |  ] [Barracuda ESG 新0day已遭利用 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=1&sn=48d53a3557b2bca169d69f5ca0b16b40](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528014&idx=1&sn=48d53a3557b2bca169d69f5ca0b16b40) |
+| 11 |  ] [斗象科技正式认领扫地僧模型：漏洞可利用性是AI安全分水岭 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495639&idx=1&sn=6aa803d2898b9348aee77c9d6e733fd0](https://mp.weixin.qq.com/s?__biz=MzIwMjcyNzA5Mw==&mid=2247495639&idx=1&sn=6aa803d2898b9348aee77c9d6e733fd0) |
+| 12 |  ] [CNVD漏洞周报2026年第50期 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502760&idx=1&sn=e9b35659be1ecc89cf94982ff19809e1](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502760&idx=1&sn=e9b35659be1ecc89cf94982ff19809e1) |
+| 13 |  ] [【安全圈】OpenWrt 修13年高危漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=1&sn=08b739fee25ce7fe0599e4a38df2f0ce](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080462&idx=1&sn=08b739fee25ce7fe0599e4a38df2f0ce) |
+| 14 |  ] [【风险提示-已复现】天融信关于Samba未授权堆内存信息泄露漏洞(CVE-2026-125632)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a78ff81138bae2636346ede89cdf](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497219&idx=1&sn=2b69a78ff81138bae2636346ede89cdf) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [ServiceNow AI 平台严重漏洞可导致未认证代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=2&sn=9a3f37827d035365a8c6b1046b2f612f) |
-| 2 |  ] [VMware 多个严重漏洞可导致VM逃逸和任意代码执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247527997&idx=1&sn=d988d4fb878b23294b392a1c92bb87c0) |
-| 3 |  ] [微信安卓端曝零点击RCE攻击链：Candiru间谍软件可借好友请求植入恶意代码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625513&idx=2&sn=e15c91b0f97cb085cb30f7513ff42489) |
-| 4 |  ] [国家安全部披露178个机构官网被注入恶意代码；国家数据局就数据基础设施建设行动计划征求意见，设“安全护航行动” ｜牛览 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143638&idx=2&sn=007050abe862c4d8367659ea83b1a355) |
-
-### 安全运营
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [以新为序 探界黔行——2026京麒白帽大会暨JSRC年终盛典圆满落幕！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6](https://mp.weixin.qq.com/s?__biz=MjM5OTk2MTMxOQ==&mid=2727851813&idx=1&sn=92d0decad3ac9cb6ed3a2a90f53901a6) |
+| 1 |  ] [【已复现】Cisco ASA/FTD 未认证 VPN Web 远程代码执行漏洞（CVE-2026-131524） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493660&idx=1&sn=3872fc6711f10ba4ad2a1661f8ad5435) |
+| 2 |  ] [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-22/`
+文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-23/`
 
 ## 🔗 数据源说明
 
@@ -122,7 +122,7 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 7 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 14 篇相关文章
 - **系统漏洞** 是今日主要漏洞类型，共 1 篇相关文章
 
 ### 安全建议
@@ -132,5 +132,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-22 11:09:03*
+*生成时间: 2026-12-23 11:15:51*
 *报告工具: 微信文章安全归档系统*
