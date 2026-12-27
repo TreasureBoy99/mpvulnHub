@@ -1,22 +1,18 @@
-# 2026-12-26 安全威胁态势报告
+# 2026-12-27 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 24
+- **总文章数**: 5
 - **数据源分布**:
-  - BruceFeIix: 24篇
+  - BruceFeIix: 5篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 8篇
-- **攻击技术**: 7篇
-- **威胁情报**: 1篇
-- **信息泄露**: 1篇
+- **漏洞利用**: 2篇
+- **供应链**: 1篇
 
 ### 漏洞类型分析
-- **Web安全**: 1篇
-- **供应链**: 1篇
 
 ## 🔍 匹配规则
 
@@ -65,30 +61,11 @@
 
 ### BruceFeIix
 
-- [ ] [已复现！金蝶云苍穹未授权远程命令执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59) (发布日期: 2026-12-26)
-- [ ] [原创漏洞 | 金蝶EAS Cloud 文件上传远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f) (发布日期: 2026-12-26)
-- [ ] [OSS Scanner：AI 扫描开源漏洞的两月成绩单](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486614&idx=1&sn=2010c5644d18e155f3587fb6d3c148e7) (发布日期: 2026-12-26)
-- [ ] [Debian 软件包里的 anacron 后门：一条潜伏 371 天的 root 执行链](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193170&idx=1&sn=692bb96807fcd0e821ae2a563810d7a9) (发布日期: 2026-12-26)
-- [ ] [肯德基发生数据泄露，近2000万用户或受影响](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517099&idx=2&sn=90a4b1dd6899ab44e209380bd938e53a) (发布日期: 2026-12-26)
-- [ ] [招商银行发布声明：不存在客户信息泄露的情况](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517099&idx=1&sn=f712592b1448a94811f16a76e29ed9d8) (发布日期: 2026-12-26)
-- [ ] [Debian Anacron 后门潜伏一年，可以 root 权限执行隐藏 payload](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=2&sn=f660537fe8ff523e18e3ba6c3109f2a2) (发布日期: 2026-12-26)
-- [ ] [微软分享未修复 Windows SMB 漏洞的缓解措施](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=1&sn=7c40299b5d9a45e81c32e5db66162754) (发布日期: 2026-12-26)
-- [ ] [58安全应急响应中心关于近期白帽子违规行为的处置公告](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490240&idx=1&sn=bb029bc33c5086addf0cd427077b3cda) (发布日期: 2026-12-26)
-- [ ] [AI与云安全事件案例分析周报 | 2026年12月21日至12月25日](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500569&idx=2&sn=c8a53042d3e6aa6b49b3c8cacea9a696) (发布日期: 2026-12-26)
-- [ ] [漏洞利用成功率达82.7%，OpenAI推出网络安](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544950&idx=1&sn=16a080925a6d8f681d85bb97e63e9bb9) (发布日期: 2026-12-26)
-- [ ] [微步品牌升级“AI 安全专家”，发布AI攻防一体化能力](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544938&idx=2&sn=da8d43a45895ee9d16dc8fa7b9e58aa4) (发布日期: 2026-12-26)
-- [ ] [通知 | 网安标委就国家标准化指导性技术文件《网络安全技术 人工智能应用安全 教育（征求意见稿）》公开征求意见](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269527&idx=2&sn=3d44d9f28d93bf17a06d22a94f8f3890) (发布日期: 2026-12-26)
-- [ ] [150 余家企业授权实测，默安 AI 红队在七成项目中触及内网](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502403&idx=1&sn=65053ad0ae56e3f59014939295f68af7) (发布日期: 2026-12-26)
-- [ ] [安全热点周报：苹果修复 iPhone 零日漏洞，该漏洞疑似被用于定向攻击](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508675&idx=1&sn=24aa6262bb655b21fa4b5af8819c3025) (发布日期: 2026-12-26)
-- [ ] [【安全圈】Trellix HX 三枚严重漏洞遭在野利用：认证绕过与命令执行](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6) (发布日期: 2026-12-26)
-- [ ] [【安全圈】ZeroTier托管控制器密钥泄露：内网必须推倒重建](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=2&sn=ce7be15e0865f9167854541c48f86519) (发布日期: 2026-12-26)
-- [ ] [【火绒安全周报】国家安全部发文提醒/178家机构官网被注入恶意代码](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539629&idx=3&sn=c0fc8707221b57d7ff004f80928d7b2b) (发布日期: 2026-12-26)
-- [ ] [【风险提示】天融信关于OpenWrt uhttpd未授权远程代码执行漏洞的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5) (发布日期: 2026-12-26)
-- [ ] [后XDR时代的SOC大洗牌：拆解IDC三大SOC赛道与Agentic SOC的终局博弈](https://mp.weixin.qq.com/s?__biz=MzUyNzMxOTAwMw==&mid=2247485336&idx=1&sn=55a00d1828b855cc28748bbb3584ff34) (发布日期: 2026-12-26)
-- [ ] [重磅发布！安全牛《数据安全自动化运营应用指南（2026 版）》](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143702&idx=1&sn=a2943b64687002beead9fc37f253be1c) (发布日期: 2026-12-26)
-- [ ] [狩猎ARTEX：腾讯云安全中心Agentic SOC 的AI攻击防御实践](https://mp.weixin.qq.com/s?__biz=MzU3ODAyMjg4OQ==&mid=2247498408&idx=1&sn=31579ef065c554d4cb2ab06e63d1069b) (发布日期: 2026-12-26)
-- [ ] [加拿大、日本、瑞典等国加快组建或扩充对外情报机构，西方国家情报自主化趋势增加我海外机构反间谍与信息安全防护难度](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570637&idx=2&sn=41dd403bf477ed704469de9c6eb2397f) (发布日期: 2026-12-26)
-- [ ] [全网都在转的空袭视频，为什么情报分析师不能直接相信](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570637&idx=1&sn=0b88fab6b0e515c4793687941539bd98) (发布日期: 2026-12-26)
+- [ ] [从木马演练看安卓攻击链：XploitSPY 窃取手机隐私](https://mp.weixin.qq.com/s?__biz=MzAxNTA4NDAwOQ==&mid=2650737095&idx=1&sn=f257abfa07cd03eabea61025add28c31) (发布日期: 2026-12-27)
+- [ ] [Anacron 后门：潜伏一年的供应链提权](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486626&idx=1&sn=257f0db105d1fcfd5ff9684417102394) (发布日期: 2026-12-27)
+- [ ] [NixOS上发现伪装成nix-update服务的后门：一个定制版ligolo-ng的完整拆解](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193191&idx=2&sn=fc4298083aa62a0c4a51657d2c9e3ab9) (发布日期: 2026-12-27)
+- [ ] [CVE-2025-54068 实战：打穿 Livewire 站点并落地 WebShell](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625690&idx=1&sn=66f0dbe324c116465e0c559c8e43b750) (发布日期: 2026-12-27)
+- [ ] [【安全圈】MongoDB Ops Manager 严重漏洞可让未认证攻击者重置管理员密码](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84) (发布日期: 2026-12-27)
 
 
 ## 🎯 威胁详情分析
@@ -97,43 +74,19 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [已复现！金蝶云苍穹未授权远程命令执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59) |
-| 2 |  ] [原创漏洞 | 金蝶EAS Cloud 文件上传远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f) |
-| 3 |  ] [OSS Scanner：AI 扫描开源漏洞的两月成绩单 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486614&idx=1&sn=2010c5644d18e155f3587fb6d3c148e7](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486614&idx=1&sn=2010c5644d18e155f3587fb6d3c148e7) |
-| 4 |  ] [微软分享未修复 Windows SMB 漏洞的缓解措施 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=1&sn=7c40299b5d9a45e81c32e5db66162754](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528035&idx=1&sn=7c40299b5d9a45e81c32e5db66162754) |
-| 5 |  ] [漏洞利用成功率达82.7%，OpenAI推出网络安 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544950&idx=1&sn=16a080925a6d8f681d85bb97e63e9bb9](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544950&idx=1&sn=16a080925a6d8f681d85bb97e63e9bb9) |
-| 6 |  ] [安全热点周报：苹果修复 iPhone 零日漏洞，该漏洞疑似被用于定向攻击 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508675&idx=1&sn=24aa6262bb655b21fa4b5af8819c3025](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508675&idx=1&sn=24aa6262bb655b21fa4b5af8819c3025) |
-| 7 |  ] [【安全圈】Trellix HX 三枚严重漏洞遭在野利用：认证绕过与命令执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6) |
-| 8 |  ] [【风险提示】天融信关于OpenWrt uhttpd未授权远程代码执行漏洞的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5) |
+| 1 |  ] [CVE-2025-54068 实战：打穿 Livewire 站点并落地 WebShell | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625690&idx=1&sn=66f0dbe324c116465e0c559c8e43b750](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625690&idx=1&sn=66f0dbe324c116465e0c559c8e43b750) |
+| 2 |  ] [【安全圈】MongoDB Ops Manager 严重漏洞可让未认证攻击者重置管理员密码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84) |
 
-### 攻击技术
+### 供应链
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [已复现！金蝶云苍穹未授权远程命令执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59) |
-| 2 |  ] [原创漏洞 | 金蝶EAS Cloud 文件上传远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f) |
-| 3 |  ] [150 余家企业授权实测，默安 AI 红队在七成项目中触及内网 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502403&idx=1&sn=65053ad0ae56e3f59014939295f68af7](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502403&idx=1&sn=65053ad0ae56e3f59014939295f68af7) |
-| 4 |  ] [【安全圈】Trellix HX 三枚严重漏洞遭在野利用：认证绕过与命令执行 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=3&sn=3bf17a992e26eb70062e0c656e1fd0d6) |
-| 5 |  ] [【安全圈】ZeroTier托管控制器密钥泄露：内网必须推倒重建 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=2&sn=ce7be15e0865f9167854541c48f86519](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080499&idx=2&sn=ce7be15e0865f9167854541c48f86519) |
-| 6 |  ] [【火绒安全周报】国家安全部发文提醒/178家机构官网被注入恶意代码 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539629&idx=3&sn=c0fc8707221b57d7ff004f80928d7b2b](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539629&idx=3&sn=c0fc8707221b57d7ff004f80928d7b2b) |
-| 7 |  ] [【风险提示】天融信关于OpenWrt uhttpd未授权远程代码执行漏洞的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497227&idx=1&sn=882df5d9919cc1f49aa5ff55332a7de5) |
-
-### 威胁情报
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [58安全应急响应中心关于近期白帽子违规行为的处置公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490240&idx=1&sn=bb029bc33c5086addf0cd427077b3cda](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490240&idx=1&sn=bb029bc33c5086addf0cd427077b3cda) |
-
-### 信息泄露
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [肯德基发生数据泄露，近2000万用户或受影响 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517099&idx=2&sn=90a4b1dd6899ab44e209380bd938e53a](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517099&idx=2&sn=90a4b1dd6899ab44e209380bd938e53a) |
+| 1 |  ] [Anacron 后门：潜伏一年的供应链提权 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486626&idx=1&sn=257f0db105d1fcfd5ff9684417102394](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486626&idx=1&sn=257f0db105d1fcfd5ff9684417102394) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-26/`
+文章已归档到: `doc/2026/2026-12/2026-W52/2026-12-27/`
 
 ## 🔗 数据源说明
 
@@ -144,8 +97,8 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 8 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 1 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 2 篇相关文章
+- **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -154,5 +107,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-26 14:45:53*
+*生成时间: 2026-12-27 15:10:44*
 *报告工具: 微信文章安全归档系统*
