@@ -55490,5 +55490,9 @@
     "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486626&idx=1&sn=257f0db105d1fcfd5ff9684417102394": " ] [Anacron 后门：潜伏一年的供应链提权",
     "https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193191&idx=2&sn=fc4298083aa62a0c4a51657d2c9e3ab9": " ] [NixOS上发现伪装成nix-update服务的后门：一个定制版ligolo-ng的完整拆解",
     "https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625690&idx=1&sn=66f0dbe324c116465e0c559c8e43b750": " ] [CVE-2025-54068 实战：打穿 Livewire 站点并落地 WebShell",
-    "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84": " ] [【安全圈】MongoDB Ops Manager 严重漏洞可让未认证攻击者重置管理员密码"
+    "https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080508&idx=3&sn=2d5af18b72591fa5b4c7dd7d9a2bac84": " ] [【安全圈】MongoDB Ops Manager 严重漏洞可让未认证攻击者重置管理员密码",
+    "https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494579&idx=1&sn=5fe5dba276ed9dc5d44a0ed5eeede79e": " ] [【已复现】金蝶云星空与EAS&EAS Cloud多个高危漏洞",
+    "https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508690&idx=1&sn=6f93365bec9e79b9b7e5930bd5b6d7cd": " ] [【已复现】金蝶云星空系统反序列化远程代码执行漏洞(QVD-2026-138867)安全风险通告",
+    "https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497232&idx=1&sn=607060589e5936821bd58d0ea49c3999": " ] [【风险提示】天融信关于金蝶（云·星空及EAS）多个安全漏洞的风险提示",
+    "https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486639&idx=1&sn=b35f70a946209fe0cf72043c85a937a4": " ] [DockSec 新版：容器配置漏洞链体检"
 }
