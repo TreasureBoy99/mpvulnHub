@@ -1,23 +1,21 @@
-# 2026-12-29 安全威胁态势报告
+# 2026-12-30 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 22
+- **总文章数**: 21
 - **数据源分布**:
-  - BruceFeIix: 22篇
+  - BruceFeIix: 21篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
 - **漏洞利用**: 11篇
-- **攻击技术**: 6篇
+- **攻击技术**: 4篇
 - **威胁情报**: 2篇
-- **安全运营**: 1篇
-- **信息泄露**: 1篇
+- **安全运营**: 2篇
 
 ### 漏洞类型分析
-- **Web安全**: 2篇
-- **系统漏洞**: 1篇
+- **系统漏洞**: 4篇
 
 ## 🔍 匹配规则
 
@@ -66,28 +64,27 @@
 
 ### BruceFeIix
 
-- [ ] [已复现！Jira ScriptRunner 远程代码执行漏洞（SRJIRA-8436）](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f) (发布日期: 2026-12-29)
-- [ ] [第一次真实病毒分析实践：某 Gh0st RAT 样本三层加载链静动态分析记录](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625748&idx=1&sn=33e9d02ad0cfca5c67be0b3ea66c7177) (发布日期: 2026-12-29)
-- [ ] [一个 XSS 漏洞，竟然获得 2.6 万漏洞赏金！](https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5) (发布日期: 2026-12-29)
-- [ ] [CVE-2026-126983：SMB签名伪造与防护](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486651&idx=1&sn=1219d0438f3897b862dabd8d06dded9c) (发布日期: 2026-12-29)
-- [ ] [三大行被曝上调安全预算：AI攻击与量子加密改造同时压向银行业](https://mp.weixin.qq.com/s?__biz=MzU5NTA3MTk5Ng==&mid=2247490148&idx=1&sn=c21cc0147d5522f04a267370cc007e1d) (发布日期: 2026-12-29)
-- [ ] [【已复现】企业资金安全风险需警惕：金蝶 EAS Cloud、云苍穹与云星空多个RCE漏洞通告](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449) (发布日期: 2026-12-29)
-- [ ] [关注 | 关于针对人工智能开发环境的复合型木马病毒攻击活动的预警报告](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269587&idx=3&sn=899b17e7234e8f0a85a72a57fdb46102) (发布日期: 2026-12-29)
-- [ ] [行业 | 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=3&sn=8adf5910156b1c05f79eaba0b246e7d1) (发布日期: 2026-12-29)
-- [ ] [多所高校发布紧急通知：谨防勒索病毒与AI攻击叠加](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=2&sn=3fcaeb994c34672bd0d01814102fd40b) (发布日期: 2026-12-29)
-- [ ] [关于近期银企直联支付风险的分析及默安科技安全防护建议](https://mp.weixin.qq.com/s?__biz=MzIzODQxMjM2NQ==&mid=2247502437&idx=1&sn=c3384ca6e1e4af32e4d64c7fd964eebf) (发布日期: 2026-12-29)
-- [ ] [雷神众测漏洞周报2026.12.21-2026.12.27](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504072&idx=1&sn=2424471f85a429aaffb8548823054113) (发布日期: 2026-12-29)
-- [ ] [岁末攻防加剧｜火绒构建企业终端安全防护屏障](https://mp.weixin.qq.com/s?__biz=MzI3NjYzMDM1Mg==&mid=2247539658&idx=1&sn=7557d765e77491ba8eeb0dea2a63848f) (发布日期: 2026-12-29)
-- [ ] [【已复现】Vim modeline 命令注入：打开一个文件，就能执行命令](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0) (发布日期: 2026-12-29)
-- [ ] [告别“只盯明文泄密”：威胁猎人数据泄露风险监测平台全面升级为 AI-DESM](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506379&idx=1&sn=40210831071e693554ce95585048060d) (发布日期: 2026-12-29)
-- [ ] [多所高校紧急通知：勒索病毒叠加AI，正在加密论文和实验数据](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791428&idx=1&sn=6e6796fffd505ba369d9db18afed9713) (发布日期: 2026-12-29)
-- [ ] [【漏洞通告】Vim 命令执行漏洞(CVE-2026-160591)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c) (发布日期: 2026-12-29)
-- [ ] [漏洞利用 24 小时，修复要 43 天？](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=2&sn=8c55add032988d267a3b9a4792c89395) (发布日期: 2026-12-29)
-- [ ] [超50家机构遭AI打金突袭、百万资金遭盗划！360推出银企直联专项安全服务方案](https://mp.weixin.qq.com/s?__biz=MzA4MTg0MDQ4Nw==&mid=2247587474&idx=1&sn=b78b1594d49c96a1af3c43ab3e4c96c0) (发布日期: 2026-12-29)
-- [ ] [【风险提示-已复现】天融信关于Vim modeline远程命令执行漏洞(CVE-2026-160591)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a) (发布日期: 2026-12-29)
-- [ ] [DSRC活动调整通知](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909663&idx=1&sn=bd96905a8eafef5f3ea92a8de3560168) (发布日期: 2026-12-29)
-- [ ] [上周关注度较高的产品安全漏洞(20261221-20261227)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=2&sn=e2e9f37a09241ffbf49c3b8962d33600) (发布日期: 2026-12-29)
-- [ ] [CNVD漏洞周报2026年第51期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=1&sn=dfc1ae782da661f30f3d9997c7157878) (发布日期: 2026-12-29)
+- [ ] [已复现！Apache ActiveMQ Classic 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534) (发布日期: 2026-12-30)
+- [ ] [已复现！金蝶EAS银企平台认证绕过漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=1&sn=4844caff9b96ee671e189d1bc2b9d5c1) (发布日期: 2026-12-30)
+- [ ] [安装量超1.01亿次的PHP库曝高危漏洞，空密钥校验缺陷允许伪造签名 XML](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=2&sn=bc4f87c38d24007a1b45651a0a90594b) (发布日期: 2026-12-30)
+- [ ] [【漏洞通告】Vim任意命令执行漏洞（CVE-2026-160591）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807) (发布日期: 2026-12-30)
+- [ ] [【漏洞通告】Linux内核Qdisc权限提升漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=1&sn=3952a709178a5983eaa738d53f3744d9) (发布日期: 2026-12-30)
+- [ ] [多所高校紧急通知！勒索病毒叠加AI攻击，校园安全拉响警报](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145756&idx=1&sn=651ee1db654cd2bd406fd2a706f3dcef) (发布日期: 2026-12-30)
+- [ ] [58SRC 关于漏洞提交队列调整的公告](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0) (发布日期: 2026-12-30)
+- [ ] [【已复现】Linux Kernel qdisc 本地权限提升漏洞](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508775&idx=1&sn=8ddb3fa30f2c21303c56dad21e3a9344) (发布日期: 2026-12-30)
+- [ ] [新品发布｜海云安发布智乘渗透测试智能体（HiCode PenTest），让 AI 像红队专家一样做自主渗透](https://mp.weixin.qq.com/s?__biz=MzkxNzA3MTgyNg==&mid=2247544999&idx=2&sn=269286f37d0d94dfe9763417c30a14b4) (发布日期: 2026-12-30)
+- [ ] [半夜曝出RCE，一睁眼AI快帮我搞完了](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189058&idx=1&sn=62bc7aeff7ca2d60a8ac091c3c8ac2d7) (发布日期: 2026-12-30)
+- [ ] [G.O.S.S.I.P 阅读推荐 2026-12-29 “零知识加密”口令管理器的安全问题](https://mp.weixin.qq.com/s?__biz=Mzg5ODUxMzg0Ng==&mid=2247502740&idx=1&sn=c519894ca815c9b72aac39c412324655) (发布日期: 2026-12-30)
+- [ ] [10个漏洞、4次打穿、1条攻击链：银企直联事件完整复现【附检测防护方案】](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852554&idx=1&sn=3251f77dffe75b2342e4f86bbc232a05) (发布日期: 2026-12-30)
+- [ ] [告警多、人手紧、工具用不透：2027 年 SOC 提质增效的五条路径](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143733&idx=2&sn=4ad1905b0b394a048ee615b201925c8c) (发布日期: 2026-12-30)
+- [ ] [我国境内发现针对AI开发环境的复合型木马，挖矿并窃取编程助手与浏览器凭据；人工智能法草案提请初次审议｜牛览](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143733&idx=1&sn=d0feafd851ff924bbb01ae3855e4f8ca) (发布日期: 2026-12-30)
+- [ ] [【漏洞通告】ScriptRunner for Jira 远程代码执行漏洞(SF_2026_47263)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076) (发布日期: 2026-12-30)
+- [ ] [【风险提示-已复现】天融信关于Linux Kernel Qdisc本地权限提升漏洞的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497241&idx=1&sn=29596cff4fa830dcfe0287a6f3b12827) (发布日期: 2026-12-30)
+- [ ] [天融信李雪莹：四域联防、统一控制，全域构建智能体安全防护体系](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269626&idx=4&sn=35681ef3d78033d5775e2265b81c630e) (发布日期: 2026-12-30)
+- [ ] [当AI拥有身体：具身智能安全如何破局？](https://mp.weixin.qq.com/s?__biz=MzIyODYzNTU2OA==&mid=2247500578&idx=1&sn=eee5dcc89c5501ec9f475d9cf607d0ed) (发布日期: 2026-12-30)
+- [ ] [CNVD漏洞周报2026年第51期](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502771&idx=1&sn=6e3b30734f958a2b20f404cd40cbbf19) (发布日期: 2026-12-30)
+- [ ] [“银狐”木马钻进任务管理器冒充“Defender”？奇安信情报沙箱把它的底细全扒了](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521967&idx=1&sn=13123e164e8e5e6ad0536b6e788564d0) (发布日期: 2026-12-30)
+- [ ] [0积分兑换｜ByteSRC「富得牛油」新年礼盒上线](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496484&idx=1&sn=4f226edb45576f91b967fb60aa256e33) (发布日期: 2026-12-30)
 
 
 ## 🎯 威胁详情分析
@@ -96,52 +93,45 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [已复现！Jira ScriptRunner 远程代码执行漏洞（SRJIRA-8436） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f) |
-| 2 |  ] [一个 XSS 漏洞，竟然获得 2.6 万漏洞赏金！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5](https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5) |
-| 3 |  ] [CVE-2026-126983：SMB签名伪造与防护 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486651&idx=1&sn=1219d0438f3897b862dabd8d06dded9c](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486651&idx=1&sn=1219d0438f3897b862dabd8d06dded9c) |
-| 4 |  ] [【已复现】企业资金安全风险需警惕：金蝶 EAS Cloud、云苍穹与云星空多个RCE漏洞通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449) |
-| 5 |  ] [雷神众测漏洞周报2026.12.21-2026.12.27 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504072&idx=1&sn=2424471f85a429aaffb8548823054113](https://mp.weixin.qq.com/s?__biz=MzI0NzEwOTM0MA==&mid=2652504072&idx=1&sn=2424471f85a429aaffb8548823054113) |
-| 6 |  ] [【已复现】Vim modeline 命令注入：打开一个文件，就能执行命令 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0) |
-| 7 |  ] [【漏洞通告】Vim 命令执行漏洞(CVE-2026-160591) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c) |
-| 8 |  ] [漏洞利用 24 小时，修复要 43 天？ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=2&sn=8c55add032988d267a3b9a4792c89395](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143719&idx=2&sn=8c55add032988d267a3b9a4792c89395) |
-| 9 |  ] [【风险提示-已复现】天融信关于Vim modeline远程命令执行漏洞(CVE-2026-160591)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a) |
-| 10 |  ] [上周关注度较高的产品安全漏洞(20261221-20261227) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=2&sn=e2e9f37a09241ffbf49c3b8962d33600](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=2&sn=e2e9f37a09241ffbf49c3b8962d33600) |
-| 11 |  ] [CNVD漏洞周报2026年第51期 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=1&sn=dfc1ae782da661f30f3d9997c7157878](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497622&idx=1&sn=dfc1ae782da661f30f3d9997c7157878) |
+| 1 |  ] [已复现！Apache ActiveMQ Classic 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534) |
+| 2 |  ] [已复现！金蝶EAS银企平台认证绕过漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=1&sn=4844caff9b96ee671e189d1bc2b9d5c1](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=1&sn=4844caff9b96ee671e189d1bc2b9d5c1) |
+| 3 |  ] [安装量超1.01亿次的PHP库曝高危漏洞，空密钥校验缺陷允许伪造签名 XML | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=2&sn=bc4f87c38d24007a1b45651a0a90594b](https://mp.weixin.qq.com/s?__biz=MjM5NTc2MDYxMw==&mid=2458625769&idx=2&sn=bc4f87c38d24007a1b45651a0a90594b) |
+| 4 |  ] [【漏洞通告】Vim任意命令执行漏洞（CVE-2026-160591） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807) |
+| 5 |  ] [【漏洞通告】Linux内核Qdisc权限提升漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=1&sn=3952a709178a5983eaa738d53f3744d9](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=1&sn=3952a709178a5983eaa738d53f3744d9) |
+| 6 |  ] [58SRC 关于漏洞提交队列调整的公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0) |
+| 7 |  ] [【已复现】Linux Kernel qdisc 本地权限提升漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508775&idx=1&sn=8ddb3fa30f2c21303c56dad21e3a9344](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508775&idx=1&sn=8ddb3fa30f2c21303c56dad21e3a9344) |
+| 8 |  ] [10个漏洞、4次打穿、1条攻击链：银企直联事件完整复现【附检测防护方案】 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852554&idx=1&sn=3251f77dffe75b2342e4f86bbc232a05](https://mp.weixin.qq.com/s?__biz=MzAwNDE4Mzc1NA==&mid=2650852554&idx=1&sn=3251f77dffe75b2342e4f86bbc232a05) |
+| 9 |  ] [【漏洞通告】ScriptRunner for Jira 远程代码执行漏洞(SF_2026_47263) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076) |
+| 10 |  ] [【风险提示-已复现】天融信关于Linux Kernel Qdisc本地权限提升漏洞的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497241&idx=1&sn=29596cff4fa830dcfe0287a6f3b12827](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497241&idx=1&sn=29596cff4fa830dcfe0287a6f3b12827) |
+| 11 |  ] [CNVD漏洞周报2026年第51期 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502771&idx=1&sn=6e3b30734f958a2b20f404cd40cbbf19](https://mp.weixin.qq.com/s?__biz=MzIwNDk0MDgxMw==&mid=2247502771&idx=1&sn=6e3b30734f958a2b20f404cd40cbbf19) |
 
 ### 攻击技术
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [已复现！Jira ScriptRunner 远程代码执行漏洞（SRJIRA-8436） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509217&idx=1&sn=6f2ad59835382a03a4c75e48cd959a6f) |
-| 2 |  ] [一个 XSS 漏洞，竟然获得 2.6 万漏洞赏金！ | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5](https://mp.weixin.qq.com/s?__biz=MzI5MDQ2NjExOQ==&mid=2247500688&idx=1&sn=e68a35f653709672150dd63fb83f40f5) |
-| 3 |  ] [【已复现】企业资金安全风险需警惕：金蝶 EAS Cloud、云苍穹与云星空多个RCE漏洞通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449](https://mp.weixin.qq.com/s?__biz=MzIwMDk1MjMyMg==&mid=2247493687&idx=1&sn=6bc8953bef52b97b3c724dc507c85449) |
-| 4 |  ] [【已复现】Vim modeline 命令注入：打开一个文件，就能执行命令 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508709&idx=1&sn=52d521292f5ea62064f786edb145cca0) |
-| 5 |  ] [【漏洞通告】Vim 命令执行漏洞(CVE-2026-160591) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526782&idx=1&sn=03d4b035b111f56ac6695e1de389f80c) |
-| 6 |  ] [【风险提示-已复现】天融信关于Vim modeline远程命令执行漏洞(CVE-2026-160591)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497238&idx=1&sn=8173ddcd31e6a96b7b50cf6eb2d22d9a) |
+| 1 |  ] [已复现！Apache ActiveMQ Classic 远程代码执行漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509228&idx=2&sn=a6a4891fb054f7a3cbcd624e097a4534) |
+| 2 |  ] [【漏洞通告】Vim任意命令执行漏洞（CVE-2026-160591） | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494588&idx=2&sn=4284de74e2e7bfacc684e8bca8aed807) |
+| 3 |  ] [半夜曝出RCE，一睁眼AI快帮我搞完了 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189058&idx=1&sn=62bc7aeff7ca2d60a8ac091c3c8ac2d7](https://mp.weixin.qq.com/s?__biz=MzI5NjA0NjI5MQ==&mid=2650189058&idx=1&sn=62bc7aeff7ca2d60a8ac091c3c8ac2d7) |
+| 4 |  ] [【漏洞通告】ScriptRunner for Jira 远程代码执行漏洞(SF_2026_47263) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526790&idx=1&sn=b921e854be22b0d344f15f4dc254a076) |
 
 ### 威胁情报
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [多所高校发布紧急通知：谨防勒索病毒与AI攻击叠加 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=2&sn=3fcaeb994c34672bd0d01814102fd40b](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269577&idx=2&sn=3fcaeb994c34672bd0d01814102fd40b) |
-| 2 |  ] [多所高校紧急通知：勒索病毒叠加AI，正在加密论文和实验数据 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791428&idx=1&sn=6e6796fffd505ba369d9db18afed9713](https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&mid=2649791428&idx=1&sn=6e6796fffd505ba369d9db18afed9713) |
+| 1 |  ] [多所高校紧急通知！勒索病毒叠加AI攻击，校园安全拉响警报 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145756&idx=1&sn=651ee1db654cd2bd406fd2a706f3dcef](https://mp.weixin.qq.com/s?__biz=MzAwNTgyODU3NQ==&mid=2651145756&idx=1&sn=651ee1db654cd2bd406fd2a706f3dcef) |
+| 2 |  ] [“银狐”木马钻进任务管理器冒充“Defender”？奇安信情报沙箱把它的底细全扒了 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521967&idx=1&sn=13123e164e8e5e6ad0536b6e788564d0](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521967&idx=1&sn=13123e164e8e5e6ad0536b6e788564d0) |
 
 ### 安全运营
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [DSRC活动调整通知 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909663&idx=1&sn=bd96905a8eafef5f3ea92a8de3560168](https://mp.weixin.qq.com/s?__biz=MzA3Mzk1MDk1NA==&mid=2651909663&idx=1&sn=bd96905a8eafef5f3ea92a8de3560168) |
-
-### 信息泄露
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [告别“只盯明文泄密”：威胁猎人数据泄露风险监测平台全面升级为 AI-DESM | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506379&idx=1&sn=40210831071e693554ce95585048060d](https://mp.weixin.qq.com/s?__biz=MzI3NDY3NDUxNg==&mid=2247506379&idx=1&sn=40210831071e693554ce95585048060d) |
+| 1 |  ] [58SRC 关于漏洞提交队列调整的公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0](https://mp.weixin.qq.com/s?__biz=MzU4NTMzNjU4Mw==&mid=2247490246&idx=1&sn=8041eb2e29c1951a6a5b7e952cc7ced0) |
+| 2 |  ] [0积分兑换｜ByteSRC「富得牛油」新年礼盒上线 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496484&idx=1&sn=4f226edb45576f91b967fb60aa256e33](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496484&idx=1&sn=4f226edb45576f91b967fb60aa256e33) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2026/2026-12/2026-W53/2026-12-29/`
+文章已归档到: `doc/2026/2026-12/2026-W53/2026-12-30/`
 
 ## 🔗 数据源说明
 
@@ -153,7 +143,7 @@
 
 ### 今日重点关注
 - **漏洞利用** 是今日主要威胁类型，共 11 篇相关文章
-- **Web安全** 是今日主要漏洞类型，共 2 篇相关文章
+- **系统漏洞** 是今日主要漏洞类型，共 4 篇相关文章
 
 ### 安全建议
 - 及时关注高危漏洞的修复进展
@@ -162,5 +152,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2026-12-29 12:06:48*
+*生成时间: 2026-12-30 15:53:27*
 *报告工具: 微信文章安全归档系统*
