@@ -142184,3 +142184,71 @@
 2027-01-01 01:16:24,160 - INFO - === 跳过二进制文件处理，只更新data.json ===
 2027-01-01 01:16:24,251 - INFO - 已更新data.json，添加了 0 个URL
 2027-01-01 01:16:24,251 - INFO - === 执行完成 ===
+2027-01-01 12:19:22,133 - INFO - === 开始执行微信文章归档工具 ===
+2027-01-01 12:19:22,133 - INFO - 🚀 Security Monitor Starting... Platform: Discord
+2027-01-01 12:19:22,133 - INFO - 正在发送Discord启动通知...
+2027-01-01 12:19:22,560 - INFO - Discord启动通知发送结果: 204
+2027-01-01 12:19:22,561 - INFO - 数据文件: data.json
+2027-01-01 12:19:22,562 - INFO - 可执行文件: ./bin/wechatmp2markdown-v1.1.11_linux_amd64
+2027-01-01 12:19:22,562 - INFO - 文档目录: doc
+2027-01-01 12:19:22,690 - INFO - 已加载 55560 条历史记录
+2027-01-01 12:19:22,690 - INFO - === 开始今日拉取 ===
+2027-01-01 12:19:22,690 - INFO - 开始获取Doonsec RSS
+2027-01-01 12:19:22,690 - INFO - 目标日期: 2027-01-01
+2027-01-01 12:19:23,600 - INFO - Doonsec RSS请求成功
+2027-01-01 12:19:23,601 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2027-01-01 12:19:23,601 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-01.md
+2027-01-01 12:19:23,722 - INFO - ChainReactors md文件下载状态码: 404
+2027-01-01 12:19:23,723 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-01.md 状态码: 404
+2027-01-01 12:19:23,723 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2027/2027-01-01.md
+2027-01-01 12:19:23,834 - INFO - BruceFeIix md文件下载状态码: 200
+2027-01-01 12:19:23,835 - INFO - BruceFeIix获取到 72 个URL
+2027-01-01 12:19:23,835 - INFO - === 开始处理 2027-01-01 的数据 ===
+2027-01-01 12:19:23,835 - INFO - Doonsec原始数据: 0 个
+2027-01-01 12:19:23,835 - INFO - ChainReactors原始数据: 0 个
+2027-01-01 12:19:23,835 - INFO - BruceFeIix原始数据: 72 个
+2027-01-01 12:19:23,836 - INFO - 开始处理Doonsec数据...
+2027-01-01 12:19:23,836 - INFO - 开始处理ChainReactors数据...
+2027-01-01 12:19:23,836 - INFO - 开始处理BruceFeIix数据...
+2027-01-01 12:19:23,836 - INFO - 去重后共 72 个URL待处理，跳过 0 个重复URL
+2027-01-01 12:19:23,836 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 72 个
+2027-01-01 12:19:23,836 - INFO - === 开始关键词过滤 ===
+2027-01-01 12:19:23,838 - INFO - 关键词过滤: 匹配 15 个，跳过 57 个
+2027-01-01 12:19:23,838 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 15 个
+2027-01-01 12:19:23,843 - INFO - 已创建每日报告: md/2027-01-01.md
+2027-01-01 12:19:23,843 - INFO - === 跳过二进制文件处理，只更新data.json ===
+2027-01-01 12:19:23,843 - INFO - 正在发送Discord通知:  ] [AI 开发环境木马预警：排查与加固
+2027-01-01 12:19:24,187 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:24,188 - INFO - 正在发送Discord通知:  ] [开源组件 Apache Axis 漏洞成远程入口，Citrix CEM 数据被盗
+2027-01-01 12:19:24,463 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:24,464 - INFO - 正在发送Discord通知:  ] [Ubiquiti 修复多个严重的认证绕过漏洞
+2027-01-01 12:19:24,677 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:24,678 - INFO - 正在发送Discord通知:  ] [账户被盗刷、论文被加密：当AI参与攻击，银行、高校、企业该补上哪一环？
+2027-01-01 12:19:25,030 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:25,031 - INFO - 正在发送Discord通知:  ] [2026年国内网络攻击十大事件盘点
+2027-01-01 12:19:25,396 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:25,397 - INFO - 正在发送Discord通知:  ] [2026年度VSRC白帽英雄榜
+2027-01-01 12:19:25,702 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:25,703 - INFO - 正在发送Discord通知:  ] [重磅发布！《从XDR到AI原生安全运营——AI XDR技术演进与实践指南》
+2027-01-01 12:19:26,046 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:26,047 - INFO - 正在发送Discord通知:  ] [安全热点周报：黑客利用 Halo2Shell 漏洞攻击未打补丁的自托管 HaloPSA 服务器
+2027-01-01 12:19:26,404 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:26,405 - INFO - 正在发送Discord通知:  ] [【已复现】Linux Kernel TCP/IP ConfusedTCP 内存破坏漏洞(CVE-2026-157840)安全风险通告
+2027-01-01 12:19:26,753 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:26,754 - INFO - 正在发送Discord通知:  ] [【风险提示-已复现】天融信关于Linux内核远程内存破坏漏洞(CVE-2026-157840)的风险提示
+2027-01-01 12:19:26,993 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:26,994 - INFO - 正在发送Discord通知:  ] [关于暂停接收「开发者APP恶意行为」漏洞报告的公告
+2027-01-01 12:19:27,257 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:27,258 - INFO - 正在发送Discord通知:  ] [2026年最后一天，重新审视情报分析师最容易犯的十个错误
+2027-01-01 12:19:27,508 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:27,509 - INFO - 正在发送Discord通知:  ] [【漏洞通告】Linux kernel 双栈 ICMP 内存破坏漏洞(CVE-2026-157840)
+2027-01-01 12:19:27,798 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:27,799 - INFO - 正在发送Discord通知:  ] [【漏洞通告】Linux kernel IPv6 防火墙绕过漏洞(CVE-2026-157642)
+2027-01-01 12:19:28,077 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:28,078 - INFO - 正在发送Discord通知:  ] [【漏洞通告】Linux glibc OUTPUT_CHARSET 环境变量本地提权漏洞(CVE-2026-136270)
+2027-01-01 12:19:28,459 - INFO - Discord通知发送结果: 204
+2027-01-01 12:19:28,542 - INFO - 已更新data.json，添加了 15 个URL
+2027-01-01 12:19:28,542 - INFO - 已创建每日报告: md/2027-01-01.md
+2027-01-01 12:19:28,542 - INFO - 正在发送Discord日报通知: 2027-01-01
+2027-01-01 12:19:28,806 - INFO - Discord日报发送结果: 204
+2027-01-01 12:19:28,807 - INFO - === 执行完成 ===
