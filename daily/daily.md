@@ -1,17 +1,16 @@
-# 2027-01-01 安全威胁态势报告
+# 2027-01-02 安全威胁态势报告
 
 ## 📊 数据概览
 
-- **总文章数**: 15
+- **总文章数**: 7
 - **数据源分布**:
-  - BruceFeIix: 15篇
+  - BruceFeIix: 7篇
 
 ## 🚨 安全威胁态势分析
 
 ### 威胁类型分布
-- **漏洞利用**: 9篇
-- **安全运营**: 2篇
-- **攻击技术**: 1篇
+- **漏洞利用**: 4篇
+- **威胁情报**: 1篇
 - **供应链**: 1篇
 
 ### 漏洞类型分析
@@ -63,21 +62,13 @@
 
 ### BruceFeIix
 
-- [ ] [AI 开发环境木马预警：排查与加固](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486701&idx=1&sn=f218482ae48e263eb26e35c501c1acc3) (发布日期: 2027-01-01)
-- [ ] [开源组件 Apache Axis 漏洞成远程入口，Citrix CEM 数据被盗](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b) (发布日期: 2027-01-01)
-- [ ] [Ubiquiti 修复多个严重的认证绕过漏洞](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=1&sn=c0931f9d7fcb61e062b27b13729294fc) (发布日期: 2027-01-01)
-- [ ] [账户被盗刷、论文被加密：当AI参与攻击，银行、高校、企业该补上哪一环？](https://mp.weixin.qq.com/s?__biz=MzIxNTQxMjQyNg==&mid=2247495102&idx=1&sn=8776a2da2af18bd709cb1de9ffeead29) (发布日期: 2027-01-01)
-- [ ] [2026年国内网络攻击十大事件盘点](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517163&idx=1&sn=88d4dd1a5eb3db3bbd468fc824613f99) (发布日期: 2027-01-01)
-- [ ] [2026年度VSRC白帽英雄榜](https://mp.weixin.qq.com/s?__biz=MzI5ODE0ODA5MQ==&mid=2652281786&idx=1&sn=9984f1b346735741c626c6e731b0eef8) (发布日期: 2027-01-01)
-- [ ] [重磅发布！《从XDR到AI原生安全运营——AI XDR技术演进与实践指南》](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143783&idx=1&sn=ed8654ae58bd246c5b819b7caa745e1c) (发布日期: 2027-01-01)
-- [ ] [安全热点周报：黑客利用 Halo2Shell 漏洞攻击未打补丁的自托管 HaloPSA 服务器](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=2&sn=ca27ae654806077ed71cf4b981ffa869) (发布日期: 2027-01-01)
-- [ ] [【已复现】Linux Kernel TCP/IP ConfusedTCP 内存破坏漏洞(CVE-2026-157840)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=1&sn=8fb212544286fd72806de06131f67458) (发布日期: 2027-01-01)
-- [ ] [【风险提示-已复现】天融信关于Linux内核远程内存破坏漏洞(CVE-2026-157840)的风险提示](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497256&idx=1&sn=391d1eaf6f42fa0fc41eca893ba662ed) (发布日期: 2027-01-01)
-- [ ] [关于暂停接收「开发者APP恶意行为」漏洞报告的公告](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495161&idx=1&sn=74b1ca11ab8093004c56b5837b4af4f9) (发布日期: 2027-01-01)
-- [ ] [2026年最后一天，重新审视情报分析师最容易犯的十个错误](https://mp.weixin.qq.com/s?__biz=MzA3Mjc1MTkwOA==&mid=2650570751&idx=1&sn=b3a462db79df2381455a49f391750214) (发布日期: 2027-01-01)
-- [ ] [【漏洞通告】Linux kernel 双栈 ICMP 内存破坏漏洞(CVE-2026-157840)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=3&sn=3724660a9e701e08cd96b1b0ad65961f) (发布日期: 2027-01-01)
-- [ ] [【漏洞通告】Linux kernel IPv6 防火墙绕过漏洞(CVE-2026-157642)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=2&sn=acb72e36928a68d6fa56b60070b64b3a) (发布日期: 2027-01-01)
-- [ ] [【漏洞通告】Linux glibc OUTPUT_CHARSET 环境变量本地提权漏洞(CVE-2026-136270)](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=1&sn=7247985435ac0a21dc8f9df8cc5c8a47) (发布日期: 2027-01-01)
+- [ ] [glibc提权漏洞PoC公开：排查与加固](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486713&idx=1&sn=f720d72df1f6f12da84827a5decf7893) (发布日期: 2027-01-02)
+- [ ] [从IOS 27漏洞利用工具包d0wnp0ur、P7到DarkSword挂马潮](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193348&idx=1&sn=b99de0ae0cdcbe8e1113ecbe00baa304) (发布日期: 2027-01-02)
+- [ ] [快报 | 美芯片管制法案元旦成法、iOS零点击漏洞工具包在野迭代……](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269723&idx=1&sn=c4e6906a794c94423ced6503c9764ae5) (发布日期: 2027-01-02)
+- [ ] [【安全圈】P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用](https://mp.weixin.qq.com/s?__biz=MzIzMzE4NDU1OQ==&mid=2652080587&idx=3&sn=420b50472c75224ca892754c2d7c2f02) (发布日期: 2027-01-02)
+- [ ] [供应链安全威胁档案周报——W53](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=2&sn=644ae657adc08b97f362f8963e87dbcb) (发布日期: 2027-01-02)
+- [ ] [每周高级威胁情报解读(2026.12.25~12.31)](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=1&sn=5f368b2a568539ab0c12d3580c45e8ef) (发布日期: 2027-01-02)
+- [ ] [【重磅发布】银企直联攻击事件关联漏洞自查工具](https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14) (发布日期: 2027-01-02)
 
 
 ## 🎯 威胁详情分析
@@ -86,39 +77,27 @@
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [开源组件 Apache Axis 漏洞成远程入口，Citrix CEM 数据被盗 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b) |
-| 2 |  ] [Ubiquiti 修复多个严重的认证绕过漏洞 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=1&sn=c0931f9d7fcb61e062b27b13729294fc](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=1&sn=c0931f9d7fcb61e062b27b13729294fc) |
-| 3 |  ] [安全热点周报：黑客利用 Halo2Shell 漏洞攻击未打补丁的自托管 HaloPSA 服务器 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=2&sn=ca27ae654806077ed71cf4b981ffa869](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=2&sn=ca27ae654806077ed71cf4b981ffa869) |
-| 4 |  ] [【已复现】Linux Kernel TCP/IP ConfusedTCP 内存破坏漏洞(CVE-2026-157840)安全风险通告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=1&sn=8fb212544286fd72806de06131f67458](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=1&sn=8fb212544286fd72806de06131f67458) |
-| 5 |  ] [【风险提示-已复现】天融信关于Linux内核远程内存破坏漏洞(CVE-2026-157840)的风险提示 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497256&idx=1&sn=391d1eaf6f42fa0fc41eca893ba662ed](https://mp.weixin.qq.com/s?__biz=Mzg3MDAzMDQxNw==&mid=2247497256&idx=1&sn=391d1eaf6f42fa0fc41eca893ba662ed) |
-| 6 |  ] [关于暂停接收「开发者APP恶意行为」漏洞报告的公告 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495161&idx=1&sn=74b1ca11ab8093004c56b5837b4af4f9](https://mp.weixin.qq.com/s?__biz=MzUyNzc4Mzk3MQ==&mid=2247495161&idx=1&sn=74b1ca11ab8093004c56b5837b4af4f9) |
-| 7 |  ] [【漏洞通告】Linux kernel 双栈 ICMP 内存破坏漏洞(CVE-2026-157840) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=3&sn=3724660a9e701e08cd96b1b0ad65961f](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=3&sn=3724660a9e701e08cd96b1b0ad65961f) |
-| 8 |  ] [【漏洞通告】Linux kernel IPv6 防火墙绕过漏洞(CVE-2026-157642) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=2&sn=acb72e36928a68d6fa56b60070b64b3a](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=2&sn=acb72e36928a68d6fa56b60070b64b3a) |
-| 9 |  ] [【漏洞通告】Linux glibc OUTPUT_CHARSET 环境变量本地提权漏洞(CVE-2026-136270) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=1&sn=7247985435ac0a21dc8f9df8cc5c8a47](https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&mid=2247526832&idx=1&sn=7247985435ac0a21dc8f9df8cc5c8a47) |
+| 1 |  ] [glibc提权漏洞PoC公开：排查与加固 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486713&idx=1&sn=f720d72df1f6f12da84827a5decf7893](https://mp.weixin.qq.com/s?__biz=MzI5NTQ5MTAzMA==&mid=2247486713&idx=1&sn=f720d72df1f6f12da84827a5decf7893) |
+| 2 |  ] [从IOS 27漏洞利用工具包d0wnp0ur、P7到DarkSword挂马潮 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193348&idx=1&sn=b99de0ae0cdcbe8e1113ecbe00baa304](https://mp.weixin.qq.com/s?__biz=MzAxOTM1MDQ1NA==&mid=2451193348&idx=1&sn=b99de0ae0cdcbe8e1113ecbe00baa304) |
+| 3 |  ] [快报 | 美芯片管制法案元旦成法、iOS零点击漏洞工具包在野迭代…… | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269723&idx=1&sn=c4e6906a794c94423ced6503c9764ae5](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MDAzOA==&mid=2664269723&idx=1&sn=c4e6906a794c94423ced6503c9764ae5) |
+| 4 |  ] [【重磅发布】银企直联攻击事件关联漏洞自查工具 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14](https://mp.weixin.qq.com/s?__biz=MzkyNzcxNTczNA==&mid=2247488546&idx=1&sn=b2db1a8e316551714dbdab4d3ad38a14) |
 
-### 攻击技术
+### 威胁情报
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [2026年国内网络攻击十大事件盘点 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517163&idx=1&sn=88d4dd1a5eb3db3bbd468fc824613f99](https://mp.weixin.qq.com/s?__biz=MzI4NDY2MDMwMw==&mid=2247517163&idx=1&sn=88d4dd1a5eb3db3bbd468fc824613f99) |
-
-### 安全运营
-
-| 序号 | 文章标题 | 来源 | 链接 |
-|------|----------|------|------|
-| 1 |  ] [2026年度VSRC白帽英雄榜 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI5ODE0ODA5MQ==&mid=2652281786&idx=1&sn=9984f1b346735741c626c6e731b0eef8](https://mp.weixin.qq.com/s?__biz=MzI5ODE0ODA5MQ==&mid=2652281786&idx=1&sn=9984f1b346735741c626c6e731b0eef8) |
-| 2 |  ] [重磅发布！《从XDR到AI原生安全运营——AI XDR技术演进与实践指南》 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143783&idx=1&sn=ed8654ae58bd246c5b819b7caa745e1c](https://mp.weixin.qq.com/s?__biz=MjM5Njc3NjM4MA==&mid=2651143783&idx=1&sn=ed8654ae58bd246c5b819b7caa745e1c) |
+| 1 |  ] [每周高级威胁情报解读(2026.12.25~12.31) | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=1&sn=5f368b2a568539ab0c12d3580c45e8ef](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=1&sn=5f368b2a568539ab0c12d3580c45e8ef) |
 
 ### 供应链
 
 | 序号 | 文章标题 | 来源 | 链接 |
 |------|----------|------|------|
-| 1 |  ] [开源组件 Apache Axis 漏洞成远程入口，Citrix CEM 数据被盗 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b](https://mp.weixin.qq.com/s?__biz=MzI2NTg4OTc5Nw==&mid=2247528073&idx=2&sn=7b2eaa3c92d6ce3237b839821a68726b) |
+| 1 |  ] [供应链安全威胁档案周报——W53 | BruceFeIix | [https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=2&sn=644ae657adc08b97f362f8963e87dbcb](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522018&idx=2&sn=644ae657adc08b97f362f8963e87dbcb) |
 
 
 ## 📁 归档路径
 
-文章已归档到: `doc/2027/2027-01/2027-W53/2027-01-01/`
+文章已归档到: `doc/2027/2027-01/2027-W53/2027-01-02/`
 
 ## 🔗 数据源说明
 
@@ -129,7 +108,7 @@
 ## 📈 趋势分析
 
 ### 今日重点关注
-- **漏洞利用** 是今日主要威胁类型，共 9 篇相关文章
+- **漏洞利用** 是今日主要威胁类型，共 4 篇相关文章
 - **Web安全** 是今日主要漏洞类型，共 0 篇相关文章
 
 ### 安全建议
@@ -139,5 +118,5 @@
 - 建立完善的安全运营体系
 
 ---
-*生成时间: 2027-01-01 12:19:28*
+*生成时间: 2027-01-02 15:11:25*
 *报告工具: 微信文章安全归档系统*
