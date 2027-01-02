@@ -142320,3 +142320,55 @@
 2027-01-02 05:26:04,815 - INFO - === 跳过二进制文件处理，只更新data.json ===
 2027-01-02 05:26:04,895 - INFO - 已更新data.json，添加了 0 个URL
 2027-01-02 05:26:04,895 - INFO - === 执行完成 ===
+2027-01-02 15:11:21,587 - INFO - === 开始执行微信文章归档工具 ===
+2027-01-02 15:11:21,587 - INFO - 🚀 Security Monitor Starting... Platform: Discord
+2027-01-02 15:11:21,587 - INFO - 正在发送Discord启动通知...
+2027-01-02 15:11:22,378 - INFO - Discord启动通知发送结果: 204
+2027-01-02 15:11:22,380 - INFO - 数据文件: data.json
+2027-01-02 15:11:22,380 - INFO - 可执行文件: ./bin/wechatmp2markdown-v1.1.11_linux_amd64
+2027-01-02 15:11:22,380 - INFO - 文档目录: doc
+2027-01-02 15:11:22,475 - INFO - 已加载 55575 条历史记录
+2027-01-02 15:11:22,475 - INFO - === 开始今日拉取 ===
+2027-01-02 15:11:22,475 - INFO - 开始获取Doonsec RSS
+2027-01-02 15:11:22,475 - INFO - 目标日期: 2027-01-02
+2027-01-02 15:11:23,550 - INFO - Doonsec RSS请求成功
+2027-01-02 15:11:23,550 - ERROR - Doonsec RSS解析失败: mismatched tag: line 65, column 2
+2027-01-02 15:11:23,551 - INFO - ChainReactors md文件URL: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 15:11:23,617 - INFO - ChainReactors md文件下载状态码: 404
+2027-01-02 15:11:23,617 - WARNING - ChainReactors md文件下载失败: https://raw.githubusercontent.com/chainreactors/picker/refs/heads/master/archive/daily/2027/2027-01-02.md 状态码: 404
+2027-01-02 15:11:23,617 - INFO - BruceFeIix md文件URL: https://raw.githubusercontent.com/BruceFeIix/picker/refs/heads/master/archive/daily/2027/2027-01-02.md
+2027-01-02 15:11:23,646 - INFO - BruceFeIix md文件下载状态码: 200
+2027-01-02 15:11:23,647 - INFO - BruceFeIix获取到 37 个URL
+2027-01-02 15:11:23,647 - INFO - === 开始处理 2027-01-02 的数据 ===
+2027-01-02 15:11:23,647 - INFO - Doonsec原始数据: 0 个
+2027-01-02 15:11:23,647 - INFO - ChainReactors原始数据: 0 个
+2027-01-02 15:11:23,647 - INFO - BruceFeIix原始数据: 37 个
+2027-01-02 15:11:23,647 - INFO - 开始处理Doonsec数据...
+2027-01-02 15:11:23,647 - INFO - 开始处理ChainReactors数据...
+2027-01-02 15:11:23,647 - INFO - 开始处理BruceFeIix数据...
+2027-01-02 15:11:23,647 - INFO - 去重后共 37 个URL待处理，跳过 0 个重复URL
+2027-01-02 15:11:23,647 - INFO - 去重后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 37 个
+2027-01-02 15:11:23,647 - INFO - === 开始关键词过滤 ===
+2027-01-02 15:11:23,648 - INFO - 关键词过滤: 匹配 7 个，跳过 30 个
+2027-01-02 15:11:23,648 - INFO - 关键词过滤后统计 - Doonsec: 0 个, ChainReactors: 0 个, BruceFeIix: 7 个
+2027-01-02 15:11:23,652 - INFO - 已创建每日报告: md/2027-01-02.md
+2027-01-02 15:11:23,652 - INFO - === 跳过二进制文件处理，只更新data.json ===
+2027-01-02 15:11:23,652 - INFO - 正在发送Discord通知:  ] [glibc提权漏洞PoC公开：排查与加固
+2027-01-02 15:11:24,158 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:24,159 - INFO - 正在发送Discord通知:  ] [从IOS 27漏洞利用工具包d0wnp0ur、P7到DarkSword挂马潮
+2027-01-02 15:11:24,332 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:24,333 - INFO - 正在发送Discord通知:  ] [快报 | 美芯片管制法案元旦成法、iOS零点击漏洞工具包在野迭代……
+2027-01-02 15:11:24,526 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:24,527 - INFO - 正在发送Discord通知:  ] [【安全圈】P-256 正式被弃用！美国五部门点名 4 类高危加密算法，2027 年底后禁用
+2027-01-02 15:11:24,845 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:24,846 - INFO - 正在发送Discord通知:  ] [供应链安全威胁档案周报——W53
+2027-01-02 15:11:25,052 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:25,053 - INFO - 正在发送Discord通知:  ] [每周高级威胁情报解读(2026.12.25~12.31)
+2027-01-02 15:11:25,279 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:25,280 - INFO - 正在发送Discord通知:  ] [【重磅发布】银企直联攻击事件关联漏洞自查工具
+2027-01-02 15:11:25,523 - INFO - Discord通知发送结果: 204
+2027-01-02 15:11:25,596 - INFO - 已更新data.json，添加了 7 个URL
+2027-01-02 15:11:25,598 - INFO - 已创建每日报告: md/2027-01-02.md
+2027-01-02 15:11:25,598 - INFO - 正在发送Discord日报通知: 2027-01-02
+2027-01-02 15:11:25,809 - INFO - Discord日报发送结果: 204
+2027-01-02 15:11:25,810 - INFO - === 执行完成 ===
